@@ -14,11 +14,13 @@ Die Motivation für dieses Design ergibt sich aus einem persönlichen Bedürfnis
 
 Während traditionelle EME-Arrays oft groß und fest installiert sind, konzentriert sich dieses Design darauf, den minimal erforderlichen Gewinn für EME zu erreichen, wobei **Tragbarkeit, geringes Gewicht und schneller Aufbau durch eine Person** im Vordergrund stehen.
 
-<img src="/images/array-deployed.jpg" width="400">
+<img src="./images/array-deployed.jpg" width="400">
 
 ## Praxiserprobter Einsatz & Flugreisen
 
 Dieses System ist nicht nur ein Konzept. Seine Benutzerfreundlichkeit wurde während der **VK9QO Christmas Island DXpedition im Jahr 2025** erfolgreich bestätigt.
+
+<img src="./images/array_christmas_island.jpg" width="400">
 
 Das gesamte System erfüllt die Anforderungen für Flugreisen und kann als Gepäck aufgegeben werden. Dies macht es zu einer idealen und bewährten Lösung für "Rovers" und DXpeditionen, die Hochgewinn-Ausrüstung zu entlegenen oder seltenen DXCC-Gebieten transportieren möchten, um EME-Betrieb durchzuführen.
 
@@ -137,9 +139,11 @@ Es wird dringend empfohlen, ein Stativ mit einer **Mindesthöhe von 1,8 Metern**
 
 ## Designdetails
 
-### H-Rahmen Stocking-System
+### H-Rahmen-Stapelsystem
 
-Der H-Rahmen, der zum Stocken der vier Yagis verwendet wird, ist für einen werkzeuglosen, schnellen Aufbau konzipiert. Sein Design ist inspiriert vom Klappbeinmechanismus eines tragbaren Tisches. Dieses Konzept ermöglicht es, den Rahmen in Sekunden auszuklappen und zu verriegeln oder zu entriegeln und zur Lagerung zusammenzuklappen.
+Der H-Rahmen zum Stapeln von vier Yagi-Antennen wurde speziell für werkzeuglose und schnelle Montage entwickelt. Das Design wurde von der Mechanik der Tischbeine eines Klapptisches inspiriert. Dieses Konzept ermöglicht es, den Rahmen in wenigen Sekunden aufzuklappen und zu verriegeln oder zu entriegeln und zusammenzuklappen.
+
+<img src="./images/h_frame.jpg" width="400">
 
 *Die ursprüngliche Idee für dieses klappbare H-Rahmen-Konzept stammt von **BI1QGX**.*
 

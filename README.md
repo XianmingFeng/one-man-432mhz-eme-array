@@ -14,11 +14,13 @@ The motivation for this design stems from a personal need: the inability to inst
 
 While traditional EME arrays are often large and permanently installed, this design focuses on achieving the minimum required gain for EME while prioritizing **portability, light weight, and rapid, single-person operation.**
 
-<img src="/images/array-deployed.jpg" width="400">
+<img src="./images/array-deployed.jpg" width="400">
 
 ## Proven Field Use & Air Travel
 
 This system is not just a concept. Its usability was successfully confirmed during the **VK9QO Christmas Island DXpedition in 2025**.
+
+<img src="./images/array_christmas_island.jpg" width="400">
 
 The entire system is compliant with air travel requirements and can be checked as luggage. This makes it an ideal and proven solution for "Rovers" and DXpeditioners who wish to carry high-gain equipment to remote or rare DXCC entities to conduct EME operations.
 
@@ -73,6 +75,8 @@ Failure to follow these part-specific instructions may result in parts that do n
 ## Aluminum Pipe Machining
 
 All CAD files for the 6063 aluminum alloy tubes are located in the `/CAD/aluminum_pipe` directory. These parts form the foldable Yagi booms and the main H-frame.
+
+<img src="./images/h_frame.jpg" width="400">
 
 ### Manufacturing Methods
 * **1. Manual (DIY) Machining:** Parts can be cut and drilled by hand. For this method, it is **ESSENTIAL** to 3D print and use the drilling jigs found in `/CAD/3d_print/drilling_jig/` to ensure all hinge and latch holes are aligned correctly.
@@ -182,12 +186,16 @@ In addition to the electrical design, this project introduces significant *mecha
 
 A key feature of this design is the 3D-printed element mount (`element_mount.step`) used for all parasitic elements (reflectors and directors).
 
+<img src="./images/element_mount.jpg" height="400">
+
 * **Dual-Slot Design:** The part features two slots. One slot holds the element perpendicular to the boom for operation. A second slot, at a near-perpendicular angle, is used to hold the element in its folded (stowed) position.
 * **Interference-Free Storage:** The "storage" slot is intentionally offset by a small angle (the `parking_angle`). This ensures that when folded, the elements do not lie perfectly parallel to the boom, preventing them from interfering with adjacent elements or the mounting bolt heads.
 * **General-Purpose Parametric Design:** This element mount is a universal, general-purpose design, suitable for many Yagi projects using square booms and round elements. It has been released as its own **parametric OpenSCAD project**.
 
 For full details, parameters (to adapt it for your own boom size, element diameter, storage angle, etc.), and `.scad` files, please see the dedicated project repository:
 **[https://github.com/XianmingFeng/yagi_element_mounting](https://github.com/XianmingFeng/yagi_element_mounting)**
+
+<img src="./images/element_mount_openscad.png" width="400">
 
 ## Bill of Materials (BOM)
 
