@@ -4,7 +4,7 @@
 
 ---
 
-[English](/README.md) | [Deutsche](/README_de.md) | [日本語](/README_ja.md)
+[English](/README.md) | [Deutsch](/README_de.md) | [日本語](/README_ja.md)
 
 ## 项目简介
 
@@ -92,7 +92,10 @@
 一份详细的分步指南现已提供，涵盖了零件制造（3D打印、铝管加工）、组件准备（同轴电缆）和子组件装配（馈电盒）。
 
 **请参考详细的装配指南:**
-**[`/instruction/README.md`](/instruction/README.md)** (英文) 或 **[`/instruction/README_zh.md`](/instruction/README_zh.md)** (中文)
+**[`/instruction/README.md`](/instruction/README.md)** (英文) |
+**[`/instruction/README_zh.md`](/instruction/README_zh.md)** (中文) |
+**[`/instruction/README_de.md`](/instruction/README_de.md)** (德文) |
+**[`/instruction/README_ja.md`](/instruction/README_ja.md)** (日文)
 
 这份指南必须按顺序进行，因为某些步骤会生成后续步骤所需的工具（夹具）。该指南目前涵盖了零件制造和初步的子组件装配；最终的装配步骤将在后续补充。
 
@@ -122,12 +125,12 @@
 
 ## 安装系统 (三脚架)
 
-本天线阵列系统设计为安装在标准三脚架上。连接通过 3D 打印的夹具 **`spearder_mount`** (文件位于 `/CAD/3d_print`) 实现。
+本天线阵列系统设计为安装在标准三脚架上。连接通过 3D 打印的夹具 **`spreader_mount`** (文件位于 `/CAD/3d_print`) 实现。
 
 该夹具用于将天线阵列的 H 形架连接到三脚架云台的快装板上。
 
 **快装板要求:**
-`spearder_mount` 夹具的设计具有良好的兼容性。它可以适配任何满足以下条件的“长槽型”快装板：
+`spreader_mount` 夹具的设计具有良好的兼容性。它可以适配任何满足以下条件的“长槽型”快装板：
 * **长度:** 超过 80mm。
 * **安装方式:** 用于拧螺栓的槽是长条形（而非单个固定孔）。
 * **螺栓:** 兼容标准的 1/4 英制三脚架螺栓。
@@ -206,13 +209,13 @@
 
 | 类别         | 零件                              | 数量 |
 |:-----------|:--------------------------------|:---|
-| 八木振子       | 振子扣具 element\_mount打印件          | 52 |
+| 八木振子与馈电盒   | `element_mount` 3D 打印件          | 52 |
 |            | 杯头内六角半牙塞打螺栓 M3x40               | 52 |
 |            | 蝶形螺母 M3                         | 56 |
-|            | 馈电盒feed\_box\_front打印件          | 4  |
-|            | 馈电盒feed\_box\_middle打印件         | 4  |
-|            | 馈电盒feed\_box\_rear打印件           | 4  |
-|            | 馈电盒feed\_box\_isolator打印件       | 4  |
+|            | `feed_box_front` 3D 打印件          | 4  |
+|            | `feed_box_middle` 3D 打印件         | 4  |
+|            | `feed_box_rear` 3D 打印件           | 4  |
+|            | `feed_box_isolator` 3D 打印件       | 4  |
 |            | 圆头内六角螺栓 M3x8                    | 8  |
 |            | 杯头内六角螺栓 M3x40                   | 4  |
 |            | 滚花铜螺母 M3x4x5                    | 36 |
@@ -223,8 +226,8 @@
 |            | 锁扣勾 A320B-0-2                   | 8  |
 |            | 铁鸡嘴铰链 20mm                      | 16 |
 |            | 圆头抽芯拉铆钉 M4x5                    | 96 |
-|            | 主梁顶盖 boom\_hinge\_cap\_front打印件 | 8  |
-|            | 主梁顶盖boom\_hinge\_cap\_rear打印件   | 8  |
+|            | `boom_hinge_cap_front` 3D 打印件 | 8  |
+|            | `boom_hinge_cap_rear` 3D 打印件   | 8  |
 | 主梁H形架快装拆机构 | 方管两通T字连接头 25x25                 | 4  |
 |            | 蝶形螺栓 M6x30                      | 4  |
 |            | 蝶形螺母 M6                         | 4  |
@@ -269,10 +272,10 @@
 
 ## 开源许可
 
-Shield: [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
+徽章: [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 
-This work is licensed under a
-[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa].
+本作品采用
+[知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议][cc-by-nc-sa]。
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-image]][cc-by-nc-sa]
 

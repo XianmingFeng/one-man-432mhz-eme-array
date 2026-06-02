@@ -4,7 +4,7 @@
 
 ---
 
-[中文](/README_zh.md) | [Deutsche](/README_de.md) | [日本語](/README_ja.md)
+[中文](/README_zh.md) | [Deutsch](/README_de.md) | [日本語](/README_ja.md)
 
 ## Overview
 
@@ -92,7 +92,10 @@ You **MUST** read this file before cutting or drilling any metal. It contains al
 A step-by-step guide covering component fabrication (3D printing, aluminum machining), component preparation (coax cables), and sub-assembly (feed boxes) is now available.
 
 **Please refer to the detailed Assembly Guide:**
-**[`/instruction/README.md`](/instruction/README.md)**
+**[`/instruction/README.md`](/instruction/README.md)** (English) |
+**[`/instruction/README_zh.md`](/instruction/README_zh.md)** (中文) |
+**[`/instruction/README_de.md`](/instruction/README_de.md)** (Deutsch) |
+**[`/instruction/README_ja.md`](/instruction/README_ja.md)** (日本語)
 
 This guide must be followed in order, as some steps produce tools required for later steps. The guide currently covers fabrication and initial sub-assemblies; final assembly steps will be added later.
 
@@ -122,12 +125,12 @@ This guide must be followed in order, as some steps produce tools required for l
 
 ## Mounting System (Tripod)
 
-The array system is designed to be mounted on a standard tripod. The connection is made using the 3D printed part **`spearder_mount`** (files available in `/CAD/3d_print`).
+The array system is designed to be mounted on a standard tripod. The connection is made using the 3D printed part **`spreader_mount`** (files available in `/CAD/3d_print`).
 
 This mount connects the array's H-frame to a tripod head's quick-release (QR) plate.
 
 **Quick-Release Plate Requirements:**
-The `spearder_mount` part is designed to be versatile. It is compatible with any long-slot style QR plate that meets these criteria:
+The `spreader_mount` part is designed to be versatile. It is compatible with any long-slot style QR plate that meets these criteria:
 * **Length:** Greater than 80mm.
 * **Mounting:** Uses a long slot for the bolt (not a single fixed-position hole).
 * **Bolt:** Compatible with a standard 1/4" (imperial) tripod bolt.

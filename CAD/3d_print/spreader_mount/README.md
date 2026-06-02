@@ -7,8 +7,8 @@
 ## English
 
 ### Parts
-* `spearder_mount_lower.step`
-* `spearder_mount_upper.step`
+* `spreader_mount_lower.step`
+* `spreader_mount_upper.step`
 
 ### Purpose
 These parts connect the entire antenna array (H-frame) to a tripod's quick-release (QR) plate.
@@ -39,8 +39,8 @@ These are critical load-bearing components that support the entire array. They w
 ## 中文 (Chinese)
 
 ### 零件
-* `spearder_mount_lower.step`
-* `spearder_mount_upper.step`
+* `spreader_mount_lower.step`
+* `spreader_mount_upper.step`
 
 ### 用途
 这些零件用于将整个天线阵列 (H-Frame) 固定到三脚架的快装板 (QR Plate) 上。
@@ -71,8 +71,8 @@ These are critical load-bearing components that support the entire array. They w
 ## Deutsche (German)
 
 ### Bauteile
-* `spearder_mount_lower.step`
-* `spearder_mount_upper.step`
+* `spreader_mount_lower.step`
+* `spreader_mount_upper.step`
 
 ### Zweck
 Diese Teile verbinden die gesamte Antennenanordnung (H-Rahmen) mit der Schnellwechselplatte (QR-Platte) eines Stativs.
@@ -103,8 +103,8 @@ Dies sind kritische, tragende Komponenten, die die gesamte Anordnung halten. Sie
 ## 日本語 (Japanese)
 
 ### パーツ
-* `spearder_mount_lower.step`
-* `spearder_mount_upper.step`
+* `spreader_mount_lower.step`
+* `spreader_mount_upper.step`
 
 ### 目的
 これらのパーツは、アンテナアレイ全体（Hフレーム）を三脚のクイックリリース（QR）プレートに接続するために使用されます。

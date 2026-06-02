@@ -90,7 +90,10 @@ Sie **MÜSSEN** diese Datei lesen, bevor Sie Metall schneiden oder bohren. Sie e
 Eine Schritt-für-Schritt-Anleitung zur Komponentenfertigung (3D-Druck, Aluminiumbearbeitung), Komponentenvorbereitung (Koaxialkabel) und Teilmontage (Feedboxen) ist jetzt verfügbar.
 
 **Bitte beachten Sie die detaillierte Montageanleitung:**
-**[`/instruction/README.md`](/instruction/README.md)** (Englisch) oder **[`/instruction/README_de.md`](/instruction/README.md)** (Deutsch, falls verfügbar, sonst Englisch verwenden)
+**[`/instruction/README.md`](/instruction/README.md)** (Englisch) |
+**[`/instruction/README_zh.md`](/instruction/README_zh.md)** (Chinesisch) |
+**[`/instruction/README_de.md`](/instruction/README_de.md)** (Deutsch) |
+**[`/instruction/README_ja.md`](/instruction/README_ja.md)** (Japanisch)
 
 Diese Anleitung muss der Reihe nach befolgt werden, da einige Schritte Werkzeuge (Schablonen) für spätere Schritte produzieren. Die Anleitung deckt derzeit die Fertigung und die ersten Teilmontagen ab; die endgültigen Montageschritte werden später hinzugefügt.
 
@@ -120,12 +123,12 @@ Diese Anleitung muss der Reihe nach befolgt werden, da einige Schritte Werkzeuge
 
 ## Montagesystem (Stativ)
 
-Das Array-System ist für die Montage auf einem Standard-Stativ ausgelegt. Die Verbindung erfolgt über das 3D-gedruckte Teil **`spearder_mount`** (Dateien verfügbar in `/CAD/3d_print`).
+Das Array-System ist für die Montage auf einem Standard-Stativ ausgelegt. Die Verbindung erfolgt über das 3D-gedruckte Teil **`spreader_mount`** (Dateien verfügbar in `/CAD/3d_print`).
 
 Diese Halterung verbindet den H-Rahmen des Arrays mit der Schnellwechselplatte (QR-Platte) eines Stativkopfes.
 
 **Anforderungen an die Schnellwechselplatte:**
-Das `spearder_mount`-Teil ist vielseitig konzipiert. Es ist kompatibel mit jeder QR-Platte mit Langloch, die diese Kriterien erfüllt:
+Das `spreader_mount`-Teil ist vielseitig konzipiert. Es ist kompatibel mit jeder QR-Platte mit Langloch, die diese Kriterien erfüllt:
 * **Länge:** Größer als 80 mm.
 * **Befestigung:** Verwendet einen langen Schlitz für die Schraube (kein einzelnes Loch mit fester Position).
 * **Schraube:** Kompatibel mit einer standardmäßigen 1/4-Zoll (imperial) Stativschraube.
@@ -262,9 +265,9 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
 
 ## Lizenz
 
-Shield: [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
+Abzeichen: [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 
-This work is licensed under a
+Dieses Werk ist lizenziert unter einer
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa].
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-image]][cc-by-nc-sa]
