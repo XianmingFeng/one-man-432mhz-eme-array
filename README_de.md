@@ -63,9 +63,9 @@ Die meisten Teile fungieren als mechanische Komponenten und sind einer mäßigen
 * **Füllmuster:** Cross Hatch / Gyroid / oder ähnliches starkes Muster
 
 ### **Wichtige Anweisungen**
-**Jedes Unterverzeichnis für 3D-Druckteile (z. B. `/CAD/3d_print/feed_box/`, `/CAD/3d_print/element_mount/`) enthält jetzt eine eigene detaillierte, mehrsprachige `README.md`-Datei.**
+Für die Elementhalterung gilt [read_before_printing.md](./CAD/3d_print/element_mount/read_before_printing.md#deutsche-german). Die Druckanleitungen für die übrigen Teile stehen in der jeweiligen `README.md`.
 
-Sie **MÜSSEN** die spezifische `README.md`-Datei im Verzeichnis jedes Teils lesen, bevor Sie drucken. Diese Dateien enthalten wichtige, teilespezifische Anweisungen für:
+Prüfen Sie vor dem Drucken für jedes Teil die folgenden Angaben.
 * Druckausrichtung
 * Stützstruktureinstellungen (z. B. welche Teile Stützstrukturen benötigen und welche nicht)
 * Teilespezifische Hardware (wie Einschmelzmuttern)
@@ -87,7 +87,7 @@ Sie **MÜSSEN** diese Datei lesen, bevor Sie Metall schneiden oder bohren. Sie e
 
 ## Montageanleitung
 
-Eine Schritt-für-Schritt-Anleitung zur Komponentenfertigung (3D-Druck, Aluminiumbearbeitung), Komponentenvorbereitung (Koaxialkabel) und Teilmontage (Feedboxen) ist jetzt verfügbar.
+Die Anleitung beschreibt den Druck der Bohrlehren, den Zuschnitt der Rohre, das Biegen der Dipole, die Verdrahtung der Speiseboxen, die Montage der Klappbooms, der Elemente und des H-Rahmens sowie den Anschluss der Phasenleitungen.
 
 **Bitte beachten Sie die detaillierte Montageanleitung:**
 **[`/instruction/README.md`](/instruction/README.md)** (Englisch) |
@@ -95,7 +95,7 @@ Eine Schritt-für-Schritt-Anleitung zur Komponentenfertigung (3D-Druck, Aluminiu
 **[`/instruction/README_de.md`](/instruction/README_de.md)** (Deutsch) |
 **[`/instruction/README_ja.md`](/instruction/README_ja.md)** (Japanisch)
 
-Diese Anleitung muss der Reihe nach befolgt werden, da einige Schritte Werkzeuge (Schablonen) für spätere Schritte produzieren. Die Anleitung deckt derzeit die Fertigung und die ersten Teilmontagen ab; die endgültigen Montageschritte werden später hinzugefügt.
+Montieren Sie zunächst eine Yagi zur Probe und prüfen Sie die Gelenke und Elementpositionen. Fertigen Sie dann die übrigen drei Yagis an. Verdrahten Sie nach Schritt 5.1 zwei Speiseboxen in Standardausführung und zwei spiegelbildlich.
 
 ## Technische Daten
 
@@ -211,9 +211,13 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
 | | `feed_box_isolator` 3D-Druckteil | 4 |
 | | Linsenkopf-Innensechskantschraube M3x8 | 8 |
 | | Zylinderkopfschraube M3x40 | 4 |
-| | Rändelmutter Messing (Einschmelzmutter) M3x4x5 | 36 |
+| | Rändelmutter Messing (Einschmelzmutter) M3x4x5 | 40 |
 | | Zylinderkopfschraube M3x24 | 28 |
 | | Kupfer-Kabelschuh RNB-1.25-4 | 16 |
+| | Aluminiumrohr Ø8mm für Reflektoren und Direktoren | 52 |
+| | Aluminiumrohr Ø10mm für Dipolhälften | 8 |
+| | Koaxialleitung SVY-50-3, ein Stück je Speisebox | 4 |
+| | N-Flanschbuchse mit O-Ring | 4 |
 | | | |
 | Yagi-Boom-Klappmechanismus | Kleiner Doppelfeder-Kippverschluss (ohne Schlossloch) | 8 |
 | | Verschluss-Gegenhaken A320B-0-2 | 8 |
@@ -226,14 +230,17 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
 | | Flügelmutter M6 | 4 |
 | | V-Federclip F5mm Einzelstift (Hohl), L:37mm H:8mm | 4 |
 | | Rundkopf-Blindniete M5x8 | 8 |
+| | `boom_sleeve` Halbschale aus Aluminium | 8 |
 | H-Rahmen Klappmechanismus | 90-Grad Klapptischbein-Scharnier, Mini-Größe, Rechts | 2 |
 | | 90-Grad Klapptischbein-Scharnier, Mini-Größe, Links | 2 |
 | | Rundkopf-Blindniete M5x6 | 24 |
+| Stativhalterung | `spreader_mount_upper` 3D-Druckteil | 1 |
+| | `spreader_mount_lower` 3D-Druckteil | 1 |
 
 ## Inhalt des Repositorys
 
 * **`/CAD`**: Enthält alle 3D-Modelldateien.
-    * **`/CAD/3d_print`**: Enthält `.step`-Dateien für alle 3D-gedruckten Teile. Jedes Unterverzeichnis (z. B. `feed_box/`, `element_mount/`) enthält auch eine spezifische, mehrsprachige `README.md`-Datei mit detaillierten Druckanweisungen. Siehe Abschnitt **3D-Druck-Richtlinien** oben.
+    * **`/CAD/3d_print`** enthält die `.step`-Dateien und Druckanleitungen für die einzelnen Teile.
     * **`/CAD/aluminum_pipe`**: Enthält `.step`-Dateien für alle Aluminiumrohr-/-Vierkantrohr-Komponenten. Dieses Verzeichnis enthält nun auch eine detaillierte **`README.md`** mit Bearbeitungsanweisungen. Siehe Abschnitt **Bearbeitung der Aluminiumrohre** oben.
 * **`/images`**: Enthält Bilder, die in dieser README verwendet werden.
 * **`/instruction`**: Enthält die detaillierte Schritt-für-Schritt-Montageanleitung (`README.md` und Übersetzungen).
@@ -249,12 +256,12 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
     * Initiale 3D-CAD-Dateien (`.step`) für alle 3D-gedruckten Teile und Aluminiumkomponenten sind im Verzeichnis `/CAD` verfügbar.
     * Detaillierte, teilespezifische Druckanweisungen sind in jedem Unterverzeichnis von `/CAD/3d_print` verfügbar.
     * Detaillierte Bearbeitungsanweisungen für Aluminiumteile sind im Verzeichnis `/CAD/aluminum_pipe/` verfügbar.
-    * Teilweise Montageanleitungen (Fertigung und erste Teilmontagen) sind im Verzeichnis `/instruction/` verfügbar.
+    * Die [Montageanleitung](./instruction/README_de.md) umfasst die Fertigung, die Montage der Yagis und des H-Rahmens sowie den Anschluss der Phasenleitungen.
     * Elektrische Designdaten (Elementlängen und -positionen) sind in dieser README enthalten.
     * Eine unvollständige Stückliste (BOM) ist jetzt verfügbar.
 * **Wird hinzugefügt:**
     * Vollständige Stückliste (BOM) (z. B. spezifische Aluminiumrohrgrößen, Schrauben).
-    * Vollständige Montageanleitungen (Endmontage, Phasenleitungen) & Fotos/Videos.
+    * Detailfotos und Videos der Montage.
     * Simulationsdateien (z. B. EZNEC/4nec2).
     * Druckfertige `.stl`-Dateien (empfohlen).
 
