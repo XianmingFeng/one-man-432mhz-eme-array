@@ -63,9 +63,9 @@ Most parts function as mechanical components and are under moderate stress. The 
 * **Infill Pattern:** Cross Hatch / Gyroid / or similar strong pattern
 
 ### **Critical Instructions**
-**Each 3D print part subdirectory (e.g., `/CAD/3d_print/feed_box/`, `/CAD/3d_print/element_mount/`) now contains its own detailed, multi-lingual `README.md` file.**
+For the element mount, see [read_before_printing.md](./CAD/3d_print/element_mount/read_before_printing.md#english). The other parts have printing instructions in the `README.md` in each directory.
 
-You **MUST** read the specific `README.md` file in each part's directory before printing. These files contain essential, part-specific instructions for:
+Before printing, check the following items in the instructions for each part.
 * Print Orientation
 * Support settings (e.g., which parts require supports and which must not have them)
 * Part-specific hardware (like heat-set inserts)
@@ -89,7 +89,7 @@ You **MUST** read this file before cutting or drilling any metal. It contains al
 
 ## Assembly Instructions
 
-A step-by-step guide covering component fabrication (3D printing, aluminum machining), component preparation (coax cables), and sub-assembly (feed boxes) is now available.
+The guide covers printing the jigs, machining the tubes, bending the driven elements, wiring the feed boxes, assembling the folding booms and H-frame, fitting the elements and connecting the phasing lines.
 
 **Please refer to the detailed Assembly Guide:**
 **[`/instruction/README.md`](/instruction/README.md)** (English) |
@@ -97,7 +97,7 @@ A step-by-step guide covering component fabrication (3D printing, aluminum machi
 **[`/instruction/README_de.md`](/instruction/README_de.md)** (Deutsch) |
 **[`/instruction/README_ja.md`](/instruction/README_ja.md)** (日本語)
 
-This guide must be followed in order, as some steps produce tools required for later steps. The guide currently covers fabrication and initial sub-assemblies; final assembly steps will be added later.
+Trial-fit one Yagi and check the folding joints and element positions before making the other three. Follow Step 5.1 to wire two standard and two mirrored feed boxes.
 
 ## Technical Specifications
 
@@ -215,9 +215,13 @@ This is a partial BOM and will be updated as the project progresses.
 |                               | `feed_box_isolator` 3D Printed Part                  | 4   |
 |                               | Button Head Hex Socket Screw M3x8                    | 8   |
 |                               | Socket Head Cap Screw M3x40                          | 4   |
-|                               | Knurled Brass Nut (Heat-set Insert) M3x4x5           | 36  |
+|                               | Knurled Brass Nut (Heat-set Insert) M3x4x5           | 40  |
 |                               | Socket Head Cap Screw M3x24                          | 28  |
 |                               | Copper Terminal Lug RNB-1.25-4                       | 16  |
+|                               | Ø8mm aluminum tubes for reflectors and directors     | 52  |
+|                               | Ø10mm aluminum tubes for driven element arms         | 8   |
+|                               | SVY-50-3 coaxial cable sections, one per feed box    | 4   |
+|                               | N-type flange sockets with O-rings                   | 4   |
 |                               |                                                      |     |
 | Yagi Boom Folding Mechanism   | Small Double Spring Toggle Latch (No lock hole)      | 8   |
 |                               | Latch Catch A320B-0-2                                | 8   |
@@ -230,14 +234,17 @@ This is a partial BOM and will be updated as the project progresses.
 |                               | Wing Nut M6                                          | 4   |
 |                               | V-Spring Clip F5mm Single Pin (Hollow), L:37mm H:8mm | 4   |
 |                               | Round Head Blind Rivet M5x8                          | 8   |
+|                               | `boom_sleeve` aluminum half-sleeves                  | 8   |
 | H-Frame Folding Mechanism     | 90-Degree Folding Table Leg Hinge, Mini Size, Right  | 2   |
 |                               | 90-Degree Folding Table Leg Hinge, Mini Size, Left   | 2   |
 |                               | Round Head Blind Rivet M5x6                          | 24  |
+| Tripod Mount                  | `spreader_mount_upper` 3D printed part               | 1   |
+|                               | `spreader_mount_lower` 3D printed part               | 1   |
 
 ## Repository Contents
 
 * **`/CAD`**: Contains all 3D model files.
-    * **`/CAD/3d_print`**: Contains `.step` files for all 3D printed parts. Each subdirectory (e.g., `feed_box/`, `element_mount/`) also contains a specific, multi-lingual `README.md` with detailed printing instructions. See the **3D Printing Guidelines** section above.
+    * **`/CAD/3d_print`** contains the `.step` files and printing instructions for each part.
     * **`/CAD/aluminum_pipe`**: Contains `.step` files for all aluminum tube/pipe components. This directory now also contains a detailed **`README.md`** with machining instructions. See the **Aluminum Pipe Machining** section above.
 * **`/images`**: Contains images used in this README.
 * **`/instruction`**: Contains the detailed step-by-step assembly guide (`README.md` and translations).
@@ -253,12 +260,12 @@ This is a partial BOM and will be updated as the project progresses.
     * Initial 3D CAD files (`.step`) for all 3D printed parts and aluminum components are available in the `/CAD` directory.
     * Detailed, part-specific printing instructions are available in each `/CAD/3d_print` subdirectory.
     * Detailed machining instructions for aluminum parts are available in the `/CAD/aluminum_pipe/` directory.
-    * Partial assembly instructions (covering fabrication and initial sub-assemblies) are available in the `/instruction/` directory.
+    * The [assembly guide](./instruction/README.md) covers fabrication, individual Yagis, the H-frame and phasing lines.
     * Electrical design data (element lengths and positions) are in this README.
     * A partial Bill of Materials (BOM) is now available.
 * **To Be Added:**
     * Complete Bill of Materials (BOM) (e.g., specific aluminum pipe sizes, screws).
-    * Complete Assembly Instructions (final assembly, phasing lines) & Photos/Videos.
+    * Close-up photos and videos of the assembly process.
     * Simulation Files (e.g., EZNEC/4nec2).
     * Print-ready `.stl` files (recommended).
 ## Acknowledgements

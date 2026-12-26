@@ -7,18 +7,19 @@
 ## English
 
 This directory contains three types of drilling jigs:
-1.  **Driven Element Jig:** `driven_element_drill_jig_upper.step` & `driven_element_drill_jig_lower.step`
+1.  **Driven Element Jig:** `driven_element_drill_jig.step`
 2.  **Parasitic Element Jig:** `element_drill_jig.step`
 3.  **Square Tube Jigs** (Yagi booms and H-frame)
 
 Please use the specific settings for each part.
 
 ### 1. Driven Element Jig
-* **Parts:**
-    * `driven_element_drill_jig_upper.step`
-    * `driven_element_drill_jig_lower.step`
-* **Purpose:** These two parts are used as a pair to clamp the bent driven element. They are held together tightly in a bench vise for drilling.
-* **Note:** The parts will be under significant pressure from the vise.
+
+* **Part** [driven_element_drill_jig.step](./driven_element_drill_jig.step) contains the body and side clamp.
+* **Purpose** The side clamp holds the short and long straight sections of the tube against the same reference face on the body. The two coaxial bushings guide the drill in the plane of the bend.
+* **Hardware** Three M3x24mm socket head screws, three M3 hex nuts and two 3.3x10x15mm steel drill bushings (ID x OD x length).
+* **Assembly** Fit the side clamp with the three screws and nuts. Press the bushings into the Ø10.2mm bores from opposite sides. Each bore is 11mm deep, leaving 4mm of the bushing exposed. Check that both bushings stay in place when the jig is turned over and that a close-fitting straight pin slides through both. Remove the pin.
+* **Bushing removal** Grip each bushing through the side openings and pull it straight out. For a tight fit, remove the tube and use the long end of a 2.5mm hex key. Push out the upper bushing through the lower angled hole in the end face and the lower bushing through the upper hole.
 
 #### Recommended Print Settings
 
@@ -28,13 +29,13 @@ Please use the specific settings for each part.
 | **Nozzle Diameter** | 0.4mm       |
 | **Layer Height**    | 0.2mm       |
 | **Wall Thickness**  | 4 Layers    |
-| **Top Layers**      | 3 Layers    |
-| **Bottom Layers**   | 3 Layers    |
-| **Infill Density**  | 25%         |
-| **Infill Pattern**  | Cross Hatch |
+| **Top Layers**      | 5 Layers    |
+| **Bottom Layers**   | 5 Layers    |
+| **Infill Density**  | 30%         |
+| **Infill Pattern**  | Gyroid      |
 
 #### Orientation & Supports
-* **Orientation:** Place the large flat side down on the print bed. The slanted/angled side should face upwards.
+* **Orientation** Use the orientation in the STEP file. The bushing bores run along the printer’s Z-axis. Print the side clamp with the lettering against the bed.
 * **Supports:** **Not required.**
 
 ---
@@ -101,18 +102,19 @@ Please use the specific settings for each part.
 ## 中文 (Chinese)
 
 此文件夹包含三种类型的钻孔夹具：
-1.  **激励振子夹具:** `driven_element_drill_jig_upper.step` & `driven_element_drill_jig_lower.step`
+1.  **激励振子夹具:** `driven_element_drill_jig.step`
 2.  **无源振子夹具:** `element_drill_jig.step`
 3.  **方管钻孔夹具** (八木主梁和 H 型框架)
 
 请对不同零件使用对应的特定设置。
 
 ### 1. 激励振子钻孔夹具
-* **零件:**
-    * `driven_element_drill_jig_upper.step`
-    * `driven_element_drill_jig_lower.step`
-* **用途:** 这两个零件（上、下）配对使用，用于夹住弯曲成型的激励振子。使用时，它们会被老虎钳夹紧以进行钻孔。
-* **注意:** 零件会承受来自老虎钳的较大压力。
+
+* **零件**　[driven_element_drill_jig.step](./driven_element_drill_jig.step) 内含夹具体和侧压板。
+* **用途**　侧压板将铝管的长、短两段直管压紧在夹具体的同一基准面上。两侧钻套同轴，孔轴线在铝管的弯曲平面内。
+* **配件**　M3x24mm 杯头内六角螺钉 3 颗，M3 六角螺母 3 颗，3.3x10x15mm 钢钻套 2 只（内径 x 外径 x 高度）。
+* **安装**　用 3 颗螺钉和螺母装上侧压板。将两只钻套从两面分别压入 Ø10.2mm 的圆孔，孔深 11mm，钻套露出 4mm。翻转夹具，确认钻套无明显晃动且不会掉出。用一根与钻套内孔滑配的直销试穿两只钻套，确认顺畅后抽出。
+* **取出钻套**　从两侧开口捏住钻套，沿孔轴线拔出。配合较紧时，先取下铝管，用 2.5mm 内六角扳手的长端从夹具端面的下斜孔顶出上钻套，从上斜孔顶出下钻套。
 
 #### 推荐打印参数
 
@@ -122,13 +124,13 @@ Please use the specific settings for each part.
 | **喷嘴直径** | 0.4mm              |
 | **层高**   | 0.2mm              |
 | **壁厚**   | 4 层                |
-| **顶部层数** | 3 层                |
-| **底部层数** | 3 层                |
-| **填充密度** | 25%                |
-| **填充图案** | 交叉层叠 (Cross Hatch) |
+| **顶部层数** | 5 层                |
+| **底部层数** | 5 层                |
+| **填充密度** | 30%                |
+| **填充图案** | 螺旋体 (Gyroid)      |
 
 #### 打印方向与支撑
-* **打印方向:** 将大平面朝下放置在打印床上，斜面朝上。
+* **打印方向**　按 STEP 文件中的方向摆放。夹具体的钻套孔沿打印机 Z 轴，侧压板的刻字面朝下。
 * **支撑:** **无须开启支撑。**
 
 ---
@@ -195,18 +197,19 @@ Please use the specific settings for each part.
 ## Deutsche (German)
 
 Dieses Verzeichnis enthält drei Arten von Bohrlehren:
-1.  **Bohrlehre für Erregerelement:** `driven_element_drill_jig_upper.step` & `driven_element_drill_jig_lower.step`
+1.  **Bohrlehre für Erregerelement:** `driven_element_drill_jig.step`
 2.  **Bohrlehre für Parasitärelemente:** `element_drill_jig.step`
 3.  **Bohrlehren für Vierkantrohre** (Yagi-Booms und H-Rahmen)
 
 Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 
 ### 1. Bohrlehre für Erregerelement
-* **Bauteile:**
-    * `driven_element_drill_jig_upper.step`
-    * `driven_element_drill_jig_lower.step`
-* **Zweck:** Diese beiden Teile (oben und unten) werden als Paar verwendet, um das gebogene Erregerelement einzuklemmen. Sie werden zum Bohren fest in einen Schraubstock gespannt.
-* **Hinweis:** Die Teile stehen unter erheblichem Druck durch den Schraubstock.
+
+* **Bauteile** [driven_element_drill_jig.step](./driven_element_drill_jig.step) enthält den Grundkörper und die seitliche Spannleiste.
+* **Zweck** Die Spannleiste drückt den kurzen und den langen geraden Rohrabschnitt an dieselbe Bezugsfläche des Grundkörpers. Die beiden fluchtenden Bohrbuchsen führen den Bohrer in der Biegeebene.
+* **Zubehör** Drei Innensechskant-Zylinderschrauben M3x24mm, drei M3-Sechskantmuttern und zwei Stahlbohrbuchsen 3,3x10x15mm (Innen-Ø x Außen-Ø x Länge).
+* **Montage** Montieren Sie die Spannleiste mit den drei Schrauben und Muttern. Drücken Sie die Buchsen von beiden Seiten in die Bohrungen mit Ø10,2mm. Bei 11mm Bohrtiefe stehen die Buchsen 4mm vor. Prüfen Sie, ob beide Buchsen beim Wenden fest sitzen. Schieben Sie einen passenden geraden Stift zur Kontrolle durch beide Buchsen und ziehen Sie ihn wieder heraus.
+* **Bohrbuchsen ausbauen** Greifen Sie die Buchsen durch die seitlichen Aussparungen und ziehen Sie sie gerade heraus. Bei festem Sitz nehmen Sie das Rohr heraus. Drücken Sie mit dem langen Schenkel eines 2,5mm-Innensechskantschlüssels durch die untere Schrägbohrung an der Stirnseite die obere Buchse heraus. Für die untere Buchse verwenden Sie die obere Schrägbohrung.
 
 #### Empfohlene Druckeinstellungen
 
@@ -216,13 +219,13 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 | **Düsendurchmesser** | 0.4mm       |
 | **Schichthöhe**      | 0.2mm       |
 | **Wandstärke**       | 4 Schichten |
-| **Obere Schichten**  | 3 Schichten |
-| **Untere Schichten** | 3 Schichten |
-| **Fülldichte**       | 25%         |
-| **Füllmuster**       | Cross Hatch |
+| **Obere Schichten**  | 5 Schichten |
+| **Untere Schichten** | 5 Schichten |
+| **Fülldichte**       | 30%         |
+| **Füllmuster**       | Gyroid      |
 
 #### Ausrichtung & Stützstrukturen
-* **Ausrichtung:** Legen Sie die große, flache Seite nach unten auf das Druckbett. Die abgeschrägte Seite sollte nach oben zeigen.
+* **Ausrichtung** Übernehmen Sie die Ausrichtung aus der STEP-Datei. Die Bohrungen für die Buchsen verlaufen parallel zur Z-Achse des Druckers. Die beschriftete Seite der Spannleiste liegt auf dem Druckbett.
 * **Stützstrukturen:** **Nicht erforderlich.**
 
 ---
@@ -289,18 +292,19 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 ## 日本語 (Japanese)
 
 このディレクトリには3種類のドリルジグ（穿孔治具）が含まれています。
-1.  **給電素子用ドリルジグ:** `driven_element_drill_jig_upper.step` & `driven_element_drill_jig_lower.step`
+1.  **給電素子用ドリルジグ:** `driven_element_drill_jig.step`
 2.  **無給電素子用ドリルジグ:** `element_drill_jig.step`
 3.  **角パイプ用ドリルジグ** (八木ブームとHフレーム)
 
 各パーツに適した設定を使用してください。
 
 ### 1. 給電素子用ドリルジグ
-* **パーツ:**
-    * `driven_element_drill_jig_upper.step`
-    * `driven_element_drill_jig_lower.step`
-* **目的:** これら2つ（上部と下部）のパーツは、曲げ加工済みの給電素子を挟み込むためにペアで使用されます。穿孔する際、万力（バイス）で強く固定されます。
-* **注意:** これらのパーツは万力によって大きな圧力を受けます。
+
+* **パーツ**　[driven_element_drill_jig.step](./driven_element_drill_jig.step) に本体と側面の押さえ板が入っています。
+* **用途**　押さえ板でパイプの短い直線部と長い直線部を本体の同じ基準面に押し当てます。両側のブッシュは同軸で、穴の軸はパイプの曲げ面内にあります。
+* **使用部品**　M3x24mmの六角穴付きボルト3本、M3六角ナット3個、3.3x10x15mmの鋼製ドリルブッシュ2個（内径 x 外径 x 長さ）。
+* **組み立て**　ボルトとナット各3個で押さえ板を取り付けます。両側からØ10.2mmの穴にブッシュを押し込みます。穴の深さは11mmで、ブッシュが4mm出ます。治具を裏返してもブッシュにがたつきがなく、抜け落ちないことを確認します。内径に合う真っすぐなピンを両方のブッシュに通し、滑らかに動くことを確認して引き抜きます。
+* **ブッシュの取り外し**　両側の切り欠きからブッシュをつまんで真っすぐ引き抜きます。固い場合はパイプを抜き、2.5mmの六角レンチの長い方を本体端面の下側の斜め穴に差し込んで上のブッシュを押し出します。下のブッシュは上側の斜め穴から押し出します。
 
 #### 推奨印刷設定
 
@@ -310,13 +314,13 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 | **ノズル径**   | 0.4mm                |
 | **積層ピッチ**  | 0.2mm                |
 | **壁の厚さ**   | 4 層                  |
-| **上部レイヤー** | 3 層                  |
-| **底部レイヤー** | 3 層                  |
-| **充填密度**   | 25%                  |
-| **充填パターン** | クロスハッチ (Cross Hatch) |
+| **上部レイヤー** | 5 層                  |
+| **底部レイヤー** | 5 層                  |
+| **充填密度**   | 30%                  |
+| **充填パターン** | ジャイロイド (Gyroid)    |
 
 #### 配置とサポート
-* **配置:** 大きな平らな面をプリントベッド側（下）に向け、傾斜している面を上に向けてください。
+* **配置**　STEPファイルの向きで印刷します。本体のブッシュ穴をプリンターのZ軸に平行にし、押さえ板は刻印面を下にします。
 * **サポート:** **不要です。**
 
 ---
