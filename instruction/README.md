@@ -84,7 +84,7 @@ Cut and drill the square tubes according to the [aluminum machining instructions
 
 | Module | Part File(s) | Material | Qty | Key Machining Notes |
 |:---|:---|:---|:---|:---|
-| **Yagi Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Square Tube | 4 of each<br>(12 total) | • Cut to length as per STEP file.<br>• Drill element holes.<br>• **Critical:** Use `hinge_drill_jig_17_5.step` on the element mounting faces. Rotate the tube 90° and use `hinge_drill_jig_10.step` or `hinge_drill_jig_13_5.step` on the same end. |
+| **Yagi Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Square Tube | 4 of each<br>(12 total) | • Cut to length as per STEP file.<br>• At each element use `boom_element_drill_jig_3_3.step` on the mounting face and its opposite, then `boom_element_drill_jig_6.step` on the sides.<br>• **Hinges and latches** Use `hinge_drill_jig_17_5.step` on the element mounting faces. Rotate the tube 90° and use `hinge_drill_jig_10.step` or `hinge_drill_jig_13_5.step` on the same end. |
 | **H-Frame** | `stacking_vertical_mast.step` | 25x25x1mm Square Tube | 4 | • Forms the two vertical legs.<br>• **Critical:** Use `mast_drill_jig_hinge.step` for the three hinge holes and `mast_drill_jig_pin.step` for the pin hole. |
 | **H-Frame** | `stacking_horizontal_spreader.step` | 30x30x1mm Square Tube | 1 | • The central horizontal spine.<br>• **Critical:** Use `spreader_drill_jig.step` for hinge holes. |
 | **Adapters** | `boom_sleeve.step` | 25x25x2.5mm Square Tube | 8 halves | Cut 25mm lengths. Split each lengthwise and trim to the STEP profile to make two U-shaped halves, each with a Ø5.2mm hole. Use two halves per T-connector. |
