@@ -18,6 +18,7 @@ Before starting, ensure you have the following basic tools:
 * Hand drill (pistol drill) or drill press
 * Hand saw for square aluminum tube
 * Tube bender and tubing cutter for 10mm OD aluminum tube
+* Two 10mm open-end wrenches if using the adjustable stop
 * Bench vise, steel rule, calipers and square
 * Manual rivet gun
 * Soldering iron for heat-set inserts and N-type sockets
@@ -41,6 +42,7 @@ This is the **first** fabrication step. The 3D-printed parts, especially the dri
 2.  Read the [general printing recommendations](../README.md#general-recommendations).
 3.  Check the print orientation and supports for each part. See [read_before_printing.md](../CAD/3d_print/element_mount/read_before_printing.md#english) for the element mount and the `README.md` in each of the other directories.
 4.  Print all required parts, paying special attention to the parts in the `drilling_jig/` directory, which are needed for Step 3.2.
+5.  For Step 5.1, the optional [stop and gauge](../CAD/3d_print/tube_bender_stop/README.md#english) can be used for all eight driven element arms. Print one bracket, one clamp plate and one gauge, and prepare the hardware listed in the printing instructions.
 
 > **Note** For manual drilling, prepare the jigs and steel bushings according to the [printing instructions](../CAD/3d_print/drilling_jig/README.md#english).
 
@@ -133,8 +135,10 @@ Each Yagi has one driven element with two identical [arms](../CAD/aluminum_pipe/
     | Intersection of the two extended straight tube axes | 34mm | 0 |
     | Center of the outer end face | 158.05mm | 16.5mm |
 
-2.  **Bend the tube.** Leave extra stock at **both ends**. Both arms bend towards the reflector in the same plane. The extended axes of the two straight sections meet 30mm from the finished inner end. The deflection of each arm is $\arctan(16.5/(158.05-34)) \approx 7.58^\circ$. With a 20mm centerline bend radius, the arc starts 32.68mm from the boom centerline, or 28.68mm from the finished inner end.
-3.  **Trim both ends.** Align the straight portions of the bent tube with the template. Mark both cuts, trim with a tubing cutter and deburr. The transverse distance between the centers of the end faces of one arm is 154.05mm. Lay the pair on the template with an **8mm** gap at the feed point. The centers of the two outer end faces should be **316.1mm** apart.
+2.  **Bend the tube.** Leave extra stock at **both ends**. Both arms bend towards the reflector in the same plane. The extended axes of the two straight sections meet 30mm from the finished inner end. The target angle of each arm after springback is $\arctan(16.5/(158.05-34)) \approx 7.58^\circ$. With a 20mm centerline bend radius, the arc starts 32.68mm from the boom centerline, or 28.68mm from the finished inner end.
+    * **Make a trial bend.** If using the [adjustable stop](../CAD/3d_print/tube_bender_stop/tube_bender_stop.step), start with an offcut from the same batch. Place the short end on the moving handle side. It must cover the full length of the shoe and clear the stop bolt. Stop when the handle first touches the bolt head. Release the handle and remove the tube.
+    * **Check the bend.** Lay the tube flat on the [bend gauge](../CAD/3d_print/tube_bender_stop/driven_element_bend_gauge.step), short end to the left and long end towards the lower right. Rest the short section against both **A** pads and slide it left until it just touches **B** or **C**. Let the long section rest freely. Retract the stop bolt if there is a gap at C, or extend it if there is a gap at B. When all four pads touch, tighten the locknut and check a second sample.
+3.  **Trim both ends.** When using the gauge, keep all four pads in contact and mark both cuts through the slots. Align the straight sections with the full-size template and check both cut positions. Trim with a tubing cutter and deburr. The transverse distance between the centers of the end faces of one arm is 154.05mm. Lay the pair on the template with an **8mm** gap at the feed point. The centers of the two outer end faces should be **316.1mm** apart.
 4.  **Clamp the arm.** Match the bend to the marking on the side clamp of the [driven element jig](../CAD/3d_print/drilling_jig/driven_element_drill_jig.step). Slide the short straight section in until it meets the stop. Lightly tighten the two screws next to the bushings, leaving the tube free to turn. Tighten the single screw at the other end until the long section seats against the reference face. Check that both straight sections touch the same face, then tighten the two screws next to the bushings alternately.
 5.  **Drill both walls.** Secure the jig. Drill Ø3.3mm from the outside through the near wall only. Keep the arm clamped and flip the entire jig 180°. Secure it again and drill the other wall through the opposite bushing. The hole center is 4.95mm from the inner end.
 6.  **Check the first arm.** Deburr both holes. Lay the bent tube flat with both straight sections touching the surface. Pass a close-fitting straight pin through the holes. Both ends of the pin should be the same height above the surface.

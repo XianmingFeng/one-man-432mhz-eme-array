@@ -71,6 +71,8 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 |:---|:---|:---|:---|
 | [driven_element_arm.step](./driven_element_arm.step) | Ø10mm round tube, 1mm wall | 8 | **Finished arm.** Leave both ends long, bend 7.58° towards the reflector on a 20mm centerline radius, then trim both ends. Drill a Ø3.3mm hole in each wall, 4.95mm from the inner end, with the hole axis in the bend plane. |
 
+For hand bending, one [adjustable stop and bend gauge](../3d_print/tube_bender_stop/README.md#english) can be used for all eight arms. Set the stop with an offcut from the same batch. Check the 7.58° bend after springback and mark both cuts through the gauge slots.
+
 The model shares the feed box origin. Rotate a copy 180° about the Y axis through the feed point for the other arm. The Ø8mm bore fits over the hexagonal ends of `feed_box_isolator`, which measure 8.10mm across the corners. This gives 0.05mm of radial interference at each corner.
 
 ---
@@ -165,6 +167,8 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 | 零件文件 (STEP) | 材料 | 阵列所需数量 | 描述与加工说明 |
 |:---|:---|:---|:---|
 | [driven_element_arm.step](./driven_element_arm.step) | Ø10mm 圆管，壁厚 1mm | 8 | **激励振子半臂成品。** 两头留长，按管中心线半径 R20mm 向反射器方向弯曲 7.58°，弯好后再修齐两端。距内端面 4.95mm，在两侧管壁各钻一个 Ø3.3mm 孔，两孔同轴，孔轴线位于弯曲平面内。 |
+
+手动弯管时，8 根半臂可共用一套[弯管器限位器和弯曲检具](../3d_print/tube_bender_stop/README.md#中文-chinese)。先用同批余料试弯，调好限位器。卸力回弹后，用检具检查 7.58° 弯角，再从两处划线槽标出切口。
 
 半臂与馈电盒共用坐标原点。复制一件，绕经过馈电中心的 Y 轴旋转 180°，即为另一臂。铝管内径 Ø8mm，`feed_box_isolator` 两侧六角插头的对角尺寸为 8.10mm，棱角处单边过盈 0.05mm。
 
@@ -261,6 +265,8 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 |:---|:---|:---|:---|
 | [driven_element_arm.step](./driven_element_arm.step) | Rundrohr Ø10mm, Wandstärke 1mm | 8 | **Fertige Dipolhälfte.** An beiden Enden Übermaß lassen, das Rohr mit einem Biegeradius von 20mm an der Rohrachse um 7,58° zum Reflektor biegen und dann beide Enden ablängen. In jede Rohrwand 4,95mm von der inneren Stirnfläche entfernt ein Loch Ø3,3mm bohren. Die gemeinsame Bohrungsachse liegt in der Biegeebene. |
 
+Beim Biegen von Hand genügt für alle acht Dipolhälften ein Satz aus [verstellbarem Anschlag und Biegelehre](../3d_print/tube_bender_stop/README.md#deutsche-german). Den Anschlag mit einem Probestück derselben Charge einstellen. Nach dem Rückfedern den Biegewinkel von 7,58° prüfen und beide Schnittstellen durch die Schlitze der Lehre markieren.
+
 Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Für die zweite Hälfte eine Kopie um 180° um die Y-Achse durch den Speisepunkt drehen. Die Sechskantzapfen an `feed_box_isolator` messen 8,10mm über Eck. Bei 8mm Rohrinnendurchmesser beträgt das radiale Übermaß an jeder Ecke 0,05mm.
 
 ---
@@ -355,6 +361,8 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 | パーツファイル (STEP) | 材質 | アレイあたりの数量 | 説明と加工ノート |
 |:---|:---|:---|:---|
 | [driven_element_arm.step](./driven_element_arm.step) | 外径10mm、肉厚1mmの丸パイプ | 8 | **アームの完成形。** 両端に余長を残し、パイプ中心線の曲げ半径を20mmとして反射器側に7.58°曲げてから、両端を切りそろえます。内端面から4.95mmの位置で両側の管壁にそれぞれ Ø3.3mm の穴を開けます。2つの穴の共通軸は曲げ平面内にあります。 |
+
+手動で曲げる場合は、8本のアームに同じ[調整式ストッパーと曲げ角度ゲージ](../3d_print/tube_bender_stop/README.md#日本語-japanese)を使えます。同じロットの端材で試し曲げをしてストッパーを調整します。スプリングバック後の角度が7.58°になっていることをゲージで確認し、2本のけがき溝から切断位置に印を付けます。
 
 アームと給電ボックスの原点は共通です。アームを複製し、給電中心を通る Y 軸の周りに180°回転させると反対側のアームになります。パイプの内径は8mm、`feed_box_isolator` 両端の六角部の対角寸法は8.10mmで、各角の半径方向の締め代は0.05mmです。
 
