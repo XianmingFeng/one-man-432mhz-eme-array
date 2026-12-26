@@ -42,7 +42,7 @@ Builders should be able to complete the entire antenna with only the most basic 
 * Hand drill (pistol drill)
 * Hand saw
 * Manual rivet gun
-* Pipe bender
+* Tube bender and tubing cutter for 10mm OD aluminum tube, with an optional [adjustable stop and bend gauge](./CAD/3d_print/tube_bender_stop/README.md#english) for the driven element arms
 * 3D Printer (All required `.step` files are available in the [`/CAD/3d_print`](/CAD/3d_print) directory)
 
 **A note on 3D Printers:** We understand that not everyone owns a 3D printer. However:

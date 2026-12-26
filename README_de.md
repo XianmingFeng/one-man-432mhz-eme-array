@@ -42,7 +42,7 @@ Bastler sollten in der Lage sein, die gesamte Antenne mit nur den grundlegendste
 * Handbohrmaschine (Pistolenbohrer)
 * Handsäge
 * Handnietzange
-* Rohrbieger
+* Rohrbieger und Rohrabschneider für Aluminiumrohr mit 10mm Außendurchmesser, wahlweise mit [verstellbarem Anschlag und Biegelehre](./CAD/3d_print/tube_bender_stop/README.md#deutsche-german) für die Dipolhälften
 * 3D-Drucker (Alle erforderlichen `.step`-Dateien finden Sie im Verzeichnis [`/CAD/3d_print`](/CAD/3d_print))
 
 **Ein Hinweis zu 3D-Druckern:** Wir verstehen, dass nicht jeder einen 3D-Drucker besitzt. Jedoch:
