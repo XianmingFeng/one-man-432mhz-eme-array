@@ -75,15 +75,15 @@
 `/CAD/aluminum_pipe/` ディレクトリ内の `.step` ファイルに従って、八木ブームと Hフレーム用のアルミ角パイプを加工します。
 
 **製作上の推奨事項:**
-* **手作業 (DIY):** 手鋸で切断し、ボール盤を使用します。ヒンジ穴や位置合わせ穴には、`/CAD/3d_print/drilling_jig/` ディレクトリの 3Dプリント治具 (例: `hinge_drill_jig.step`, `mast_drill_jig.step`) を使うことが**不可欠**です。
+* **手作業 (DIY):** 手鋸で切断し、ボール盤で穴を開けます。下表に従って[穴あけ治具](../CAD/3d_print/drilling_jig/README.md#日本語-japanese)を選び、外側から管壁を1面ずつ加工します。
 * **専門加工 (CNC):** `.step` ファイルはCAM対応で、レーザーカットやCNC切削の加工サービスへ直接送付できます。
 
 **加工概要:**
 
 | モジュール | パーツファイル | 材料 | 数量 | 主な加工メモ |
 |:---|:---|:---|:---|:---|
-| **八木ブーム** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 角パイプ | 各4<br>(合計12) | • STEPファイルどおりに長さを切断。<br>• エレメント穴を開ける。<br>• **重要:** 端部のすべてのヒンジ/ラッチ穴には `hinge_drill_jig.step` を使用。 |
-| **Hフレーム** | `stacking_vertical_mast.step` | 25x25x1mm 角パイプ | 4 | • 2本の垂直脚を構成。<br>• **重要:** ヒンジ穴には `mast_drill_jig.step` を使用。 |
+| **八木ブーム** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 角パイプ | 各4<br>(合計12) | • STEPファイルどおりに長さを切断。<br>• エレメント穴を開ける。<br>• **重要:** エレメント取付面と反対面を `hinge_drill_jig_17_5.step` で加工します。パイプを 90° 回し、同じ端部に `hinge_drill_jig_10.step` または `hinge_drill_jig_13_5.step` を使用します。 |
+| **Hフレーム** | `stacking_vertical_mast.step` | 25x25x1mm 角パイプ | 4 | • 2本の垂直脚を構成。<br>• **重要:** ヒンジ側は `mast_drill_jig_hinge.step`、ピン側は `mast_drill_jig_pin.step` を使用。 |
 | **Hフレーム** | `stacking_horizontal_spreader.step` | 30x30x1mm 角パイプ | 1 | • 中央水平スパイン。<br>• **重要:** ヒンジ穴には `spreader_drill_jig.step` を使用。 |
 | **アダプタ** | `boom_sleeve.step` | 25x25x2.5mm 角パイプ | 8 | • 20mmブームを25mm Tコネクタへ適合させる。<br>• **製作:** パイプを長手方向に半分に切る。高精度は不要。 |
 

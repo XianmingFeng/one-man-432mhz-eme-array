@@ -75,15 +75,15 @@ Use the `element_drill_jig.step` (from the `../3d_print/drilling_jig/` directory
 Machine the aluminum square tubes for the Yagi booms and the H-frame according to the `.step` files in the `/CAD/aluminum_pipe/` directory.
 
 **Manufacturing Recommendations:**
-* **Manual (DIY):** Cut parts with a hand saw and use a drill press. It is **ESSENTIAL** to use the 3D-printed jigs from the `/CAD/3d_print/drilling_jig/` directory (e.g., `hinge_drill_jig.step`, `mast_drill_jig.step`) for all hinge and alignment holes.
+* **Manual (DIY):** Cut parts with a hand saw and use a drill press. Use the [drilling jigs](../CAD/3d_print/drilling_jig/README.md#english) listed below. Drill each tube wall separately from the outside.
 * **Professional (CNC):** The `.step` files are CAM-ready and can be sent directly to a machining service for laser cutting or CNC milling.
 
 **Machining Summary:**
 
 | Module | Part File(s) | Material | Qty | Key Machining Notes |
 |:---|:---|:---|:---|:---|
-| **Yagi Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Square Tube | 4 of each<br>(12 total) | • Cut to length as per STEP file.<br>• Drill element holes.<br>• **Critical:** Use `hinge_drill_jig.step` for all hinge/latch holes at the ends. |
-| **H-Frame** | `stacking_vertical_mast.step` | 25x25x1mm Square Tube | 4 | • Forms the two vertical legs.<br>• **Critical:** Use `mast_drill_jig.step` for hinge holes. |
+| **Yagi Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Square Tube | 4 of each<br>(12 total) | • Cut to length as per STEP file.<br>• Drill element holes.<br>• **Critical:** Use `hinge_drill_jig_17_5.step` on the element mounting faces. Rotate the tube 90° and use `hinge_drill_jig_10.step` or `hinge_drill_jig_13_5.step` on the same end. |
+| **H-Frame** | `stacking_vertical_mast.step` | 25x25x1mm Square Tube | 4 | • Forms the two vertical legs.<br>• **Critical:** Use `mast_drill_jig_hinge.step` for the three hinge holes and `mast_drill_jig_pin.step` for the pin hole. |
 | **H-Frame** | `stacking_horizontal_spreader.step` | 30x30x1mm Square Tube | 1 | • The central horizontal spine.<br>• **Critical:** Use `spreader_drill_jig.step` for hinge holes. |
 | **Adapters** | `boom_sleeve.step` | 25x25x2.5mm Square Tube | 8 | • Adapts 20mm boom to 25mm T-connector.<br>• **Manufacture:** Cut tube in half *lengthwise*. Low precision required. |
 

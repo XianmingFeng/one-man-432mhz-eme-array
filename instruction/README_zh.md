@@ -75,15 +75,15 @@
 根据 `/CAD/aluminum_pipe/` 目录中的 `.step` 文件，加工用于八木主梁和H型框架的铝方管。
 
 **加工建议:**
-* **手动 (DIY):** 使用手锯切割，并使用台钻钻孔。**至关重要：** 必须使用 `/CAD/3d_print/drilling_jig/` 目录中 3D 打印的工装（如 `hinge_drill_jig.step`, `mast_drill_jig.step` 等）来钻所有铰链和对齐孔。
+* **手动 (DIY):** 使用手锯切割，并使用台钻钻孔。按下表选用[钻孔夹具](../CAD/3d_print/drilling_jig/README.md#中文-chinese)，每次从外向内钻一层管壁。
 * **专业 (CNC):** `.step` 文件是 CAM 就绪的，可直接发送给加工服务商进行激光切割或 CNC 铣削。
 
 **加工概要:**
 
 | 模块       | 零件文件                                                                       | 材料             | 数量                 | 关键加工说明                                                                           |
 |:---------|:---------------------------------------------------------------------------|:---------------|:-------------------|:---------------------------------------------------------------------------------|
-| **八木主梁** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 方管   | 每种 4 个<br>(共 12 个) | • 按 STEP 文件切割长度。<br>• 钻振子孔。<br>• **关键:** 在末端使用 `hinge_drill_jig.step` 钻所有铰链/锁扣孔。 |
-| **H型框架** | `stacking_vertical_mast.step`                                              | 25x25x1mm 方管   | 4                  | • 构成两条垂直 "腿"。<br>• **关键:** 使用 `mast_drill_jig.step` 钻铰链孔。                        |
+| **八木主梁** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 方管   | 每种 4 个<br>(共 12 个) | • 按 STEP 文件切割长度。<br>• 钻振子孔。<br>• **关键:** 先用 `hinge_drill_jig_17_5.step` 加工振子安装面及其对面。方管转 90°，同一管端按孔距换用 `hinge_drill_jig_10.step` 或 `hinge_drill_jig_13_5.step`。 |
+| **H型框架** | `stacking_vertical_mast.step`                                              | 25x25x1mm 方管   | 4                  | • 构成两条垂直 "腿"。<br>• **关键:** 用 `mast_drill_jig_hinge.step` 钻铰链端三孔，用 `mast_drill_jig_pin.step` 钻另一端的销孔。 |
 | **H型框架** | `stacking_horizontal_spreader.step`                                        | 30x30x1mm 方管   | 1                  | • 中央水平脊柱。<br>• **关键:** 使用 `spreader_drill_jig.step` 钻铰链孔。                        |
 | **适配器**  | `boom_sleeve.step`                                                         | 25x25x2.5mm 方管 | 8                  | • 用于将 20mm 主梁适配到 25mm T型接头。<br>• **制造:** 沿长度方向将管子切成两半。精度要求不高。                    |
 
