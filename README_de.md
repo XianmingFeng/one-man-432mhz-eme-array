@@ -215,7 +215,7 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
 | | Zylinderkopfschraube M3x24 | 28 |
 | | Kupfer-Kabelschuh RNB-1.25-4 | 16 |
 | | Aluminiumrohr Ø8mm für Reflektoren und Direktoren | 52 |
-| | Aluminiumrohr Ø10mm für Dipolhälften | 8 |
+| | Aluminiumrohr Ø10mm, Wandstärke 1mm ([Dipolhälften](CAD/aluminum_pipe/driven_element_arm.step)) | 8 |
 | | Koaxialleitung SVY-50-3, ein Stück je Speisebox | 4 |
 | | N-Flanschbuchse mit O-Ring | 4 |
 | | | |

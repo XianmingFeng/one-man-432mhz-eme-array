@@ -7,7 +7,7 @@
 ## English
 
 ### Overview
-This directory contains all `.step` CAD files for the 6063 aluminum alloy tubes required for the antenna array. These components form the foldable Yagi booms and the main H-shaped stacking frame.
+This directory contains STEP models of the 6063 aluminum square tubes for the folding Yagi booms and H-frame, as well as the finished driven element arms.
 
 All parts must be precisely cut to length and drilled. The provided `.step` files are dimensionally accurate and can be used for both manual (DIY) manufacturing and professional CAM processing.
 
@@ -65,12 +65,21 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 | `boom_sleeve.step` | 25x25x2.5mm Square Tube | 8               | **Boom Sleeve / Adapter.** <br> • This part adapts the 20x20mm Yagi boom to fit snugly inside the 25x25mm quick-release T-connectors. <br> • **Manufacture:** Simply cut the 25x25x2.5mm tube in half lengthwise (longitudinally). <br> • **Precision:** No high precision is required for this part. |
 
 ---
+#### Module 4 — Driven element arms (4 pairs)
+
+| Part File (STEP) | Material | Qty (per Array) | Description & Machining Notes |
+|:---|:---|:---|:---|
+| [driven_element_arm.step](./driven_element_arm.step) | Ø10mm round tube, 1mm wall | 8 | **Finished arm.** Leave both ends long, bend 7.58° towards the reflector on a 20mm centerline radius, then trim both ends. Drill a Ø3.3mm hole in each wall, 4.95mm from the inner end, with the hole axis in the bend plane. |
+
+The model shares the feed box origin. Rotate a copy 180° about the Y axis through the feed point for the other arm. The Ø8mm bore fits over the hexagonal ends of `feed_box_isolator`, which measure 8.10mm across the corners. This gives 0.05mm of radial interference at each corner.
+
+---
 ---
 
 ## 中文 (Chinese)
 
 ### 概览
-此目录包含本天线阵列所需的所有 6063 铝合金管材的 `.step` CAD 文件。这些组件用于构成可折叠的八木天线主梁 (Yagi Booms) 和 H 型主支撑框架 (H-frame)。
+此目录包含可折叠八木主梁和 H 型框架所用的 6063 铝合金方管，以及激励振子半臂的成品 STEP 模型。
 
 所有零件都必须被精确地切割到指定长度并钻孔。所提供的 `.step` 文件尺寸精确，既可用于手动 (DIY) 制造，也可直接用于专业的 CAM 加工。
 
@@ -128,12 +137,21 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 | `boom_sleeve.step` | 25x25x2.5mm 方管 | 8      | **主梁套筒 / 转接件。** <br> • 用于将 20x20mm 的八木主梁适配，使其能紧密安装在 25x25mm 内径的快装 T 型连接件中。 <br> • **制造:** 只需将 25x25x2.5mm 的管材沿长度方向（纵向）锯成两半。 <br> • **精度:** 此零件**没有高精度要求**。 |
 
 ---
+#### 模块 4　激励振子半臂（共 4 对）
+
+| 零件文件 (STEP) | 材料 | 阵列所需数量 | 描述与加工说明 |
+|:---|:---|:---|:---|
+| [driven_element_arm.step](./driven_element_arm.step) | Ø10mm 圆管，壁厚 1mm | 8 | **激励振子半臂成品。** 两头留长，按管中心线半径 R20mm 向反射器方向弯曲 7.58°，弯好后再修齐两端。距内端面 4.95mm，在两侧管壁各钻一个 Ø3.3mm 孔，两孔同轴，孔轴线位于弯曲平面内。 |
+
+半臂与馈电盒共用坐标原点。复制一件，绕经过馈电中心的 Y 轴旋转 180°，即为另一臂。铝管内径 Ø8mm，`feed_box_isolator` 两侧六角插头的对角尺寸为 8.10mm，棱角处单边过盈 0.05mm。
+
+---
 ---
 
 ## Deutsche (German)
 
 ### Übersicht
-Dieses Verzeichnis enthält alle `.step` CAD-Dateien für die 6063-Aluminiumlegierungsrohre, die für das Antennen-Array benötigt werden. Diese Komponenten bilden die faltbaren Yagi-Antennenbäume und den H-förmigen Haupt-Stacking-Rahmen.
+Dieses Verzeichnis enthält STEP-Modelle der Vierkantrohre aus der Aluminiumlegierung 6063 für die klappbaren Yagi-Booms und den H-Rahmen sowie der fertigen Dipolhälften.
 
 Alle Teile müssen präzise auf Länge zugeschnitten und gebohrt werden. Die bereitgestellten `.step`-Dateien sind maßgenau und können sowohl für die manuelle (DIY) Fertigung als auch für die professionelle CAM-Verarbeitung verwendet werden.
 
@@ -191,12 +209,21 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 | `boom_sleeve.step`  | 25x25x2.5mm Vierkantrohr | 8                 | **Boom-Hülse / Adapter.** <br> • Passt den 20x20mm Yagi-Boom an, damit er fest in die 25x25mm Schnellverschluss-T-Verbinder passt. <br> • **Herstellung:** Das 25x25x2.5mm Rohr einfach der Länge nach halbieren. <br> • **Präzision:** Für dieses Teil ist keine hohe Präzision erforderlich. |
 
 ---
+#### Modul 4 — Dipolhälften (4 Paare)
+
+| Bauteildatei (STEP) | Material | Menge (pro Array) | Beschreibung & Bearbeitungshinweise |
+|:---|:---|:---|:---|
+| [driven_element_arm.step](./driven_element_arm.step) | Rundrohr Ø10mm, Wandstärke 1mm | 8 | **Fertige Dipolhälfte.** An beiden Enden Übermaß lassen, das Rohr mit einem Biegeradius von 20mm an der Rohrachse um 7,58° zum Reflektor biegen und dann beide Enden ablängen. In jede Rohrwand 4,95mm von der inneren Stirnfläche entfernt ein Loch Ø3,3mm bohren. Die gemeinsame Bohrungsachse liegt in der Biegeebene. |
+
+Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Für die zweite Hälfte eine Kopie um 180° um die Y-Achse durch den Speisepunkt drehen. Die Sechskantzapfen an `feed_box_isolator` messen 8,10mm über Eck. Bei 8mm Rohrinnendurchmesser beträgt das radiale Übermaß an jeder Ecke 0,05mm.
+
+---
 ---
 
 ## 日本語 (Japanese)
 
 ### 概要
-このディレクトリには、アンテナアレイに必要なすべての 6063 アルミニウム合金チューブの `.step` CADファイルが含まれています。これらのコンポーネントは、折りたたみ式の八木アンテナブームと、H型メイン・スタッキングフレームを構成します。
+このディレクトリには、折りたたみ式八木ブームとHフレームに使う6063アルミ合金角パイプと、加工済みの給電素子アームのSTEPモデルが入っています。
 
 すべての部品は、指定された長さに正確に切断し、穴あけ加工する必要があります。提供される `.step` ファイルは寸法が正確であり、手動 (DIY) での製造と、専門的なCAM（キャム）加工の両方に使用できます。
 
@@ -252,3 +279,12 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 | パーツファイル (STEP)     | 材質               | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                   |
 |:-------------------|:-----------------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `boom_sleeve.step` | 25x25x2.5mm 角パイプ | 8         | **ブームスリーブ / アダプター。** <br> • 20x20mmの八木ブームを、内径25x25mmのクイックリリースT型コネクタにぴったりと適合させます。 <br> • **製造:** 25x25x2.5mmのパイプを長手方向に沿って半分に切断するだけです。 <br> • **精度:** この部品に**高い精度は要求されません**。 |
+
+---
+#### モジュール 4　給電素子のアーム（4組）
+
+| パーツファイル (STEP) | 材質 | アレイあたりの数量 | 説明と加工ノート |
+|:---|:---|:---|:---|
+| [driven_element_arm.step](./driven_element_arm.step) | 外径10mm、肉厚1mmの丸パイプ | 8 | **アームの完成形。** 両端に余長を残し、パイプ中心線の曲げ半径を20mmとして反射器側に7.58°曲げてから、両端を切りそろえます。内端面から4.95mmの位置で両側の管壁にそれぞれ Ø3.3mm の穴を開けます。2つの穴の共通軸は曲げ平面内にあります。 |
+
+アームと給電ボックスの原点は共通です。アームを複製し、給電中心を通る Y 軸の周りに180°回転させると反対側のアームになります。パイプの内径は8mm、`feed_box_isolator` 両端の六角部の対角寸法は8.10mmで、各角の半径方向の締め代は0.05mmです。
