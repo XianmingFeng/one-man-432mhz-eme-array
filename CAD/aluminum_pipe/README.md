@@ -18,9 +18,10 @@ There are two primary methods to manufacture these parts:
 **1. Manual (DIY) Machining**
 * Parts can be cut to length with a hand saw and drilled using a hand drill or drill press.
 * **Drilling Jigs (CRITICAL):** For all critical hole alignments (e.g., hinge and latch holes on the booms, hinge holes on the H-frame), it is **ESSENTIAL** to 3D print and use the corresponding drilling jigs available in the `../3d_print/drilling_jig/` directory. This ensures all folding components align and operate smoothly.
-    * Use `hinge_drill_jig.step` for Yagi boom sections.
-    * Use `mast_drill_jig.step` for the vertical masts.
-    * Use `spreader_drill_jig.step` for the horizontal spreader.
+    * Use `hinge_drill_jig_17_5.step` (P17.5) on the boom element mounting face and its opposite. Turn the tube 90° and use `hinge_drill_jig_10.step` (P10) or `hinge_drill_jig_13_5.step` (P13.5) as listed below. All hinge and latch holes are Ø4.2mm.
+    * Use `mast_drill_jig_hinge.step` for the hinge end and `mast_drill_jig_pin.step` for the pin end of each vertical mast.
+    * Use `spreader_drill_jig.step` for the Ø5.2mm hinge holes at both ends of the horizontal spreader.
+* Seat the cut end against the stop. Drill one wall at a time from the outside. Remove the bushing and turn the tube and jig together 180° to drill the opposite wall.
 
 **2. Professional (CNC) Machining**
 * The `.step` files provided are **CAM-ready**.
@@ -35,9 +36,9 @@ These components assemble to create four individual, three-section, foldable 14-
 
 | Part File (STEP)        | Material              | Qty (per Array) | Description & Machining Notes                                                                                                                                                                                                                                                     |
 |:------------------------|:----------------------|:----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm Square Tube | 4               | **Front Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the ends for folding hinges and latches. <br> • **Jig:** Must use `hinge_drill_jig.step` for manual drilling of hinge/latch holes.  |
-| `yagi_boom_middle.step` | 20x20x1mm Square Tube | 4               | **Middle Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the ends for folding hinges and latches. <br> • **Jig:** Must use `hinge_drill_jig.step` for manual drilling of hinge/latch holes. |
-| `yagi_boom_rear.step`   | 20x20x1mm Square Tube | 4               | **Rear Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the ends for folding hinges and latches. <br> • **Jig:** Must use `hinge_drill_jig.step` for manual drilling of hinge/latch holes.   |
+| `yagi_boom_front.step`  | 20x20x1mm Square Tube | 4               | **Front Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the joint end for folding hinges and latches. <br> • **Jig:** Rear end, P17.5 then P13.5. |
+| `yagi_boom_middle.step` | 20x20x1mm Square Tube | 4               | **Middle Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the ends for folding hinges and latches. <br> • **Jig:** Rear end, P17.5 then P13.5. Front end, P17.5 then P10. |
+| `yagi_boom_rear.step`   | 20x20x1mm Square Tube | 4               | **Rear Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the joint end for folding hinges and latches. <br> • **Jig:** Front end, P17.5 then P10. |
 
 ---
 #### Module 2: H-Frame (Stacking Frame) (1 Assembly total)
@@ -45,7 +46,7 @@ These components form the main folding H-frame used to stack the four Yagi anten
 
 | Part File (STEP)                    | Material              | Qty (per Array) | Description & Machining Notes                                                                                                                                                                                                                                                                                           |
 |:------------------------------------|:----------------------|:----------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm Square Tube | 4               | **Vertical Mast.** <br> • These four tubes form the two vertical "legs" of the H-frame. <br> • **Hinge Holes:** Holes at one end are for mounting the 90-degree folding hinges. <br> • **Jig:** Highly recommend using `mast_drill_jig.step` for manual drilling.                                                       |
+| `stacking_vertical_mast.step`       | 25x25x1mm Square Tube | 4               | **Vertical Mast.** <br> • These four tubes form the two vertical "legs" of the H-frame. <br> • **Hole pattern:** On each of the two opposite faces, drill three Ø5.2mm holes at the hinge end and one Ø6mm hole at the pin end. <br> • **Jig:** Highly recommend using `mast_drill_jig_hinge.step` and `mast_drill_jig_pin.step` for manual drilling. |
 | `stacking_horizontal_spreader.step` | 30x30x1mm Square Tube | 1               | **Horizontal Spreader.** <br> • This single, heavy-duty tube is the central horizontal spine that bears the weight of the entire array. <br> • **Hinge Holes:** Holes at both ends are for mounting the 90-degree folding hinges. <br> • **Jig:** Highly recommend using `spreader_drill_jig.step` for manual drilling. |
 
 ---
@@ -73,9 +74,10 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 **1. 手动 (DIY) 加工**
 * 可以使用手锯切割长度，并使用手电钻或台钻钻孔。
 * **钻孔夹具 (关键):** 对于所有关键的孔位对齐（例如，主梁上的铰链和锁扣孔，H 型框架上的铰链孔），**必须** 3D 打印并使用 `../3d_print/drilling_jig/` 目录中相应的钻孔夹具。这能确保所有折叠部件正确对齐且运行顺畅。
-    * 八木主梁 (Yagi boom) 请使用 `hinge_drill_jig.step`。
-    * 垂直梁 (Vertical mast) 请使用 `mast_drill_jig.step`。
-    * 水平梁 (Horizontal spreader) 请使用 `spreader_drill_jig.step`。
+    * 八木主梁的铰链孔和锁扣孔均为 Ø4.2mm。先用 `hinge_drill_jig_17_5.step` (P17.5) 钻振子安装面和对面的孔。将方管转 90°，按下表选用 `hinge_drill_jig_10.step` (P10) 或 `hinge_drill_jig_13_5.step` (P13.5) 钻侧面的孔。
+    * 垂直梁 (Vertical mast) 的铰链端使用 `mast_drill_jig_hinge.step`，销孔端使用 `mast_drill_jig_pin.step`。
+    * 水平梁 (Horizontal spreader) 两端的 Ø5.2mm 铰链孔均使用 `spreader_drill_jig.step`。
+* 将方管切口抵住夹具内的挡面。每次从外向内钻一层管壁，钻好一面后取出钻套，将方管连同夹具一起翻转 180°，再钻另一面。
 
 **2. 专业 (CNC) 加工**
 * 此目录中提供的 `.step` 文件是**符合 CAM 加工标准**的。
@@ -90,9 +92,9 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 
 | 零件文件 (STEP)             | 材料           | 阵列所需数量 | 描述与加工说明                                                                                                                                              |
 |:------------------------|:-------------|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm 方管 | 4      | **主梁 - 前段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 两端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 手动钻铰链/锁扣孔时，**必须**使用 `hinge_drill_jig.step`。 |
-| `yagi_boom_middle.step` | 20x20x1mm 方管 | 4      | **主梁 - 中段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 两端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 手动钻铰链/锁扣孔时，**必须**使用 `hinge_drill_jig.step`。 |
-| `yagi_boom_rear.step`   | 20x20x1mm 方管 | 4      | **主梁 - 后段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 两端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 手动钻铰链/锁扣孔时，**必须**使用 `hinge_drill_jig.step`。 |
+| `yagi_boom_front.step`  | 20x20x1mm 方管 | 4      | **主梁 - 前段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 接头端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 后端先用 P17.5，再用 P13.5。 |
+| `yagi_boom_middle.step` | 20x20x1mm 方管 | 4      | **主梁 - 中段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 两端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 后端先用 P17.5，再用 P13.5。前端先用 P17.5，再用 P10。 |
+| `yagi_boom_rear.step`   | 20x20x1mm 方管 | 4      | **主梁 - 后段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 接头端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 前端先用 P17.5，再用 P10。 |
 
 ---
 #### 模块 2: H型框架 (Stacking Frame) (共 1 套)
@@ -100,7 +102,7 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 
 | 零件文件 (STEP)                         | 材料           | 阵列所需数量 | 描述与加工说明                                                                                                                                                   |
 |:------------------------------------|:-------------|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm 方管 | 4      | **H型架垂直梁。** <br> • 这四根管子组成了 H 型框架的两条垂直“腿”。 <br> • **铰链孔:** 一端的孔洞用于安装 90 度折叠“桌腿”铰链。 <br> • **夹具:** 手动钻孔时，**强烈建议**使用 `mast_drill_jig.step`。                 |
+| `stacking_vertical_mast.step`       | 25x25x1mm 方管 | 4      | **H型架垂直梁。** <br> • 这四根管子组成了 H 型框架的两条垂直“腿”。 <br> • **孔位:** 在相对的两个面分别加工，铰链端每面 3 个 Ø5.2mm 孔，另一端每面 1 个 Ø6mm 销孔。 <br> • **夹具:** 手动钻孔时，**强烈建议**使用 `mast_drill_jig_hinge.step` 和 `mast_drill_jig_pin.step`。 |
 | `stacking_horizontal_spreader.step` | 30x30x1mm 方管 | 1      | **H型架水平梁。** <br> • 这根单独的、加强的管材是 H 型架的中央水平脊柱，承载整个阵列的重量。 <br> • **铰链孔:** 两端的孔洞用于安装 90 度折叠“桌腿”铰链。 <br> • **夹具:** 手动钻孔时，**强烈建议**使用 `spreader_drill_jig.step`。 |
 
 ---
@@ -128,9 +130,10 @@ Es gibt zwei Hauptmethoden, um diese Teile herzustellen:
 **1. Manuelle (DIY) Bearbeitung**
 * Teile können mit einer Handsäge auf Länge geschnitten und mit einer Handbohrmaschine oder Ständerbohrmaschine gebohrt werden.
 * **Bohrschablonen (ENTSCHEIDEND):** Für alle kritischen Lochausrichtungen (z. B. Scharnier- und Riegellöcher an den Booms, Scharnierlöcher am H-Rahmen) ist es **UNERLÄSSLICH**, die entsprechenden Bohrschablonen aus dem Verzeichnis `../3d_print/drilling_jig/` in 3D zu drucken und zu verwenden. Dies stellt sicher, dass alle Klappkomponenten ausgerichtet sind und reibungslos funktionieren.
-    * Verwenden Sie `hinge_drill_jig.step` für die Yagi-Boom-Abschnitte.
-    * Verwenden Sie `mast_drill_jig.step` für die vertikalen Masten.
-    * Verwenden Sie `spreader_drill_jig.step` für die horizontale Traverse.
+    * Verwenden Sie `hinge_drill_jig_17_5.step` (P17.5) für die Elementseite des Booms und die Gegenseite. Drehen Sie das Rohr um 90° und verwenden Sie je nach Rohrende `hinge_drill_jig_10.step` (P10) oder `hinge_drill_jig_13_5.step` (P13.5) gemäß der Tabelle. Alle Scharnier- und Riegelbohrungen am Boom haben Ø4,2mm.
+    * Verwenden Sie am vertikalen Mast `mast_drill_jig_hinge.step` für das Scharnier und `mast_drill_jig_pin.step` für den Sicherungsstift am anderen Ende.
+    * Verwenden Sie `spreader_drill_jig.step` für die Scharnierbohrungen mit Ø5,2mm an beiden Enden der horizontalen Traverse.
+* Schieben Sie das Rohr bis zum Anschlag ein. Bohren Sie jede Rohrwand einzeln von außen. Entnehmen Sie die Bohrbuchse und drehen Sie das Rohr mit der Bohrlehre um 180°, um die gegenüberliegende Wand zu bohren.
 
 **2. Professionelle (CNC) Bearbeitung**
 * Die bereitgestellten `.step`-Dateien sind **CAM-fähig**.
@@ -145,9 +148,9 @@ Diese Komponenten werden zu vier einzelnen, dreiteiligen, faltbaren 14-Element-Y
 
 | Bauteildatei (STEP)     | Material               | Menge (pro Array) | Beschreibung & Bearbeitungshinweise                                                                                                                                                                                                                                                                                            |
 |:------------------------|:-----------------------|:------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm Vierkantrohr | 4                 | **Vorderer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Dichte Lochgruppen an den Enden für Klappscharniere und Riegel. <br> • **Bohrschablone:** Beim manuellen Bohren der Scharnier-/Riegellöcher muss `hinge_drill_jig.step` verwendet werden.  |
-| `yagi_boom_middle.step` | 20x20x1mm Vierkantrohr | 4                 | **Mittlerer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Dichte Lochgruppen an den Enden für Klappscharniere und Riegel. <br> • **Bohrschablone:** Beim manuellen Bohren der Scharnier-/Riegellöcher muss `hinge_drill_jig.step` verwendet werden. |
-| `yagi_boom_rear.step`   | 20x20x1mm Vierkantrohr | 4                 | **Hinterer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Dichte Lochgruppen an den Enden für Klappscharniere und Riegel. <br> • **Bohrschablone:** Beim manuellen Bohren der Scharnier-/Riegellöcher muss `hinge_drill_jig.step` verwendet werden.  |
+| `yagi_boom_front.step`  | 20x20x1mm Vierkantrohr | 4                 | **Vorderer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Eng beieinanderliegende Bohrungen am Gelenkende für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am hinteren Ende erst P17.5, dann P13.5. |
+| `yagi_boom_middle.step` | 20x20x1mm Vierkantrohr | 4                 | **Mittlerer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Dichte Lochgruppen an den Enden für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am hinteren Ende erst P17.5, dann P13.5. Am vorderen Ende erst P17.5, dann P10. |
+| `yagi_boom_rear.step`   | 20x20x1mm Vierkantrohr | 4                 | **Hinterer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Eng beieinanderliegende Bohrungen am Gelenkende für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am vorderen Ende erst P17.5, dann P10. |
 
 ---
 #### Modul 2: H-Rahmen (Stacking Frame) (Insgesamt 1 Baugruppe)
@@ -155,7 +158,7 @@ Diese Komponenten bilden den faltbaren Haupt-H-Rahmen, der zur Stapelung der vie
 
 | Bauteildatei (STEP)                 | Material               | Menge (pro Array) | Beschreibung & Bearbeitungshinweise                                                                                                                                                                                                                                                                                                                                  |
 |:------------------------------------|:-----------------------|:------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm Vierkantrohr | 4                 | **Vertikaler Mast.** <br> • Diese vier Rohre bilden die beiden vertikalen "Beine" des H-Rahmens. <br> • **Scharnierlöcher:** Löcher an einem Ende zur Montage der 90-Grad-Klappscharniere. <br> • **Bohrschablone:** Beim manuellen Bohren wird dringend empfohlen, `mast_drill_jig.step` zu verwenden.                                                              |
+| `stacking_vertical_mast.step`       | 25x25x1mm Vierkantrohr | 4                 | **Vertikaler Mast.** <br> • Diese vier Rohre bilden die beiden vertikalen "Beine" des H-Rahmens. <br> • **Lochbild:** Je bearbeiteter Rohrwand drei Bohrungen Ø5,2 mm am Scharnierende und eine Bohrung Ø6 mm am Stiftende. <br> • **Bohrschablone:** Beim manuellen Bohren wird dringend empfohlen, `mast_drill_jig_hinge.step` und `mast_drill_jig_pin.step` zu verwenden. |
 | `stacking_horizontal_spreader.step` | 30x30x1mm Vierkantrohr | 1                 | **Horizontale Traverse.** <br> • Dieses einzelne, hochbelastbare Rohr ist das zentrale horizontale Rückgrat, das das Gewicht des gesamten Arrays trägt. <br> • **Scharnierlöcher:** Löcher an beiden Enden zur Montage der 90-Grad-Klappscharniere. <br> • **Bohrschablone:** Beim manuellen Bohren wird dringend empfohlen, `spreader_drill_jig.step` zu verwenden. |
 
 ---
@@ -183,9 +186,10 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 **1. 手動 (DIY) 加工**
 * 部品は手鋸で長さに切断し、ハンドドリルやボール盤で穴をあけることができます。
 * **穴あけ治具 (重要):** すべての重要な穴の位置合わせ（例: ブームのヒンジやラッチの穴、Hフレームのヒンジ穴）には、`../3d_print/drilling_jig/` ディレクトリにある対応する穴あけ治具を3Dプリントして**必ず使用**してください。これにより、すべての折りたたみコンポーネントが正しく位置合わせされ、スムーズに動作することが保証されます。
-    * 八木ブーム（Yagi boom）には `hinge_drill_jig.step` を使用します。
-    * 垂直マスト（Vertical mast）には `mast_drill_jig.step` を使用します。
-    * 水平スプレッダー（Horizontal spreader）には `spreader_drill_jig.step` を使用します。
+    * 八木ブームのヒンジ穴とラッチ穴はすべてØ4.2mmです。エレメント取付面とその反対面には `hinge_drill_jig_17_5.step` (P17.5) を使用します。角パイプを90°回し、側面には下表に従って `hinge_drill_jig_10.step` (P10) または `hinge_drill_jig_13_5.step` (P13.5) を使用します。
+    * 垂直マストのヒンジ側には `mast_drill_jig_hinge.step`、ピン側には `mast_drill_jig_pin.step` を使用します。
+    * 水平スプレッダーの両端のØ5.2mmのヒンジ穴には `spreader_drill_jig.step` を使用します。
+* 角パイプの切断面を治具の突き当てに合わせます。外側から片側の管壁だけに穴を開け、ブッシュを抜いてから治具ごと180°回し、反対側も外側から加工します。
 
 **2. 専門業者 (CNC) 加工**
 * 提供されている `.step` ファイルは**CAM対応**です。
@@ -200,9 +204,9 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 
 | パーツファイル (STEP)          | 材質             | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                                        |
 |:------------------------|:---------------|:----------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm 角パイプ | 4         | **ブーム - フロントセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 両端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 手動でヒンジ/ラッチの穴をあける際は、**必ず** `hinge_drill_jig.step` を使用してください。 |
-| `yagi_boom_middle.step` | 20x20x1mm 角パイプ | 4         | **ブーム - ミドルセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 両端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 手動でヒンジ/ラッチの穴をあける際は、**必ず** `hinge_drill_jig.step` を使用してください。  |
-| `yagi_boom_rear.step`   | 20x20x1mm 角パイプ | 4         | **ブーム - リアセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 両端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 手動でヒンジ/ラッチの穴をあける際は、**必ず** `hinge_drill_jig.step` を使用してください。   |
+| `yagi_boom_front.step`  | 20x20x1mm 角パイプ | 4         | **ブーム - フロントセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 接合端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 後端は P17.5、次に P13.5。 |
+| `yagi_boom_middle.step` | 20x20x1mm 角パイプ | 4         | **ブーム - ミドルセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 両端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 後端は P17.5、次に P13.5。前端は P17.5、次に P10。 |
+| `yagi_boom_rear.step`   | 20x20x1mm 角パイプ | 4         | **ブーム - リアセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 接合端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 前端は P17.5、次に P10。 |
 
 ---
 #### モジュール 2: Hフレーム (Stacking Frame) (合計 1 セット)
@@ -210,7 +214,7 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 
 | パーツファイル (STEP)                      | 材質             | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                               |
 |:------------------------------------|:---------------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm 角パイプ | 4         | **垂直マスト。** <br> • これら4本のパイプがHフレームの2本の垂直な「脚」を構成します。 <br> • **ヒンジ用の穴:** 一方の端にある穴は、90度折りたたみヒンジを取り付けるためのものです。 <br> • **治具:** 手動で穴をあける際は、`mast_drill_jig.step` の使用を**強く推奨**します。             |
+| `stacking_vertical_mast.step`       | 25x25x1mm 角パイプ | 4         | **垂直マスト。** <br> • これら4本のパイプがHフレームの2本の垂直な「脚」を構成します。 <br> • **穴位置:** 片面につきヒンジ側に Ø5.2 mm の穴を 3 個、ピン側に Ø6 mm の穴を 1 個開けます。 <br> • **治具:** 手動で穴をあける際は、`mast_drill_jig_hinge.step` と `mast_drill_jig_pin.step` の使用を**強く推奨**します。 |
 | `stacking_horizontal_spreader.step` | 30x30x1mm 角パイプ | 1         | **水平スプレッダー。** <br> • この1本の頑丈なパイプは、アレイ全体の重量を支える中央の水平な背骨となります。 <br> • **ヒンジ用の穴:** 両端にある穴は、90度折りたたみヒンジを取り付けるためのものです。 <br> • **治具:** 手動で穴をあける際は、`spreader_drill_jig.step` の使用を**強く推奨**します。 |
 
 ---

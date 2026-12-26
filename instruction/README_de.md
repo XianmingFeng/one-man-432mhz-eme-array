@@ -75,15 +75,15 @@ Verwenden Sie `element_drill_jig.step` (aus dem Verzeichnis `../3d_print/drillin
 Bearbeiten Sie die Aluminium-Vierkantrohre für die Yagi-Booms und den H-Frame gemäß den `.step` Dateien im Verzeichnis `/CAD/aluminum_pipe/`.
 
 **Fertigungsempfehlungen:**
-* **Manuell (DIY):** Schneiden Sie die Teile mit einer Handsäge und verwenden Sie eine Ständerbohrmaschine. Für alle Scharnier- und Ausrichtungslöcher ist es **ENTSCHEIDEND**, die 3D-gedruckten Schablonen aus dem Verzeichnis `/CAD/3d_print/drilling_jig/` zu verwenden (z. B. `hinge_drill_jig.step`, `mast_drill_jig.step`).
+* **Manuell (DIY):** Schneiden Sie die Teile mit einer Handsäge zu. Verwenden Sie eine Ständerbohrmaschine und die unten aufgeführten [Bohrlehren](../CAD/3d_print/drilling_jig/README.md#deutsche-german). Bohren Sie jede Rohrwand einzeln von außen.
 * **Professionell (CNC):** Die `.step` Dateien sind CAM-fähig und können direkt an einen Bearbeitungsdienst für Laserschneiden oder CNC-Fräsen gesendet werden.
 
 **Bearbeitungsübersicht:**
 
 | Modul | Teiledatei(en) | Material | Menge | Wichtige Bearbeitungshinweise |
 |:---|:---|:---|:---|:---|
-| **Yagi-Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Vierkantrohr | Je 4<br>(12 insgesamt) | • Gemäß STEP-Datei auf Länge schneiden.<br>• Elementlöcher bohren.<br>• **Entscheidend:** Für alle Scharnier-/Riegellöcher an den Enden `hinge_drill_jig.step` verwenden. |
-| **H-Frame** | `stacking_vertical_mast.step` | 25x25x1mm Vierkantrohr | 4 | • Bildet die beiden vertikalen Beine.<br>• **Entscheidend:** Für Scharnierlöcher `mast_drill_jig.step` verwenden. |
+| **Yagi-Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Vierkantrohr | Je 4<br>(12 insgesamt) | • Gemäß STEP-Datei auf Länge schneiden.<br>• Elementlöcher bohren.<br>• **Entscheidend:** Die Elementseiten mit `hinge_drill_jig_17_5.step` bohren. Rohr um 90° drehen und dasselbe Ende mit `hinge_drill_jig_10.step` oder `hinge_drill_jig_13_5.step` bearbeiten. |
+| **H-Frame** | `stacking_vertical_mast.step` | 25x25x1mm Vierkantrohr | 4 | • Bildet die beiden vertikalen Beine.<br>• **Entscheidend:** `mast_drill_jig_hinge.step` am Scharnierende und `mast_drill_jig_pin.step` am Stiftende verwenden. |
 | **H-Frame** | `stacking_horizontal_spreader.step` | 30x30x1mm Vierkantrohr | 1 | • Zentraler horizontaler Träger.<br>• **Entscheidend:** Für Scharnierlöcher `spreader_drill_jig.step` verwenden. |
 | **Adapter** | `boom_sleeve.step` | 25x25x2.5mm Vierkantrohr | 8 | • Passt den 20mm Boom an den 25mm T-Verbinder an.<br>• **Herstellung:** Rohr der Länge nach halbieren. Geringe Präzision ausreichend. |
 
