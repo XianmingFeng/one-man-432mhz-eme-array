@@ -123,7 +123,7 @@ This section covers the assembly of the main modules.
 
 #### Bending the Driven Element (DE)
 
-Each Yagi has one driven element with two arms. Make four pairs, eight arms in all, from 10mm OD aluminum tube. The inner end of each arm faces the feed point.
+Each Yagi has one driven element with two identical [arms](../CAD/aluminum_pipe/driven_element_arm.step). Make four pairs, eight arms in all, from 10mm OD aluminum tube with a 1mm wall. The inner end of each arm faces the feed point.
 
 1.  **Lay out a full-size template.** Draw the boom centerline and a line perpendicular to it through the feed point. Mark the following points on both sides of the boom.
 

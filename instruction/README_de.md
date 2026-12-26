@@ -123,7 +123,7 @@ Dieser Abschnitt behandelt die Montage der Hauptmodule.
 
 #### Dipolhälften biegen
 
-Das gespeiste Element (DE) jeder Yagi besteht aus zwei Dipolhälften. Fertigen Sie aus Aluminiumrohr mit 10mm Außendurchmesser vier Paare, insgesamt acht Hälften. Das innere Ende liegt am Speisepunkt.
+Das gespeiste Element (DE) jeder Yagi besteht aus zwei identischen [Dipolhälften](../CAD/aluminum_pipe/driven_element_arm.step). Fertigen Sie aus Aluminiumrohr mit 10mm Außendurchmesser und 1mm Wandstärke vier Paare, insgesamt acht Hälften. Das innere Ende liegt am Speisepunkt.
 
 1.  **Zeichnung im Maßstab 1:1 anfertigen.** Zeichnen Sie die Mittellinie des Booms und durch den Speisepunkt eine Senkrechte dazu. Tragen Sie die folgenden Punkte auf beiden Seiten des Booms ein.
 

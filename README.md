@@ -219,7 +219,7 @@ This is a partial BOM and will be updated as the project progresses.
 |                               | Socket Head Cap Screw M3x24                          | 28  |
 |                               | Copper Terminal Lug RNB-1.25-4                       | 16  |
 |                               | Ø8mm aluminum tubes for reflectors and directors     | 52  |
-|                               | Ø10mm aluminum tubes for driven element arms         | 8   |
+|                               | Ø10mm aluminum tube, 1mm wall ([driven element arms](CAD/aluminum_pipe/driven_element_arm.step))         | 8   |
 |                               | SVY-50-3 coaxial cable sections, one per feed box    | 4   |
 |                               | N-type flange sockets with O-rings                   | 4   |
 |                               |                                                      |     |
