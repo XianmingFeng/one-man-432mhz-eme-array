@@ -84,7 +84,7 @@
 
 | モジュール | パーツファイル | 材料 | 数量 | 主な加工メモ |
 |:---|:---|:---|:---|:---|
-| **八木ブーム** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 角パイプ | 各4<br>(合計12) | • STEPファイルどおりに長さを切断。<br>• エレメント穴を開ける。<br>• **重要:** エレメント取付面と反対面を `hinge_drill_jig_17_5.step` で加工します。パイプを 90° 回し、同じ端部に `hinge_drill_jig_10.step` または `hinge_drill_jig_13_5.step` を使用します。 |
+| **八木ブーム** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 角パイプ | 各4<br>(合計12) | • STEPファイルどおりに長さを切断。<br>• エレメント穴は `boom_element_drill_jig_3_3.step` で取付面とその反対面を、`boom_element_drill_jig_6.step` で両側面を加工します。<br>• **ヒンジ穴とラッチ穴**　エレメント取付面と反対面を `hinge_drill_jig_17_5.step` で加工します。パイプを 90° 回し、同じ端部に `hinge_drill_jig_10.step` または `hinge_drill_jig_13_5.step` を使用します。 |
 | **Hフレーム** | `stacking_vertical_mast.step` | 25x25x1mm 角パイプ | 4 | • 2本の垂直脚を構成。<br>• **重要:** ヒンジ側は `mast_drill_jig_hinge.step`、ピン側は `mast_drill_jig_pin.step` を使用。 |
 | **Hフレーム** | `stacking_horizontal_spreader.step` | 30x30x1mm 角パイプ | 1 | • 中央水平スパイン。<br>• **重要:** ヒンジ穴には `spreader_drill_jig.step` を使用。 |
 | **アダプタ** | `boom_sleeve.step` | 25x25x2.5mm 角パイプ | 8個 | 長さ25mmに切った角パイプを縦に二分し、STEPの形状に合わせて各片をコの字形に仕上げます。各片にØ5.2mmの穴を開け、T字コネクタ1個に2枚ずつ使います。 |

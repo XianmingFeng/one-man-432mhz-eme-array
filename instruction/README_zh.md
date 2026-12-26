@@ -84,7 +84,7 @@
 
 | 模块       | 零件文件                                                                       | 材料             | 数量                 | 关键加工说明                                                                           |
 |:---------|:---------------------------------------------------------------------------|:---------------|:-------------------|:---------------------------------------------------------------------------------|
-| **八木主梁** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 方管   | 每种 4 个<br>(共 12 个) | • 按 STEP 文件切割长度。<br>• 钻振子孔。<br>• **关键:** 先用 `hinge_drill_jig_17_5.step` 加工振子安装面及其对面。方管转 90°，同一管端按孔距换用 `hinge_drill_jig_10.step` 或 `hinge_drill_jig_13_5.step`。 |
+| **八木主梁** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm 方管   | 每种 4 个<br>(共 12 个) | • 按 STEP 文件切割长度。<br>• 振子孔用 `boom_element_drill_jig_3_3.step` 钻安装面和对面，换 `boom_element_drill_jig_6.step` 钻两侧。<br>• **铰链和锁扣孔**　先用 `hinge_drill_jig_17_5.step` 加工振子安装面及其对面。方管转 90°，同一管端按孔距换用 `hinge_drill_jig_10.step` 或 `hinge_drill_jig_13_5.step`。 |
 | **H型框架** | `stacking_vertical_mast.step`                                              | 25x25x1mm 方管   | 4                  | • 构成两条垂直 "腿"。<br>• **关键:** 用 `mast_drill_jig_hinge.step` 钻铰链端三孔，用 `mast_drill_jig_pin.step` 钻另一端的销孔。 |
 | **H型框架** | `stacking_horizontal_spreader.step`                                        | 30x30x1mm 方管   | 1                  | • 中央水平脊柱。<br>• **关键:** 使用 `spreader_drill_jig.step` 钻铰链孔。                        |
 | **适配器** | `boom_sleeve.step` | 25x25x2.5mm 方管 | 8 片 | 每段长 25mm，沿管长方向剖开，按 STEP 修成两片带 Ø5.2mm 孔的 U 形衬套。每个 T 形接头用 2 片。 |

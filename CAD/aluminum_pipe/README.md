@@ -21,7 +21,7 @@ There are two primary methods to manufacture these parts:
     * Use `hinge_drill_jig_17_5.step` (P17.5) on the boom element mounting face and its opposite. Turn the tube 90° and use `hinge_drill_jig_10.step` (P10) or `hinge_drill_jig_13_5.step` (P13.5) as listed below. All hinge and latch holes are Ø4.2mm.
     * Use `mast_drill_jig_hinge.step` for the hinge end and `mast_drill_jig_pin.step` for the pin end of each vertical mast.
     * Use `spreader_drill_jig.step` for the Ø5.2mm hinge holes at both ends of the horizontal spreader.
-* Seat the cut end against the stop. Drill one wall at a time from the outside. Remove the bushing and turn the tube and jig together 180° to drill the opposite wall.
+* For the tube ends, seat the cut end against the stop. Drill one wall at a time from the outside. Remove the bushing and turn the tube and jig together 180° to drill the opposite wall.
 
 **2. Professional (CNC) Machining**
 * The `.step` files provided are **CAM-ready**.
@@ -36,9 +36,16 @@ These components assemble to create four individual, three-section, foldable 14-
 
 | Part File (STEP)        | Material              | Qty (per Array) | Description & Machining Notes                                                                                                                                                                                                                                                     |
 |:------------------------|:----------------------|:----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm Square Tube | 4               | **Front Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the joint end for folding hinges and latches. <br> • **Jig:** Rear end, P17.5 then P13.5. |
-| `yagi_boom_middle.step` | 20x20x1mm Square Tube | 4               | **Middle Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the ends for folding hinges and latches. <br> • **Jig:** Rear end, P17.5 then P13.5. Front end, P17.5 then P10. |
-| `yagi_boom_rear.step`   | 20x20x1mm Square Tube | 4               | **Rear Boom Section.** <br> • **Element Holes:** Spaced holes for antenna elements. <br> • **Hinge/Latch Holes:** Densely clustered holes at the joint end for folding hinges and latches. <br> • **Jig:** Front end, P17.5 then P10. |
+| `yagi_boom_front.step`  | 20x20x1mm Square Tube | 4               | **Front Boom Section.** <br> • **Element Holes:** D9–D12 (151.5, 442.5, 724.5, 957.5 mm) <br> • **Hinge/Latch Holes:** Densely clustered holes at the joint end for folding hinges and latches. <br> • **Jig:** Rear end, P17.5 then P13.5. |
+| `yagi_boom_middle.step` | 20x20x1mm Square Tube | 4               | **Middle Boom Section.** <br> • **Element Holes:** D6–D8 (189.5, 474.5, 761.5 mm) <br> • **Hinge/Latch Holes:** Densely clustered holes at the ends for folding hinges and latches. <br> • **Jig:** Rear end, P17.5 then P13.5. Front end, P17.5 then P10. |
+| `yagi_boom_rear.step`   | 20x20x1mm Square Tube | 4               | **Rear Boom Section.** <br> • **Element Holes:** Refl, DE, D1–D5 (40, 144.5, 193, 286, 468, 681, 928 mm) <br> • **Hinge/Latch Holes:** Densely clustered holes at the joint end for folding hinges and latches. <br> • **Jig:** Front end, P17.5 then P10. |
+
+**Boom element holes**
+
+Measure each hole center from the **rear cut end of that section**, towards D12. The rear end faces the reflector. Use a square to scribe a transverse line on the side of the tube at each position. Drill all Ø3.3mm holes in a section before changing jigs. Try the first pair on an offcut and check that the bushings stay seated when turned over and that the Ø3.2mm pin slides through both holes.
+
+1. **Mounting face and opposite face** Slide [boom_element_drill_jig_3_3.step](../3d_print/drilling_jig/boom_element_drill_jig_3_3.step) along the tube until the line passes through both tips of the diamond window. Tighten the screws alternately and recheck the line. Secure the jig and drill one wall from the outside with a Ø3.3mm bit. Keep the jaws tight, turn the tube and jig over together and secure them again. Drill the other wall through the second bushing.
+2. **Side holes** Deburr the holes, rotate the tube 90° and fit [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step). Pass a Ø3.2mm pin through the side openings and both Ø3.3mm holes. Tighten the screws, **withdraw the pin** and drill the two Ø6mm holes from the outside, one wall at a time.
 
 ---
 #### Module 2: H-Frame (Stacking Frame) (1 Assembly total)
@@ -77,7 +84,7 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
     * 八木主梁的铰链孔和锁扣孔均为 Ø4.2mm。先用 `hinge_drill_jig_17_5.step` (P17.5) 钻振子安装面和对面的孔。将方管转 90°，按下表选用 `hinge_drill_jig_10.step` (P10) 或 `hinge_drill_jig_13_5.step` (P13.5) 钻侧面的孔。
     * 垂直梁 (Vertical mast) 的铰链端使用 `mast_drill_jig_hinge.step`，销孔端使用 `mast_drill_jig_pin.step`。
     * 水平梁 (Horizontal spreader) 两端的 Ø5.2mm 铰链孔均使用 `spreader_drill_jig.step`。
-* 将方管切口抵住夹具内的挡面。每次从外向内钻一层管壁，钻好一面后取出钻套，将方管连同夹具一起翻转 180°，再钻另一面。
+* 加工管端孔时，将方管切口抵住夹具内的挡面。每次从外向内钻一层管壁，钻好一面后取出钻套，将方管连同夹具一起翻转 180°，再钻另一面。
 
 **2. 专业 (CNC) 加工**
 * 此目录中提供的 `.step` 文件是**符合 CAM 加工标准**的。
@@ -92,9 +99,16 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 
 | 零件文件 (STEP)             | 材料           | 阵列所需数量 | 描述与加工说明                                                                                                                                              |
 |:------------------------|:-------------|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm 方管 | 4      | **主梁 - 前段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 接头端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 后端先用 P17.5，再用 P13.5。 |
-| `yagi_boom_middle.step` | 20x20x1mm 方管 | 4      | **主梁 - 中段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 两端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 后端先用 P17.5，再用 P13.5。前端先用 P17.5，再用 P10。 |
-| `yagi_boom_rear.step`   | 20x20x1mm 方管 | 4      | **主梁 - 后段。** <br> • **振子孔:** 沿主梁分布的孔洞，用于安装天线振子。 <br> • **铰链/锁扣孔:** 接头端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 前端先用 P17.5，再用 P10。 |
+| `yagi_boom_front.step`  | 20x20x1mm 方管 | 4      | **主梁 - 前段。** <br> • **振子孔:** D9–D12 (151.5、442.5、724.5、957.5 mm) <br> • **铰链/锁扣孔:** 接头端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 后端先用 P17.5，再用 P13.5。 |
+| `yagi_boom_middle.step` | 20x20x1mm 方管 | 4      | **主梁 - 中段。** <br> • **振子孔:** D6–D8 (189.5、474.5、761.5 mm) <br> • **铰链/锁扣孔:** 两端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 后端先用 P17.5，再用 P13.5。前端先用 P17.5，再用 P10。 |
+| `yagi_boom_rear.step`   | 20x20x1mm 方管 | 4      | **主梁 - 后段。** <br> • **振子孔:** Refl、DE、D1–D5 (40、144.5、193、286、468、681、928 mm) <br> • **铰链/锁扣孔:** 接头端密集的孔洞，用于安装折叠铰链和弹簧锁扣。 <br> • **夹具:** 前端先用 P17.5，再用 P10。 |
+
+**主梁振子孔**
+
+上表的振子孔位从**各段方管的后端面**量至孔中心。朝向反射器的一端为后端。按表中尺寸，用角尺在方管侧面划横线。先用同规格的余料试钻一组，确认翻面时钻套不会掉出，Ø3.2mm 定位销能顺畅穿过两壁的孔。每段的 Ø3.3mm 孔全部钻完后再换夹具。
+
+1. **振子安装面和对面**　沿方管滑动 [boom_element_drill_jig_3_3.step](../3d_print/drilling_jig/boom_element_drill_jig_3_3.step)，使划线对准菱形窗口的上、下两个尖角。交替拧紧两颗螺钉，复核划线。固定好夹具，用 Ø3.3mm 钻头从外向内钻透一层管壁。保持夹紧，将方管连同夹具翻转 180°，重新固定后从另一只钻套钻对面。
+2. **两侧孔**　清除孔口毛刺，将方管转 90°，换上 [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step)。将 Ø3.2mm 定位销穿过夹具两侧的开口和方管上已钻好的两个 Ø3.3mm 孔。拧紧螺钉，**抽出定位销**，按同样的方法从两侧分别钻 Ø6mm 孔。
 
 ---
 #### 模块 2: H型框架 (Stacking Frame) (共 1 套)
@@ -133,7 +147,7 @@ Es gibt zwei Hauptmethoden, um diese Teile herzustellen:
     * Verwenden Sie `hinge_drill_jig_17_5.step` (P17.5) für die Elementseite des Booms und die Gegenseite. Drehen Sie das Rohr um 90° und verwenden Sie je nach Rohrende `hinge_drill_jig_10.step` (P10) oder `hinge_drill_jig_13_5.step` (P13.5) gemäß der Tabelle. Alle Scharnier- und Riegelbohrungen am Boom haben Ø4,2mm.
     * Verwenden Sie am vertikalen Mast `mast_drill_jig_hinge.step` für das Scharnier und `mast_drill_jig_pin.step` für den Sicherungsstift am anderen Ende.
     * Verwenden Sie `spreader_drill_jig.step` für die Scharnierbohrungen mit Ø5,2mm an beiden Enden der horizontalen Traverse.
-* Schieben Sie das Rohr bis zum Anschlag ein. Bohren Sie jede Rohrwand einzeln von außen. Entnehmen Sie die Bohrbuchse und drehen Sie das Rohr mit der Bohrlehre um 180°, um die gegenüberliegende Wand zu bohren.
+* Für die Bohrungen an den Rohrenden schieben Sie das Rohr bis zum Anschlag ein. Bohren Sie jede Rohrwand einzeln von außen. Entnehmen Sie die Bohrbuchse und drehen Sie das Rohr mit der Bohrlehre um 180°, um die gegenüberliegende Wand zu bohren.
 
 **2. Professionelle (CNC) Bearbeitung**
 * Die bereitgestellten `.step`-Dateien sind **CAM-fähig**.
@@ -148,9 +162,16 @@ Diese Komponenten werden zu vier einzelnen, dreiteiligen, faltbaren 14-Element-Y
 
 | Bauteildatei (STEP)     | Material               | Menge (pro Array) | Beschreibung & Bearbeitungshinweise                                                                                                                                                                                                                                                                                            |
 |:------------------------|:-----------------------|:------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm Vierkantrohr | 4                 | **Vorderer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Eng beieinanderliegende Bohrungen am Gelenkende für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am hinteren Ende erst P17.5, dann P13.5. |
-| `yagi_boom_middle.step` | 20x20x1mm Vierkantrohr | 4                 | **Mittlerer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Dichte Lochgruppen an den Enden für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am hinteren Ende erst P17.5, dann P13.5. Am vorderen Ende erst P17.5, dann P10. |
-| `yagi_boom_rear.step`   | 20x20x1mm Vierkantrohr | 4                 | **Hinterer Boom-Abschnitt.** <br> • **Elementlöcher:** Löcher zur Montage der Antennenelemente. <br> • **Scharnier-/Riegellöcher:** Eng beieinanderliegende Bohrungen am Gelenkende für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am vorderen Ende erst P17.5, dann P10. |
+| `yagi_boom_front.step`  | 20x20x1mm Vierkantrohr | 4                 | **Vorderer Boom-Abschnitt.** <br> • **Elementlöcher:** D9–D12 (151,5 / 442,5 / 724,5 / 957,5 mm) <br> • **Scharnier-/Riegellöcher:** Eng beieinanderliegende Bohrungen am Gelenkende für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am hinteren Ende erst P17.5, dann P13.5. |
+| `yagi_boom_middle.step` | 20x20x1mm Vierkantrohr | 4                 | **Mittlerer Boom-Abschnitt.** <br> • **Elementlöcher:** D6–D8 (189,5 / 474,5 / 761,5 mm) <br> • **Scharnier-/Riegellöcher:** Dichte Lochgruppen an den Enden für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am hinteren Ende erst P17.5, dann P13.5. Am vorderen Ende erst P17.5, dann P10. |
+| `yagi_boom_rear.step`   | 20x20x1mm Vierkantrohr | 4                 | **Hinterer Boom-Abschnitt.** <br> • **Elementlöcher:** Refl, DE, D1–D5 (40 / 144,5 / 193 / 286 / 468 / 681 / 928 mm) <br> • **Scharnier-/Riegellöcher:** Eng beieinanderliegende Bohrungen am Gelenkende für Klappscharniere und Riegel. <br> • **Bohrschablone:** Am vorderen Ende erst P17.5, dann P10. |
+
+**Elementbohrungen am Boom**
+
+Messen Sie die Lochmitten in der Tabelle vom **hinteren Ende des jeweiligen Rohrabschnitts** aus in Richtung D12. Das hintere Ende zeigt zum Reflektor. Reißen Sie jede Position mit einem Winkel quer auf der Seitenfläche an. Bohren Sie das erste Lochpaar zur Probe in ein Reststück. Prüfen Sie, ob die Buchsen beim Wenden fest sitzen und der Stift Ø3,2mm durch beide Bohrungen gleitet. Bohren Sie alle Ø3,3mm-Löcher eines Abschnitts, bevor Sie die Lehre wechseln.
+
+1. **Elementseite und Gegenseite** Verschieben Sie [boom_element_drill_jig_3_3.step](../3d_print/drilling_jig/boom_element_drill_jig_3_3.step), bis der Anriss durch die obere und untere Spitze des rautenförmigen Fensters verläuft. Ziehen Sie beide Schrauben abwechselnd an und prüfen Sie den Anriss. Spannen Sie die Lehre fest und bohren Sie mit Ø3,3mm von außen durch eine Rohrwand. Lassen Sie das Rohr in der Lehre eingespannt. Drehen Sie beides um 180°, spannen Sie die Lehre erneut fest und bohren Sie durch die zweite Buchse.
+2. **Seitenflächen** Entgraten Sie die Bohrungen und drehen Sie das Rohr um 90°. Setzen Sie [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step) an. Schieben Sie den Stift Ø3,2mm durch beide seitlichen Öffnungen der Lehre und die beiden Ø3,3mm-Bohrungen im Rohr. Ziehen Sie die Schrauben an und **entfernen Sie den Stift**. Bohren Sie die beiden Ø6mm-Löcher wie oben einzeln von außen.
 
 ---
 #### Modul 2: H-Rahmen (Stacking Frame) (Insgesamt 1 Baugruppe)
@@ -189,7 +210,7 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
     * 八木ブームのヒンジ穴とラッチ穴はすべてØ4.2mmです。エレメント取付面とその反対面には `hinge_drill_jig_17_5.step` (P17.5) を使用します。角パイプを90°回し、側面には下表に従って `hinge_drill_jig_10.step` (P10) または `hinge_drill_jig_13_5.step` (P13.5) を使用します。
     * 垂直マストのヒンジ側には `mast_drill_jig_hinge.step`、ピン側には `mast_drill_jig_pin.step` を使用します。
     * 水平スプレッダーの両端のØ5.2mmのヒンジ穴には `spreader_drill_jig.step` を使用します。
-* 角パイプの切断面を治具の突き当てに合わせます。外側から片側の管壁だけに穴を開け、ブッシュを抜いてから治具ごと180°回し、反対側も外側から加工します。
+* 端部の穴を加工するときは、角パイプの切断面を治具の突き当てに合わせます。外側から片側の管壁だけに穴を開け、ブッシュを抜いてから治具ごと180°回し、反対側も外側から加工します。
 
 **2. 専門業者 (CNC) 加工**
 * 提供されている `.step` ファイルは**CAM対応**です。
@@ -204,9 +225,16 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 
 | パーツファイル (STEP)          | 材質             | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                                        |
 |:------------------------|:---------------|:----------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `yagi_boom_front.step`  | 20x20x1mm 角パイプ | 4         | **ブーム - フロントセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 接合端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 後端は P17.5、次に P13.5。 |
-| `yagi_boom_middle.step` | 20x20x1mm 角パイプ | 4         | **ブーム - ミドルセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 両端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 後端は P17.5、次に P13.5。前端は P17.5、次に P10。 |
-| `yagi_boom_rear.step`   | 20x20x1mm 角パイプ | 4         | **ブーム - リアセクション。** <br> • **エレメント用の穴:** アンテナエレメント（素子）を取り付けるための穴。 <br> • **ヒンジ/ラッチ用の穴:** 接合端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 前端は P17.5、次に P10。 |
+| `yagi_boom_front.step`  | 20x20x1mm 角パイプ | 4         | **ブーム - フロントセクション。** <br> • **エレメント用の穴:** D9–D12 (151.5、442.5、724.5、957.5 mm) <br> • **ヒンジ/ラッチ用の穴:** 接合端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 後端は P17.5、次に P13.5。 |
+| `yagi_boom_middle.step` | 20x20x1mm 角パイプ | 4         | **ブーム - ミドルセクション。** <br> • **エレメント用の穴:** D6–D8 (189.5、474.5、761.5 mm) <br> • **ヒンジ/ラッチ用の穴:** 両端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 後端は P17.5、次に P13.5。前端は P17.5、次に P10。 |
+| `yagi_boom_rear.step`   | 20x20x1mm 角パイプ | 4         | **ブーム - リアセクション。** <br> • **エレメント用の穴:** Refl、DE、D1–D5 (40、144.5、193、286、468、681、928 mm) <br> • **ヒンジ/ラッチ用の穴:** 接合端に集中している穴は、折りたたみヒンジとラッチ用。 <br> • **治具:** 前端は P17.5、次に P10。 |
+
+**ブームのエレメント取付穴**
+
+表の寸法は、**各パイプの後端面**から穴の中心までの距離です。反射器側を後端とし、D12 に向かって測ります。差し金を使い、各位置でパイプの側面に長手方向と直角にけがき線を引きます。同じ角パイプの端材で試し、裏返してもブッシュが抜けず、Ø3.2mm のピンが両方の穴に滑らかに通ることを確認します。各パイプの Ø3.3mm 穴をすべて加工してから治具を替えます。
+
+1. **エレメント取付面とその反対面**　[boom_element_drill_jig_3_3.step](../3d_print/drilling_jig/boom_element_drill_jig_3_3.step) をパイプに沿って動かし、ひし形の窓の上下の頂点をけがき線に合わせます。2本のボルトを交互に締め、位置を再確認します。治具を固定し、Ø3.3mm のドリルで外側から片側の管壁だけに穴を開けます。ボルトを締めたままパイプを治具ごと180°回し、再度固定して反対側のブッシュからもう一方の管壁を加工します。
+2. **両側面**　バリを取り、パイプを90°回して [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step) に替えます。治具両側の開口部と加工済みの2か所の Ø3.3mm 穴に Ø3.2mm の位置決めピンを通します。ボルトを締め、**ピンを抜いてから**、同じ手順で左右の Ø6mm 穴をそれぞれ外側から加工します。
 
 ---
 #### モジュール 2: Hフレーム (Stacking Frame) (合計 1 セット)
