@@ -74,7 +74,7 @@
 
 ## 铝管加工指南
 
-所有 6063 铝合金管材的 CAD 文件均位于 `/CAD/aluminum_pipe` 目录中。这些零件构成了可折叠的八木主梁和 H 型框架。
+`/CAD/aluminum_pipe` 目录收录了折叠式八木主梁、H 型框架和各振子的 6063 铝合金管材模型。
 
 <img src="./images/h_frame.jpg" width="400">
 
@@ -221,7 +221,7 @@
 |            | 滚花铜螺母 M3x4x5                    | 40 |
 |            | 杯头内六角螺栓 M3x24                   | 28 |
 |            | 铜鼻子RNB-1.25-4                   | 16 |
-|            | Ø8mm 铝管（反射器和引向器）        | 52 |
+|            | Ø8mm 铝管，壁厚 1mm（[反射器和引向器](CAD/aluminum_pipe/README.md#模块-5-反射器和引向器)）        | 52 |
 |            | Ø10mm 铝管，壁厚 1mm（[激励振子半臂](CAD/aluminum_pipe/driven_element_arm.step)）         | 8  |
 |            | SVY-50-3 同轴线（每盒一段）        | 4  |
 |            | N 型法兰座及防水 O 形圈            | 4  |
