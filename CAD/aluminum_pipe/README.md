@@ -7,7 +7,7 @@
 ## English
 
 ### Overview
-This directory contains STEP models of the 6063 aluminum square tubes for the folding Yagi booms and H-frame, as well as the finished driven element arms.
+This directory contains STEP models of the 6063 aluminum square tubes for the folding Yagi booms and H-frame, the driven element arms, the reflector and the directors.
 
 All parts must be precisely cut to length and drilled. The provided `.step` files are dimensionally accurate and can be used for both manual (DIY) manufacturing and professional CAM processing.
 
@@ -74,12 +74,35 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 The model shares the feed box origin. Rotate a copy 180° about the Y axis through the feed point for the other arm. The Ø8mm bore fits over the hexagonal ends of `feed_box_isolator`, which measure 8.10mm across the corners. This gives 0.05mm of radial interference at each corner.
 
 ---
+#### Module 5 — Reflector and directors
+
+Each Yagi uses one reflector and twelve directors. Cut four of each length from 8mm OD aluminum tube with a 1mm wall (6mm ID). At the midpoint, drill a Ø3.3mm hole in each wall from the outside. The two holes share a common axis.
+
+| Part File (STEP) | Element | Cut length (mm) | Hole center from either end (mm) | Qty (per Array) |
+|:---|:---|---:|---:|---:|
+| [reflector.step](./reflector.step) | Refl | 330.7 | 165.35 | 4 |
+| [director_01.step](./director_01.step) | D1 | 311.7 | 155.85 | 4 |
+| [director_02.step](./director_02.step) | D2 | 306.7 | 153.35 | 4 |
+| [director_03.step](./director_03.step) | D3 | 294.7 | 147.35 | 4 |
+| [director_04.step](./director_04.step) | D4 | 288.7 | 144.35 | 4 |
+| [director_05.step](./director_05.step) | D5 | 284.7 | 142.35 | 4 |
+| [director_06.step](./director_06.step) | D6 | 281.7 | 140.85 | 4 |
+| [director_07.step](./director_07.step) | D7 | 277.2 | 138.6 | 4 |
+| [director_08.step](./director_08.step) | D8 | 273.7 | 136.85 | 4 |
+| [director_09.step](./director_09.step) | D9 | 270.7 | 135.35 | 4 |
+| [director_10.step](./director_10.step) | D10 | 268.7 | 134.35 | 4 |
+| [director_11.step](./director_11.step) | D11 | 266.7 | 133.35 | 4 |
+| [director_12.step](./director_12.step) | D12 | 258.7 | 129.35 | 4 |
+
+The models share the boom coordinate system. Each tube runs along X, with its centerline 19mm above the boom axis. The gap between the tube and the boom is 5mm.
+
+---
 ---
 
 ## 中文 (Chinese)
 
 ### 概览
-此目录包含可折叠八木主梁和 H 型框架所用的 6063 铝合金方管，以及激励振子半臂的成品 STEP 模型。
+此目录包含折叠式八木主梁和 H 型框架所用的 6063 铝合金方管，以及激励振子半臂、反射器和引向器的成品 STEP 模型。
 
 所有零件都必须被精确地切割到指定长度并钻孔。所提供的 `.step` 文件尺寸精确，既可用于手动 (DIY) 制造，也可直接用于专业的 CAM 加工。
 
@@ -146,12 +169,35 @@ The model shares the feed box origin. Rotate a copy 180° about the Y axis throu
 半臂与馈电盒共用坐标原点。复制一件，绕经过馈电中心的 Y 轴旋转 180°，即为另一臂。铝管内径 Ø8mm，`feed_box_isolator` 两侧六角插头的对角尺寸为 8.10mm，棱角处单边过盈 0.05mm。
 
 ---
+#### 模块 5 反射器和引向器
+
+每根八木用 1 根反射器和 12 根引向器。选用外径 8mm、壁厚 1mm、内径 6mm 的铝管，按下表每种长度各切 4 根。在铝管中点，从两侧分别向内钻一个 Ø3.3mm 孔，两孔同轴。
+
+| 零件文件 (STEP) | 振子 | 切割全长 (mm) | 端面至孔中心 (mm) | 阵列所需数量 |
+|:---|:---|---:|---:|---:|
+| [reflector.step](./reflector.step) | Refl | 330.7 | 165.35 | 4 |
+| [director_01.step](./director_01.step) | D1 | 311.7 | 155.85 | 4 |
+| [director_02.step](./director_02.step) | D2 | 306.7 | 153.35 | 4 |
+| [director_03.step](./director_03.step) | D3 | 294.7 | 147.35 | 4 |
+| [director_04.step](./director_04.step) | D4 | 288.7 | 144.35 | 4 |
+| [director_05.step](./director_05.step) | D5 | 284.7 | 142.35 | 4 |
+| [director_06.step](./director_06.step) | D6 | 281.7 | 140.85 | 4 |
+| [director_07.step](./director_07.step) | D7 | 277.2 | 138.6 | 4 |
+| [director_08.step](./director_08.step) | D8 | 273.7 | 136.85 | 4 |
+| [director_09.step](./director_09.step) | D9 | 270.7 | 135.35 | 4 |
+| [director_10.step](./director_10.step) | D10 | 268.7 | 134.35 | 4 |
+| [director_11.step](./director_11.step) | D11 | 266.7 | 133.35 | 4 |
+| [director_12.step](./director_12.step) | D12 | 258.7 | 129.35 | 4 |
+
+反射器和引向器与主梁共用坐标系。铝管平行于 X 轴，管中心线比主梁中心线高 19mm，管底距主梁上表面 5mm。
+
+---
 ---
 
 ## Deutsche (German)
 
 ### Übersicht
-Dieses Verzeichnis enthält STEP-Modelle der Vierkantrohre aus der Aluminiumlegierung 6063 für die klappbaren Yagi-Booms und den H-Rahmen sowie der fertigen Dipolhälften.
+Dieses Verzeichnis enthält STEP-Modelle der Vierkantrohre aus der Aluminiumlegierung 6063 für die klappbaren Yagi-Booms und den H-Rahmen sowie der fertigen Dipolhälften, des Reflektors und der Direktoren.
 
 Alle Teile müssen präzise auf Länge zugeschnitten und gebohrt werden. Die bereitgestellten `.step`-Dateien sind maßgenau und können sowohl für die manuelle (DIY) Fertigung als auch für die professionelle CAM-Verarbeitung verwendet werden.
 
@@ -218,12 +264,35 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Für die zweite Hälfte eine Kopie um 180° um die Y-Achse durch den Speisepunkt drehen. Die Sechskantzapfen an `feed_box_isolator` messen 8,10mm über Eck. Bei 8mm Rohrinnendurchmesser beträgt das radiale Übermaß an jeder Ecke 0,05mm.
 
 ---
+#### Modul 5 — Reflektor und Direktoren
+
+Jede Yagi hat einen Reflektor und zwölf Direktoren. Aus Aluminiumrohr mit 8mm Außendurchmesser, 1mm Wandstärke und 6mm Innendurchmesser je vier Stück pro Länge zuschneiden. In der Rohrmitte beide Rohrwände einzeln von außen mit Ø3,3mm bohren. Die beiden Bohrungen müssen fluchten.
+
+| Bauteildatei (STEP) | Element | Zuschnittlänge (mm) | Abstand vom Rohrende zur Bohrungsmitte (mm) | Menge (pro Array) |
+|:---|:---|---:|---:|---:|
+| [reflector.step](./reflector.step) | Refl | 330,7 | 165,35 | 4 |
+| [director_01.step](./director_01.step) | D1 | 311,7 | 155,85 | 4 |
+| [director_02.step](./director_02.step) | D2 | 306,7 | 153,35 | 4 |
+| [director_03.step](./director_03.step) | D3 | 294,7 | 147,35 | 4 |
+| [director_04.step](./director_04.step) | D4 | 288,7 | 144,35 | 4 |
+| [director_05.step](./director_05.step) | D5 | 284,7 | 142,35 | 4 |
+| [director_06.step](./director_06.step) | D6 | 281,7 | 140,85 | 4 |
+| [director_07.step](./director_07.step) | D7 | 277,2 | 138,6 | 4 |
+| [director_08.step](./director_08.step) | D8 | 273,7 | 136,85 | 4 |
+| [director_09.step](./director_09.step) | D9 | 270,7 | 135,35 | 4 |
+| [director_10.step](./director_10.step) | D10 | 268,7 | 134,35 | 4 |
+| [director_11.step](./director_11.step) | D11 | 266,7 | 133,35 | 4 |
+| [director_12.step](./director_12.step) | D12 | 258,7 | 129,35 | 4 |
+
+Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen parallel zur X-Achse. Ihre Achsen liegen 19mm über der Boomachse. Zwischen Rohrunterkante und Boomoberseite bleiben 5mm Abstand.
+
+---
 ---
 
 ## 日本語 (Japanese)
 
 ### 概要
-このディレクトリには、折りたたみ式八木ブームとHフレームに使う6063アルミ合金角パイプと、加工済みの給電素子アームのSTEPモデルが入っています。
+このディレクトリには、折りたたみ式八木ブームとHフレームに使う6063アルミ合金角パイプと、加工済みの給電素子のアーム、反射器、導波器のSTEPモデルが入っています。
 
 すべての部品は、指定された長さに正確に切断し、穴あけ加工する必要があります。提供される `.step` ファイルは寸法が正確であり、手動 (DIY) での製造と、専門的なCAM（キャム）加工の両方に使用できます。
 
@@ -288,3 +357,26 @@ Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Für die zweite 
 | [driven_element_arm.step](./driven_element_arm.step) | 外径10mm、肉厚1mmの丸パイプ | 8 | **アームの完成形。** 両端に余長を残し、パイプ中心線の曲げ半径を20mmとして反射器側に7.58°曲げてから、両端を切りそろえます。内端面から4.95mmの位置で両側の管壁にそれぞれ Ø3.3mm の穴を開けます。2つの穴の共通軸は曲げ平面内にあります。 |
 
 アームと給電ボックスの原点は共通です。アームを複製し、給電中心を通る Y 軸の周りに180°回転させると反対側のアームになります。パイプの内径は8mm、`feed_box_isolator` 両端の六角部の対角寸法は8.10mmで、各角の半径方向の締め代は0.05mmです。
+
+---
+#### モジュール 5 反射器と導波器
+
+八木アンテナ1基に反射器1本と導波器12本を使います。外径8mm、肉厚1mm、内径6mmのアルミパイプを下表の長さに各4本ずつ切ります。パイプの中央に、片側ずつ外から内へ Ø3.3mm の穴を開けます。両側の穴の軸をそろえます。
+
+| 部品ファイル (STEP) | 素子 | 切断全長 (mm) | 端面から穴の中心まで (mm) | アレイ全体の数量 |
+|:---|:---|---:|---:|---:|
+| [reflector.step](./reflector.step) | Refl | 330.7 | 165.35 | 4 |
+| [director_01.step](./director_01.step) | D1 | 311.7 | 155.85 | 4 |
+| [director_02.step](./director_02.step) | D2 | 306.7 | 153.35 | 4 |
+| [director_03.step](./director_03.step) | D3 | 294.7 | 147.35 | 4 |
+| [director_04.step](./director_04.step) | D4 | 288.7 | 144.35 | 4 |
+| [director_05.step](./director_05.step) | D5 | 284.7 | 142.35 | 4 |
+| [director_06.step](./director_06.step) | D6 | 281.7 | 140.85 | 4 |
+| [director_07.step](./director_07.step) | D7 | 277.2 | 138.6 | 4 |
+| [director_08.step](./director_08.step) | D8 | 273.7 | 136.85 | 4 |
+| [director_09.step](./director_09.step) | D9 | 270.7 | 135.35 | 4 |
+| [director_10.step](./director_10.step) | D10 | 268.7 | 134.35 | 4 |
+| [director_11.step](./director_11.step) | D11 | 266.7 | 133.35 | 4 |
+| [director_12.step](./director_12.step) | D12 | 258.7 | 129.35 | 4 |
+
+各素子のモデルはブームと同じ座標系を使っています。パイプはX軸に平行で、中心軸はブームの中心軸より19mm上にあります。パイプ下面とブーム上面の間隔は5mmです。

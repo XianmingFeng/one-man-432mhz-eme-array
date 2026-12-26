@@ -74,7 +74,7 @@ Failure to follow these part-specific instructions may result in parts that do n
 
 ## Aluminum Pipe Machining
 
-All CAD files for the 6063 aluminum alloy tubes are located in the `/CAD/aluminum_pipe` directory. These parts form the foldable Yagi booms and the main H-frame.
+The `/CAD/aluminum_pipe` directory contains the CAD files for the 6063 aluminum tubes used in the folding Yagi booms, H-frame and antenna elements.
 
 <img src="./images/h_frame.jpg" width="400">
 
@@ -218,7 +218,7 @@ This is a partial BOM and will be updated as the project progresses.
 |                               | Knurled Brass Nut (Heat-set Insert) M3x4x5           | 40  |
 |                               | Socket Head Cap Screw M3x24                          | 28  |
 |                               | Copper Terminal Lug RNB-1.25-4                       | 16  |
-|                               | Ø8mm aluminum tubes for reflectors and directors     | 52  |
+|                               | Ø8mm aluminum tube, 1mm wall ([reflectors and directors](CAD/aluminum_pipe/README.md#module-5--reflector-and-directors))     | 52  |
 |                               | Ø10mm aluminum tube, 1mm wall ([driven element arms](CAD/aluminum_pipe/driven_element_arm.step))         | 8   |
 |                               | SVY-50-3 coaxial cable sections, one per feed box    | 4   |
 |                               | N-type flange sockets with O-rings                   | 4   |

@@ -50,25 +50,25 @@ Dieser Schritt umfasst das Zuschneiden und Bohren aller Aluminiumkomponenten fü
 
 #### 3.2.1. Yagi-Elemente (Reflektor & Direktoren)
 
-Schneiden Sie die Aluminiumrohre mit 8mm Außendurchmesser auf die in der Tabelle angegebenen Gesamtlängen zu. Markieren Sie jeweils die Mitte und beschriften Sie die Rohre mit den Elementnummern.
+Schneiden Sie die Aluminiumrohre mit 8mm Außendurchmesser und 1mm Wandstärke auf die in der Tabelle angegebenen Gesamtlängen zu. Markieren Sie jeweils die Mitte und beschriften Sie die Rohre mit den Elementnummern.
 
-Bohren Sie das Befestigungsloch in der Mitte mit [element_drill_jig.step](../CAD/3d_print/drilling_jig/element_drill_jig.step) und einer Stahlbohrbuchse mit 3,3mm Innendurchmesser. Fertigen Sie vier gleiche Sätze mit je einem Reflektor und zwölf Direktoren an.
+Verwenden Sie [element_drill_jig.step](../CAD/3d_print/drilling_jig/element_drill_jig.step) mit einer Stahlbohrbuchse mit 3,3mm Innendurchmesser. Bohren Sie beide Rohrwände einzeln von außen, sodass die Bohrungen fluchten. Fertigen Sie vier gleiche Sätze mit je einem Reflektor und zwölf Direktoren an.
 
-| Element | Menge (pro Yagi) | Durchmesser (mm) | **Volle Schnittlänge (mm)** (Final BC Length) | **Bohrmittelpunkt (mm)** (Half L) |
+| Element (STEP) | Menge (pro Yagi) | Durchmesser (mm) | **Volle Schnittlänge (mm)** (Final BC Length) | **Bohrmittelpunkt (mm)** (Half L) |
 |:---|:---|:---|:---|:---|
-| Refl | 1 | 8 | 330.7 | 165.35 |
-| D1 | 1 | 8 | 311.7 | 155.85 |
-| D2 | 1 | 8 | 306.7 | 153.35 |
-| D3 | 1 | 8 | 294.7 | 147.35 |
-| D4 | 1 | 8 | 288.7 | 144.35 |
-| D5 | 1 | 8 | 284.7 | 142.35 |
-| D6 | 1 | 8 | 281.7 | 140.85 |
-| D7 | 1 | 8 | 277.2 | 138.6 |
-| D8 | 1 | 8 | 273.7 | 136.85 |
-| D9 | 1 | 8 | 270.7 | 135.35 |
-| D10 | 1 | 8 | 268.7 | 134.35 |
-| D11 | 1 | 8 | 266.7 | 133.35 |
-| D12 | 1 | 8 | 258.7 | 129.35 |
+| [Refl](../CAD/aluminum_pipe/reflector.step) | 1 | 8 | 330.7 | 165.35 |
+| [D1](../CAD/aluminum_pipe/director_01.step) | 1 | 8 | 311.7 | 155.85 |
+| [D2](../CAD/aluminum_pipe/director_02.step) | 1 | 8 | 306.7 | 153.35 |
+| [D3](../CAD/aluminum_pipe/director_03.step) | 1 | 8 | 294.7 | 147.35 |
+| [D4](../CAD/aluminum_pipe/director_04.step) | 1 | 8 | 288.7 | 144.35 |
+| [D5](../CAD/aluminum_pipe/director_05.step) | 1 | 8 | 284.7 | 142.35 |
+| [D6](../CAD/aluminum_pipe/director_06.step) | 1 | 8 | 281.7 | 140.85 |
+| [D7](../CAD/aluminum_pipe/director_07.step) | 1 | 8 | 277.2 | 138.6 |
+| [D8](../CAD/aluminum_pipe/director_08.step) | 1 | 8 | 273.7 | 136.85 |
+| [D9](../CAD/aluminum_pipe/director_09.step) | 1 | 8 | 270.7 | 135.35 |
+| [D10](../CAD/aluminum_pipe/director_10.step) | 1 | 8 | 268.7 | 134.35 |
+| [D11](../CAD/aluminum_pipe/director_11.step) | 1 | 8 | 266.7 | 133.35 |
+| [D12](../CAD/aluminum_pipe/director_12.step) | 1 | 8 | 258.7 | 129.35 |
 
 *Das gespeiste Element (DE) aus 10mm-Rohr wird in Schritt 5.1 gefertigt.*
 
@@ -193,7 +193,7 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 1.  **Halterung aufsetzen.** Setzen Sie `element_mount` mit der Betriebsnut quer zum Boom auf. Legen Sie das zugehörige Element in die Nut und richten Sie seine mittlere Bohrung auf die Halterung und die Ø3,3mm-Bohrung im Boom aus.
 2.  **Element befestigen.** Stecken Sie die Teilgewindeschraube M3x40 von der Elementseite durch und drehen Sie die Flügelmutter auf der gegenüberliegenden Seite auf. Montieren Sie so alle 52 parasitären Elemente.
 3.  **Speisebox befestigen.** Stecken Sie die Schraube aus Schritt 5.1 durch die Bohrung bei **144,5mm** und ziehen Sie die Flügelmutter an. Beide Dipolhälften müssen zum Reflektor hin gebogen sein. Die Mittelpunkte der äußeren Stirnflächen liegen in Längsrichtung des Booms **128mm** vom hinteren Ende entfernt (144,5 − 16,5).
-4.  **Transportstellung prüfen.** Lösen Sie die Flügelmutter so weit, dass Sie das Element aus der Betriebsnut heben können. Drehen Sie es in die schräge Transportnut und ziehen Sie die Mutter von Hand an. Prüfen Sie den Abstand zu benachbarten Elementen und Schraubenköpfen. Legen Sie die Elemente zum Betrieb wieder in die Quernut.
+4.  **Transportstellung prüfen.** Schrauben Sie die Flügelmutter der Speisebox ab und nehmen Sie die Box zusammen mit beiden Dipolhälften ab. Lösen Sie die Flügelmutter jedes parasitären Elements so weit, dass Sie das Element aus der Betriebsnut heben können. Drehen Sie es in die schräge Transportnut und ziehen Sie die Mutter von Hand an. Prüfen Sie die Abstände zwischen den Elementen. Achten Sie bei Reflektor, D1 und D2 besonders auf den Abstand zu benachbarten Halterungen und Schraubenköpfen. Legen Sie die Elemente zum Betrieb wieder in die Quernuten und montieren Sie dann die Speisebox.
 
 ---
 

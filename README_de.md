@@ -74,7 +74,7 @@ Die Nichtbeachtung dieser teilespezifischen Anweisungen kann dazu führen, dass 
 
 ## Bearbeitung der Aluminiumrohre
 
-Alle CAD-Dateien für die 6063-Aluminiumlegierungsrohre befinden sich im Verzeichnis `/CAD/aluminum_pipe`. Diese Teile bilden die faltbaren Yagi-Antennenbäume und den Haupt-H-Rahmen.
+Im Verzeichnis `/CAD/aluminum_pipe` befinden sich die CAD-Dateien der Rohre aus der Aluminiumlegierung 6063 für die klappbaren Yagi-Booms, den H-Rahmen und die Antennenelemente.
 
 ### Fertigungsmethoden
 * **1. Manuelle (DIY) Bearbeitung:** Teile können von Hand zugeschnitten und gebohrt werden. Bei dieser Methode ist es **UNERLÄSSLICH**, die Bohrschablonen aus dem Verzeichnis `/CAD/3d_print/drilling_jig/` in 3D zu drucken und zu verwenden, um sicherzustellen, dass alle Scharnier- und Riegellöcher korrekt ausgerichtet sind.
@@ -214,7 +214,7 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
 | | Rändelmutter Messing (Einschmelzmutter) M3x4x5 | 40 |
 | | Zylinderkopfschraube M3x24 | 28 |
 | | Kupfer-Kabelschuh RNB-1.25-4 | 16 |
-| | Aluminiumrohr Ø8mm für Reflektoren und Direktoren | 52 |
+| | Aluminiumrohr Ø8mm, Wandstärke 1mm ([Reflektoren und Direktoren](CAD/aluminum_pipe/README.md#modul-5--reflektor-und-direktoren)) | 52 |
 | | Aluminiumrohr Ø10mm, Wandstärke 1mm ([Dipolhälften](CAD/aluminum_pipe/driven_element_arm.step)) | 8 |
 | | Koaxialleitung SVY-50-3, ein Stück je Speisebox | 4 |
 | | N-Flanschbuchse mit O-Ring | 4 |

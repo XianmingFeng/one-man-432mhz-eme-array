@@ -50,25 +50,25 @@ This step involves cutting and drilling all aluminum components for the elements
 
 #### 3.2.1. Yagi Elements (Reflector & Directors)
 
-Cut the 8mm OD aluminum tubes to the full lengths in the table. Measure the midpoint from either end, mark the hole and label each tube with its element number.
+Cut the aluminum tubes (8mm OD, 1mm wall) to the full lengths in the table. Measure the midpoint from either end, mark the hole and label each tube with its element number.
 
-Drill the mounting hole at the midpoint using [element_drill_jig.step](../CAD/3d_print/drilling_jig/element_drill_jig.step) with a 3.3mm ID steel bushing. Make four identical sets of one reflector and twelve directors.
+Use [element_drill_jig.step](../CAD/3d_print/drilling_jig/element_drill_jig.step) with a 3.3mm ID steel bushing. Drill each wall from the outside, keeping the two holes coaxial. Make four sets of one reflector and twelve directors.
 
-| Element | Qty (per Yagi) | Diam (mm) | **Cut Full Length (mm)** (Final BC Length) | **Drilling Midpoint (mm)** (Half L) |
+| Element (STEP) | Qty (per Yagi) | Diam (mm) | **Cut Full Length (mm)** (Final BC Length) | **Drilling Midpoint (mm)** (Half L) |
 |:---|:---|:---|:---|:---|
-| Refl | 1 | 8 | 330.7 | 165.35 |
-| D1 | 1 | 8 | 311.7 | 155.85 |
-| D2 | 1 | 8 | 306.7 | 153.35 |
-| D3 | 1 | 8 | 294.7 | 147.35 |
-| D4 | 1 | 8 | 288.7 | 144.35 |
-| D5 | 1 | 8 | 284.7 | 142.35 |
-| D6 | 1 | 8 | 281.7 | 140.85 |
-| D7 | 1 | 8 | 277.2 | 138.6 |
-| D8 | 1 | 8 | 273.7 | 136.85 |
-| D9 | 1 | 8 | 270.7 | 135.35 |
-| D10 | 1 | 8 | 268.7 | 134.35 |
-| D11 | 1 | 8 | 266.7 | 133.35 |
-| D12 | 1 | 8 | 258.7 | 129.35 |
+| [Refl](../CAD/aluminum_pipe/reflector.step) | 1 | 8 | 330.7 | 165.35 |
+| [D1](../CAD/aluminum_pipe/director_01.step) | 1 | 8 | 311.7 | 155.85 |
+| [D2](../CAD/aluminum_pipe/director_02.step) | 1 | 8 | 306.7 | 153.35 |
+| [D3](../CAD/aluminum_pipe/director_03.step) | 1 | 8 | 294.7 | 147.35 |
+| [D4](../CAD/aluminum_pipe/director_04.step) | 1 | 8 | 288.7 | 144.35 |
+| [D5](../CAD/aluminum_pipe/director_05.step) | 1 | 8 | 284.7 | 142.35 |
+| [D6](../CAD/aluminum_pipe/director_06.step) | 1 | 8 | 281.7 | 140.85 |
+| [D7](../CAD/aluminum_pipe/director_07.step) | 1 | 8 | 277.2 | 138.6 |
+| [D8](../CAD/aluminum_pipe/director_08.step) | 1 | 8 | 273.7 | 136.85 |
+| [D9](../CAD/aluminum_pipe/director_09.step) | 1 | 8 | 270.7 | 135.35 |
+| [D10](../CAD/aluminum_pipe/director_10.step) | 1 | 8 | 268.7 | 134.35 |
+| [D11](../CAD/aluminum_pipe/director_11.step) | 1 | 8 | 266.7 | 133.35 |
+| [D12](../CAD/aluminum_pipe/director_12.step) | 1 | 8 | 258.7 | 129.35 |
 
 *The 10mm driven element (DE) is made in Step 5.1.*
 
@@ -193,7 +193,7 @@ Unfold and latch the boom. Measure all hole centers from the **rear cut face of 
 1.  **Position the clip.** Fit `element_mount` over the boom with the operating groove perpendicular to it. Seat the labeled element in the groove. Align its center hole with the clip and the Ø3.3mm hole in the boom.
 2.  **Secure the element.** Pass the partially threaded M3x40 screw through from the element side and fit the wing nut on the opposite face of the boom. Repeat for all 52 parasitic elements.
 3.  **Fit the feed box.** Pass the mounting screw from Step 5.1 through the **144.5mm** hole and secure it with the remaining wing nut. Both arms should bend towards the reflector. Measured along the boom, the centers of the two tips should be **128mm** from the rear end (144.5 − 16.5).
-4.  **Check the folded position.** Loosen the wing nut just enough to lift the element out of its operating groove. Rotate it into the angled storage groove and retighten by hand. Check for clearance between neighboring elements and screw heads. Return each element to its operating groove for use.
+4.  **Check the folded position.** Remove the feed box wing nut and lift off the feed box with both driven element arms attached. Loosen the wing nut on each parasitic element just enough to lift it out of its operating groove. Rotate the element into the angled storage groove and retighten by hand. Check the clearance between elements, especially where the reflector, D1 and D2 pass neighboring clips and screw heads. For operation, return the elements to their operating grooves before refitting the feed box.
 
 ---
 
