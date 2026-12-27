@@ -78,7 +78,7 @@ The model shares the feed box origin. Rotate a copy 180° about the Y axis throu
 ---
 #### Module 5 — Reflector and directors
 
-Each Yagi uses one reflector and twelve directors. Cut four of each length from 8mm OD aluminum tube with a 1mm wall (6mm ID). At the midpoint, drill a Ø3.3mm hole in each wall from the outside. The two holes share a common axis.
+Each Yagi uses one reflector and twelve directors. Cut four of each length from 8mm OD aluminum tube with a 1mm wall (6mm ID). Select the element number on the [parasitic element jig](../3d_print/drilling_jig/README.md#2-parasitic-element-jig). Seat the tube lightly against the stop and clamp it. Guide a Ø3.3mm bit through the single bushing and drill through both walls from one side in one pass. On the first tube at each setting, check that the hole is equidistant from both ends.
 
 | Part File (STEP) | Element | Cut length (mm) | Hole center from either end (mm) | Qty (per Array) |
 |:---|:---|---:|---:|---:|
@@ -175,7 +175,7 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 ---
 #### 模块 5 反射器和引向器
 
-每根八木用 1 根反射器和 12 根引向器。选用外径 8mm、壁厚 1mm、内径 6mm 的铝管，按下表每种长度各切 4 根。在铝管中点，从两侧分别向内钻一个 Ø3.3mm 孔，两孔同轴。
+每根八木用 1 根反射器和 12 根引向器。选用外径 8mm、壁厚 1mm、内径 6mm 的铝管，按下表每种长度各切 4 根。用[无源振子钻孔夹具](../3d_print/drilling_jig/README.md#2-无源振子钻孔夹具)按编号选挡，管端轻抵挡面后夹紧。用 Ø3.3mm 钻头从同一侧经一只钻套一次钻透两层管壁。每次换挡，先核对首件孔心到两端的距离是否相等。
 
 | 零件文件 (STEP) | 振子 | 切割全长 (mm) | 端面至孔中心 (mm) | 阵列所需数量 |
 |:---|:---|---:|---:|---:|
@@ -272,7 +272,7 @@ Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Für die zweite 
 ---
 #### Modul 5 — Reflektor und Direktoren
 
-Jede Yagi hat einen Reflektor und zwölf Direktoren. Aus Aluminiumrohr mit 8mm Außendurchmesser, 1mm Wandstärke und 6mm Innendurchmesser je vier Stück pro Länge zuschneiden. In der Rohrmitte beide Rohrwände einzeln von außen mit Ø3,3mm bohren. Die beiden Bohrungen müssen fluchten.
+Jede Yagi hat einen Reflektor und zwölf Direktoren. Aus Aluminiumrohr mit 8mm Außendurchmesser, 1mm Wandstärke und 6mm Innendurchmesser je vier Stück pro Länge zuschneiden. An der [Bohrlehre für Parasitärelemente](../3d_print/drilling_jig/README.md#2-bohrlehre-für-parasitärelemente) die passende Stufe wählen, das Rohr leicht anlegen und festspannen. Den Ø3,3mm-Bohrer durch die einzige Buchse führen und beide Rohrwände von derselben Seite in einem Arbeitsgang durchbohren. Beim ersten Rohr jeder Stufe den gleichen Abstand der Bohrungsmitte zu beiden Enden prüfen.
 
 | Bauteildatei (STEP) | Element | Zuschnittlänge (mm) | Abstand vom Rohrende zur Bohrungsmitte (mm) | Menge (pro Array) |
 |:---|:---|---:|---:|---:|
@@ -369,7 +369,7 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 ---
 #### モジュール 5 反射器と導波器
 
-八木アンテナ1基に反射器1本と導波器12本を使います。外径8mm、肉厚1mm、内径6mmのアルミパイプを下表の長さに各4本ずつ切ります。パイプの中央に、片側ずつ外から内へ Ø3.3mm の穴を開けます。両側の穴の軸をそろえます。
+八木アンテナ1基に反射器1本と導波器12本を使います。外径8mm、肉厚1mm、内径6mmのアルミパイプを下表の長さに各4本ずつ切ります。[無給電素子用ドリルジグ](../3d_print/drilling_jig/README.md#2-無給電素子用ドリルジグ)で素子番号に合う段を選び、端面をストッパーに軽く当てて固定します。Ø3.3mm のドリル刃を1個のブッシュに通し、同じ側から一度に両側の管壁を貫通させます。各段の1本目で穴の中心から両端までの距離が等しいことを確認します。
 
 | 部品ファイル (STEP) | 素子 | 切断全長 (mm) | 端面から穴の中心まで (mm) | アレイ全体の数量 |
 |:---|:---|---:|---:|---:|

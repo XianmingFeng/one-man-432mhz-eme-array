@@ -52,9 +52,12 @@ This step involves cutting and drilling all aluminum components for the elements
 
 #### 3.2.1. Yagi Elements (Reflector & Directors)
 
-Cut the aluminum tubes (8mm OD, 1mm wall) to the full lengths in the table. Measure the midpoint from either end, mark the hole and label each tube with its element number.
+Cut four tubes of each full length in the table from 8mm OD aluminum tube with a 1mm wall, 52 tubes in all. Square and deburr the ends. Group the tubes by element number and check that the four lengths in each group match.
 
-Use [element_drill_jig.step](../CAD/3d_print/drilling_jig/element_drill_jig.step) with a 3.3mm ID steel bushing. Drill each wall from the outside, keeping the two holes coaxial. Make four sets of one reflector and twelve directors.
+1. **Locate the tube.** Assemble [element_drill_jig.step](../CAD/3d_print/drilling_jig/element_drill_jig.step) as shown in the [jig instructions](../CAD/3d_print/drilling_jig/README.md#2-parasitic-element-jig). Clamp both front feet to the bench over a sacrificial board. Leave clearance for the bit to break through. Select the stop position and slide the tube in from the opposite end until it just touches the stop. For initial setup, use the diamond window to check the midpoint of one marked test piece cut to the selected length. Seat the tube in the V-groove and press both rear tabs down. Check that both hooks are visible in their side windows and the tube cannot slide or turn.
+2. **Drill.** Try an offcut first. With a hand drill and Ø3.3mm bit, use the single top bushing to **drill through both walls from one side in one pass**. Keep the tube clamped and in the same orientation. Ease off at breakthrough. Withdraw the bit and wait for the drill to stop. Press the rear tabs down lightly, squeeze them together until the two bumps touch and lift the rear about 12°. Release the tabs once both rear hooks clear the windows. Keep the front hooks engaged. Remove the tube, deburr the holes and clear the V-groove.
+3. **Check the first tube at each setting.** Pass a Ø3.2mm straight pin through both walls. Measure from each end to the nearer edge of the hole. If the distances differ, loosen both rail screws and move the rail by half the difference. If the distance on the stop side is 0.6mm shorter, move the rail 0.3mm away from the bushing. If it is longer, move the rail toward the bushing by half the difference. Tighten both rail screws and check the next tube.
+4. **Repeat.** Keep the stop locked for tubes of the same length. Open and close the fork by hand between tubes. If lengths vary, mark the actual midpoint of each tube. Remove the stop and align the mark with the top and bottom tips of the diamond window before clamping.
 
 | Element (STEP) | Qty (per Yagi) | Diam (mm) | **Cut Full Length (mm)** (Final BC Length) | **Drilling Midpoint (mm)** (Half L) |
 |:---|:---|:---|:---|:---|
