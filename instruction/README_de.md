@@ -150,9 +150,9 @@ Die [Dipolskizze von DG7YBN für die GTV 70-14m](https://dg7ybn.de/432MHz/GTV70_
 
 #### Speiseboxen verdrahten
 
-> **Polung beachten.** Zwei Yagis werden um 180° um die Boomachse gedreht montiert. Verdrahten Sie deren Speiseboxen spiegelbildlich, damit die Innenleiter nach der Montage bei allen vier Yagis auf derselben Seite liegen.
+> **Polung beachten.** Zwei Yagis werden aufrecht und zwei um 180° um die Boomachse gedreht montiert. Für die gleichphasige Speisung werden zwei Speiseboxen mit Standardverdrahtung (L) und zwei mit gespiegelter Verdrahtung (R) benötigt. **Nach der Montage sollten die Innenleiter bei allen vier Dipolen auf derselben Seite angeschlossen sein.**
 
-Richten Sie vor dem Verdrahten alle vier Boxen gleich aus. Die Befestigungsschraube zeigt nach unten, die Dipolenden sind zu Ihnen hin gebogen. Damit blicken Sie vom Reflektor in Richtung D12. Links und rechts in der Tabelle beziehen sich auf diese Ansicht.
+Richten Sie zum Verdrahten alle vier Boxen mit dem hinteren Deckel zu sich und der Befestigungsschraube nach unten aus. Links und rechts in der Tabelle gelten für den Blick von hinten über den Reflektor in Richtung D12.
 
 | Baugruppentyp | Zu bauende Menge | Verdrahtungskonfiguration |
 |:---|:---|:---|
@@ -161,7 +161,7 @@ Richten Sie vor dem Verdrahten alle vier Boxen gleich aus. Die Befestigungsschra
 
 1.  **Gewindeeinsätze einbauen.** Jede [Speisebox](../CAD/3d_print/feed_box/README.md#deutsche-german) benötigt zehn Messingeinsätze M3x4x5. Setzen Sie in den T-förmigen Isolator `feed_box_isolator` unten und an beiden Seiten je einen Einsatz ein. In `feed_box_front` kommen drei und in `feed_box_rear` vier Einsätze. Für die vier Boxen benötigen Sie insgesamt **40 Stück**.
 2.  **Befestigungsschraube einsetzen.** Führen Sie die Zylinderkopfschraube M3x40 von oben durch den Isolator. Schrauben Sie sie durch den unteren Gewindeeinsatz und ziehen Sie sie fest. Das unten herausragende Gewinde dient zur Befestigung am Boom.
-3.  **Dipolhälften aufstecken.** Schieben Sie die inneren Rohrenden auf die beiden Arme des Isolators und richten Sie die Bohrungen aus. Beide Hälften sind zu der Seite gebogen, auf der die beiden seitlichen Gewindeeinsätze sitzen.
+3.  **Dipolhälften aufstecken.** Richten Sie den Isolator so aus, dass seine beiden seitlichen Gewindeeinsätze zum vorderen Deckel `feed_box_front` zeigen. Stecken Sie die inneren Rohrenden so auf, dass beide Dipolenden zum hinteren Deckel `feed_box_rear` hin gebogen sind. Richten Sie die Bohrungen aus.
 4.  **Koaxialleitung anschließen.** Ordnen Sie die beiden Kabelschuhe aus Schritt 4.1 nach der Tabelle für L und R zu. Setzen Sie die Kabelschuhe auf der den Einsätzen gegenüberliegenden Seite an. Drehen Sie je eine Linsenkopfschraube M3x8 durch Kabelschuh und Rohrwand in den Einsatz. Führen Sie das freie Kabelende durch die Kabelöffnungen im Gehäuse und schieben Sie die Crimphülse auf. Löten Sie den Innenleiter an den Mittelkontakt der N-Buchse und crimpen Sie das Schirmgeflecht an den Außenleiter.
 5.  **Gehäuse schließen.** Legen Sie die Dipolhälften in die Halbrundnuten von `feed_box_middle` und `feed_box_rear`. Die Schraube ragt nach unten heraus. Setzen Sie den O-Ring ein und richten Sie den Flansch der N-Buchse am vorderen Deckel aus. Halten Sie die Fügeflächen frei von Leitungen. Befestigen Sie Gehäuse und Buchse mit sieben Schrauben M3x24.
 6.  **Prüfen und kennzeichnen.** Prüfen Sie mit dem Multimeter den Durchgang vom Mittelkontakt und vom Buchsengehäuse zur jeweiligen Dipolhälfte. Die beiden Hälften müssen gegeneinander isoliert sein. Beschriften Sie die Box mit **L** oder **R** und markieren Sie die mit dem Innenleiter verbundene Hälfte.
@@ -199,7 +199,7 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 
 1.  **Halterung aufsetzen.** Setzen Sie `element_mount` mit der Betriebsnut quer zum Boom auf. Legen Sie das zugehörige Element in die Nut und richten Sie seine mittlere Bohrung auf die Halterung und die Ø3,3mm-Bohrung im Boom aus.
 2.  **Element befestigen.** Stecken Sie die Teilgewindeschraube M3x40 von der Elementseite durch und drehen Sie die Flügelmutter auf der gegenüberliegenden Seite auf. Montieren Sie so alle 52 parasitären Elemente.
-3.  **Speisebox befestigen.** Stecken Sie die Schraube aus Schritt 5.1 durch die Bohrung bei **144,5mm** und ziehen Sie die Flügelmutter an. Beide Dipolhälften müssen zum Reflektor hin gebogen sein. Die Mittelpunkte der äußeren Stirnflächen liegen in Längsrichtung des Booms **128mm** vom hinteren Ende entfernt (144,5 − 16,5).
+3.  **Speisebox befestigen.** Setzen Sie die Speisebox so auf den Boom, dass die N-Buchse in Richtung D12 zeigt und beide Dipolhälften zum Reflektor hin gebogen sind. Stecken Sie die Befestigungsschraube durch die Bohrung bei **144,5mm** und ziehen Sie die Flügelmutter an. Die Mittelpunkte der äußeren Stirnflächen liegen in Längsrichtung des Booms **128mm** vom hinteren Ende entfernt (144,5 − 16,5).
 4.  **Transportstellung prüfen.** Schrauben Sie die Flügelmutter der Speisebox ab und nehmen Sie die Box zusammen mit beiden Dipolhälften ab. Lösen Sie die Flügelmutter jedes parasitären Elements so weit, dass Sie das Element aus der Betriebsnut heben können. Drehen Sie es in die schräge Transportnut und ziehen Sie die Mutter von Hand an. Prüfen Sie die Abstände zwischen den Elementen. Achten Sie bei Reflektor, D1 und D2 besonders auf den Abstand zu benachbarten Halterungen und Schraubenköpfen. Legen Sie die Elemente zum Betrieb wieder in die Quernuten und montieren Sie dann die Speisebox.
 
 ---
@@ -221,7 +221,8 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 1.  **T-Verbinder anpassen.** Legen Sie je zwei Halbschalen `boom_sleeve` um den 20mm-Boom, damit er in den 25x25mm-T-Verbinder passt. Prüfen Sie die Balance mit montierten Elementen und Speiseboxen. Markieren Sie die Mitte der Verbinder an allen vier Booms im gleichen Abstand vom hinteren Ende.
 2.  **Booms montieren.** Montieren Sie die beiden Yagis mit L-Boxen aufrecht. Drehen Sie die beiden Yagis mit R-Boxen um 180° um die Boomachse. Halten Sie den Boom fest, drücken Sie den Knopf am Mastende ein und schieben Sie den T-Verbinder auf. Prüfen Sie, ob der Knopf wieder herausspringt und den Verbinder sichert. Ziehen Sie die Flügelschraube M6x30 und die Flügelmutter M6 an.
 3.  **Sicherung prüfen.** Halten Sie den Boom fest und lockern Sie die Flügelschraube etwas. Prüfen Sie, ob der Knopf den Verbinder am Abrutschen hindert. Ziehen Sie die Schraube wieder an. Zum Abnehmen den Boom abstützen, die Schraube lösen, den Knopf eindrücken und den Verbinder abziehen.
-4.  **Ausrichtung prüfen.** Die vier Booms müssen parallel liegen und mit D12 in dieselbe Richtung zeigen. Die jeweils gleich nummerierten Elemente liegen in einer gemeinsamen Ebene quer zu den Booms. Vom Reflektor in Richtung D12 gesehen müssen die vier Markierungen für den Innenleiter auf derselben Seite liegen.
+4.  **Ausrichtung prüfen.** Die vier Booms müssen parallel liegen und mit D12 in dieselbe Richtung zeigen. Die jeweils gleich nummerierten Elemente liegen in einer gemeinsamen Ebene quer zu den Booms.
+5.  **Polung prüfen.** Stellen Sie sich vor dem Anschließen der Phasenleitungen hinter die Reflektoren und blicken Sie in Richtung D12. Prüfen Sie an jeder Yagi die Markierung für den Innenleiter aus Schritt 5.1. **Alle vier Markierungen sollten links vom jeweiligen Boom liegen.**
 
 ### Schritt 6.3: Phasenleitungen anschließen
 
@@ -229,7 +230,7 @@ Für einen gleichphasigen Vierfach-Leistungsteiler mit gleicher Leistungsverteil
 
 1.  **Leitungen anfertigen.** Messen Sie den längsten Verlegeweg vom Leistungsteiler zur Speisebox. Lassen Sie Spiel für die Stecker und die Bewegung des Stativkopfs. Verwenden Sie für alle vier Leitungen Kabel von derselben Rolle und die gleichen Steckertypen.
 2.  **Phase vergleichen.** Messen Sie mit einem Zweitor-VNA bei unveränderter Kalibrierung die Phase von S21 bei 432MHz. Nehmen Sie eine Leitung als Referenz. Die Phasendifferenz der übrigen drei zu dieser Leitung sollte jeweils nahe 0° liegen.
-3.  **Kabel anschließen.** Verbinden Sie jede N-Buchse mit einem eigenen Abgang des Leistungsteilers. Befestigen Sie die Leitungen entlang der Booms und des H-Rahmens. Halten Sie Scharniere, Verschlüsse und Druckknöpfe frei.
+3.  **Kabel anschließen.** Schließen Sie jede Phasenleitung an die N-Buchse der jeweiligen Speisebox an. Führen Sie die Leitung am Boom entlang nach vorn zum H-Rahmen und von dort am Rahmen entlang zu einem eigenen Abgang des Leistungsteilers. Befestigen Sie die Leitungen so, dass Scharniere, Verschlüsse und Druckknöpfe frei bleiben.
 4.  **Aufbau prüfen.** Bewegen Sie den Stativkopf langsam über den vorgesehenen Schwenkbereich. Prüfen Sie die Bewegungsfreiheit der Kabel und die Bodenfreiheit der hinteren Boomenden. Messen Sie am gemeinsamen Anschluss des Leistungsteilers das Stehwellenverhältnis im Betriebsbereich. Trennen Sie den VNA und schließen Sie die Hauptspeiseleitung an.
 
 <img src="../images/array_christmas_island.jpg" width="400">
