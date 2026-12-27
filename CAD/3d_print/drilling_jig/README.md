@@ -41,10 +41,17 @@ Please use the specific settings for each part.
 ---
 
 ### 2. Parasitic Element Jig
-* **Part:**
-    * `element_drill_jig.step`
-* **Purpose:** Used for drilling all other parasitic elements (reflectors and directors).
-* **Note:** This jig is designed to be used with a drill bushing to protect the print from wear, as it will be used many times.
+
+* **Parts** [element_drill_jig.step](./element_drill_jig.step) contains the body, fork clamp, adjustable rail and reversible stepped stop. The V-groove centers the Ø8mm tube. The fork holds it down on both sides of the hole. One steel bushing guides the hand drill through both walls in one pass.
+* **Hardware** One 3.3x10x15mm steel drill bushing (ID x OD x length), three M3x24mm socket head screws, three M3 hex nuts and two M3 flat washers (7mm OD, 0.5mm thick).
+* **Bushing** Seat the bushing from above in the Ø10.2mm bore. The seat is 11mm deep, leaving 4mm exposed. Check that the bushing stays put and a Ø3.3mm bit slides freely with the drill disconnected. To remove the bushing, take out the tube and pull the bushing straight up. If tight, push against its end face with a Ø5mm flat-ended rod through the Ø9mm clearance hole underneath.
+* **Fitting the printed fork** With the tube removed, clear the two front bridges and the notches in the fork of any loose strands. Face the arrows up, straddle the bushing tower and raise the rear of the fork to about 38° above the base. Feed both upturned hooks forward under the bridges until the tips emerge on the far side. Lower the rear so that each bridge sits in a notch. Use the reverse motion for removal.
+* **Front pivots** The flat at the bottom of each notch bears against the underside of its bridge. The raised tip catches the outer face of the bridge if the fork is pulled back. The ledge below the arm limits downward travel. No pivot pins or screws are required.
+* **Rear hooks** Each hook projects 3.2mm from the spring arm and is 2.4mm thick at the tip. With both arms at rest, each hook overlaps the upper lip of its window by 2.65mm.
+* **Lock and release** Insert an Ø8mm offcut and press both rear tabs down. Check each side window for a fully engaged hook. To release, press down lightly, pinch the tabs in the direction of the arrows until the two center bumps touch. Lift the rear about 12°, keeping both front hooks engaged. Keep the tabs pinched until both rear hooks clear the windows. Store the clamp open.
+* **Fit check** The two pads have 0.6mm of nominal preload on Ø8mm stock. Before drilling, check that the tube cannot slide or rotate. Stop if a hook fails to engage, the clamp needs excessive force or the arms show cracks or stress whitening.
+* **Rail** Rest the rail and body on the same flat surface. Pass two screws with washers through the rail slots into the nuts at the back. Start with the screws centered in the slots. The rail allows about ±3mm of adjustment along the tube.
+* **Stop** Seat the third nut under the rail. Place the stop lettering up, with the triangle beside the chosen label pointing toward the bushing. Engage the matching notch on the rail key. Push the stop gently away from the bushing, hold it flat and tighten the third screw through the aligned hole. R is the reflector and D1–D12 are the directors. Remove the stop screw before changing settings. For the second row, rotate the stop 180° with the lettering facing up. Both D6 positions give the same length.
 
 #### Recommended Print Settings
 
@@ -54,13 +61,13 @@ Please use the specific settings for each part.
 | **Nozzle Diameter** | 0.4mm       |
 | **Layer Height**    | 0.2mm       |
 | **Wall Thickness**  | 4 Layers    |
-| **Top Layers**      | 4 Layers    |
-| **Bottom Layers**   | 4 Layers    |
-| **Infill Density**  | 25%         |
-| **Infill Pattern**  | Cross Hatch |
+| **Top Layers**      | 5 Layers    |
+| **Bottom Layers**   | 5 Layers    |
+| **Infill Density**  | 30%         |
+| **Infill Pattern**  | Gyroid      |
 
 #### Orientation & Supports
-* **Orientation:** Place the slotted face down on the print bed. The countersink hole for the drill bushing should face upwards.
+* **Orientation** Use the STEP orientation. The bushing seat and rail key face up. The face of the fork marked with arrows and the lettering on the stop face the print bed.
 * **Supports:** **Not required.**
 
 ---
@@ -145,10 +152,17 @@ Please use the specific settings for each part.
 ---
 
 ### 2. 无源振子钻孔夹具
-* **零件:**
-    * `element_drill_jig.step`
-* **用途:** 用于钻孔所有其他的无源振子（反射器和引向器）。
-* **注意:** 由于使用次数非常多，此夹具设计用于安装一个钻套，以保护打印件免受磨损。
+
+* **零件**　[element_drill_jig.step](./element_drill_jig.step) 内含底座、叉形快扣压板、可调挡尺和双向阶梯挡块。底座上的 V 槽定位 Ø8mm 圆管，压板的两个压脚分列钻孔两侧。手电钻从上方通过一只钢钻套，一次钻透两层管壁。
+* **配件**　3.3x10x15mm 钢钻套 1 只（内径 x 外径 x 高度），M3x24mm 杯头内六角螺钉和 M3 六角螺母各 3 个，M3 平垫圈 2 片（外径 7mm、厚 0.5mm）。
+* **钻套**　从上方把钻套压入 Ø10.2mm 的座孔，孔深 11mm，钻套露出 4mm。确认钻套坐到底且无松动。手电钻断电后，检查 Ø3.3mm 钻头能否顺畅穿过钻套。拆卸时先取出铝管，沿轴线拔出钻套。配合较紧时，从底部 Ø9mm 让刀孔插入 Ø5mm 平头圆杆，抵住钻套端面顶出。
+* **装拆压板**　先取出铝管，清理底座前端两道横梁下方和压板凹槽里的毛丝。压板箭头朝上，两臂跨在钻套座两旁。将尾端抬到与底座约成 38°，两只朝上的回钩从管槽一侧斜向前穿过横梁下方。钩头露出后放低尾端，让两道横梁分别落入凹槽。拆卸时按相反顺序操作。
+* **前支点**　凹槽底面向上顶住横梁底面，回钩挡住横梁外侧，防止压板向尾端滑出。插舌下方的挡台限制下沉。两处支点都无需销轴或螺钉。
+* **后卡钩**　每只卡钩从弹臂外侧伸出 3.2mm，钩尖厚 2.4mm。两臂回弹到位后，每侧与卡窗上沿的设计搭接量为 2.65mm。
+* **扣紧与松开**　放入一段 Ø8mm 铝管余料，同时按下尾部两块捏片，从左右卡窗确认两只卡钩都已扣住。换管时先轻压尾端卸力，顺箭头向内捏至两个凸点相碰，再抬起尾端约 12°。两只后钩都退出卡窗后再松开捏片，前钩保持挂在横梁上。用完后松开存放。
+* **试装**　两个压脚对 Ø8mm 圆管的设计预压量为 0.6mm。钻孔前先试推、试转铝管。管子松动、单侧未扣住、扣合费力或弹臂出现发白、裂纹时，先停止使用。
+* **挡尺**　将挡尺与底座放在同一平面。两颗螺钉各套一片平垫圈，从挡尺的两个长孔穿入，背面装螺母。先在长孔中间锁紧，沿管轴可微调约 ±3mm。
+* **选挡**　把第三颗螺母装入挡尺底面。挡块刻字朝上，将所选编号旁的三角尖对准钻套，把对应的槽扣在挡尺的定位凸台上。将挡块轻推向远离钻套的一端，压平后从对应孔穿入第三颗螺钉锁紧。R 为反射器，D1–D12 为引向器。换挡时先卸下挡块螺钉。换边时保持刻字朝上，水平转动挡块 180°。两边的 D6 等长。
 
 #### 推荐打印参数
 
@@ -158,13 +172,13 @@ Please use the specific settings for each part.
 | **喷嘴直径** | 0.4mm              |
 | **层高**   | 0.2mm              |
 | **壁厚**   | 4 层                |
-| **顶部层数** | 4 层                |
-| **底部层数** | 4 层                |
-| **填充密度** | 25%                |
-| **填充图案** | 交叉层叠 (Cross Hatch) |
+| **顶部层数** | 5 层                |
+| **底部层数** | 5 层                |
+| **填充密度** | 30%                |
+| **填充图案** | 螺旋体 (Gyroid)      |
 
 #### 打印方向与支撑
-* **打印方向:** 将开缝面朝下放置在打印床上，用于安装钻套的沉孔朝上。
+* **打印方向**　按 STEP 文件中的方向平放。底座的钻套孔朝上，挡尺的凸台朝上，压板的箭头面和挡块的刻字面贴打印板。
 * **支撑:** **无须开启支撑。**
 
 ---
@@ -249,10 +263,17 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 ---
 
 ### 2. Bohrlehre für Parasitärelemente
-* **Bauteil:**
-    * `element_drill_jig.step`
-* **Zweck:** Wird zum Bohren aller anderen parasitären Elemente (Reflektoren und Direktoren) verwendet.
-* **Hinweis:** Diese Lehre ist für die Verwendung mit einer Bohrbuchse ausgelegt, um den Druck vor Verschleiß zu schützen, da sie sehr oft verwendet wird.
+
+* **Bauteile** [element_drill_jig.step](./element_drill_jig.step) enthält den Grundkörper, die Spannpratze mit zwei Armen, die verstellbare Schiene und den beidseitigen Stufenanschlag. Das Prisma zentriert das Ø8mm-Rohr. Die beiden Arme drücken es neben der Bohrstelle fest. Eine einzige Stahlbohrbuchse führt den Bohrer durch beide Rohrwände.
+* **Zubehör** Eine Stahlbohrbuchse 3,3x10x15mm (Innen- x Außendurchmesser x Länge), drei M3x24mm-Zylinderschrauben mit Innensechskant, drei M3-Sechskantmuttern und zwei M3-Unterlegscheiben (Ø7mm außen, 0,5mm dick).
+* **Bohrbuchse** Die Buchse von oben bis zum Anschlag in die Ø10,2mm-Bohrung einsetzen. Bei 11mm Sitztiefe stehen 4mm über. Den festen Sitz der Buchse und den freien Lauf des Ø3,3mm-Bohrers bei getrennter Stromversorgung prüfen. Zum Ausbau das Rohr herausnehmen und die Buchse gerade herausziehen. Falls sie klemmt, mit einem flach endenden Ø5mm-Stift von unten durch die Ø9mm-Freibohrung gegen die Stirnfläche drücken.
+* **Spannpratze montieren** Rohr herausnehmen und lose Fäden unter den beiden vorderen Stegen und in den Aussparungen der Pratze entfernen. Die Pfeile zeigen nach oben, die Arme liegen beiderseits des Buchsenhalters. Die Pratze hinten auf etwa 38° zur Grundfläche anheben. Beide nach oben gerichteten Haken von der Rohrnut aus schräg nach vorn unter den Stegen durchschieben. Sobald die Spitzen außen hervortreten, die Pratze absenken, bis beide Stege in den Aussparungen sitzen. Zum Ausbau in umgekehrter Reihenfolge vorgehen.
+* **Vordere Auflager** Der Boden jeder Aussparung drückt von unten gegen den Steg. Die Hakenspitze greift außen um den Steg und verhindert das Herausziehen nach hinten. Der Absatz unter dem Arm begrenzt das Absenken. Die Auflager kommen ohne Achsstifte und Schrauben aus.
+* **Hintere Rasthaken** Jeder Haken steht 3,2mm über die Außenseite des Federarms vor und ist an der Spitze 2,4mm dick. Bei vollständig eingerasteten Armen beträgt die Überdeckung mit dem oberen Fensterrand je Seite 2,65mm.
+* **Verriegeln und lösen** Ein Ø8mm-Probestück einlegen und beide Griffflächen hinten herunterdrücken. In beiden seitlichen Fenstern prüfen, ob die Haken vollständig eingerastet sind. Zum Lösen leicht nach unten drücken, die Griffe in Pfeilrichtung zusammendrücken, bis sich die beiden Nocken berühren. Die Pratze hinten um etwa 12° anheben. Die Griffe erst loslassen, wenn beide Rasthaken aus den Fenstern heraus sind. Beide vorderen Haken bleiben eingehängt. Entspannt lagern.
+* **Passprobe** Bei Ø8mm Rohrdurchmesser ist an den beiden Druckflächen ein Federweg von 0,6mm vorgesehen. Das Rohr darf sich weder verschieben noch verdrehen. Bei unvollständiger Verriegelung, zu hohem Kraftaufwand, Rissen oder Weißbruch an den Federarmen die Lehre nicht verwenden.
+* **Schiene** Schiene und Grundkörper auf eine ebene Unterlage legen. Zwei Schrauben mit je einer Unterlegscheibe durch die Langlöcher stecken und mit den rückseitigen Muttern verschrauben. In der Mitte der Langlöcher beginnen. Der Verstellweg entlang der Rohrachse beträgt etwa ±3mm.
+* **Anschlag** Die dritte Mutter von unten in die Schiene einsetzen. Den Anschlag mit der Beschriftung nach oben aufsetzen. Das Dreieck neben der gewählten Kennung zeigt zur Bohrbuchse. Die passende Nut auf den Steg der Schiene setzen. Den Anschlag leicht von der Buchse wegschieben, flach andrücken und mit der dritten Schraube im fluchtenden Loch sichern. R steht für den Reflektor, D1–D12 für die Direktoren. Zum Umstellen die Anschlagschraube herausnehmen. Für die zweite Reihe den Anschlag mit der Schrift nach oben um 180° drehen. Beide D6-Stufen haben dasselbe Maß.
 
 #### Empfohlene Druckeinstellungen
 
@@ -262,13 +283,13 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 | **Düsendurchmesser** | 0.4mm       |
 | **Schichthöhe**      | 0.2mm       |
 | **Wandstärke**       | 4 Schichten |
-| **Obere Schichten**  | 4 Schichten |
-| **Untere Schichten** | 4 Schichten |
-| **Fülldichte**       | 25%         |
-| **Füllmuster**       | Cross Hatch |
+| **Obere Schichten**  | 5 Schichten |
+| **Untere Schichten** | 5 Schichten |
+| **Fülldichte**       | 30%         |
+| **Füllmuster**       | Gyroid      |
 
 #### Ausrichtung & Stützstrukturen
-* **Ausrichtung:** Legen Sie die geschlitzte Seite nach unten auf das Druckbett. Die Senkbohrung für die Bohrbuchse sollte nach oben zeigen.
+* **Ausrichtung** Die Lage in der STEP-Datei übernehmen. Buchsensitz und Steg der Schiene zeigen nach oben. Die mit Pfeilen markierte Seite der Spannpratze und die Beschriftung des Anschlags liegen auf dem Druckbett.
 * **Stützstrukturen:** **Nicht erforderlich.**
 
 ---
@@ -353,10 +374,17 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 ---
 
 ### 2. 無給電素子用ドリルジグ
-* **パーツ:**
-    * `element_drill_jig.step`
-* **目的:** 他のすべての無給電素子（反射器および導波器）の穿孔に使用します。
-* **注意:** このジグは非常に多く使用されるため、ドリルブッシュ（ドリルガイド）を装着して印刷部品を摩耗から保護するように設計されています。
+
+* **部品**　[element_drill_jig.step](./element_drill_jig.step) には本体、二股の押さえ板、調整レール、両側に段のあるストッパーが入っています。V溝で Ø8mm のパイプの中心を合わせ、穴の両脇を押さえ板で固定します。上側の鋼製ブッシュ1個でハンドドリルを案内し、両側の管壁を一度に貫通させます。
+* **必要な金具**　鋼製ドリルブッシュ 3.3x10x15mm（内径 x 外径 x 長さ）1個、M3x24mm 六角穴付きボルト3本、M3 六角ナット3個、M3 平座金2枚（外径7mm、厚さ0.5mm）。
+* **ブッシュ**　上から Ø10.2mm の取付穴の底まで差し込みます。穴の深さは11mmで、ブッシュが4mm突き出ます。がたつきがなく、電源を切り離した状態で Ø3.3mm のドリル刃が滑らかに通ることを確認します。取り外すときはパイプを抜き、ブッシュを真上に引き抜きます。固い場合は、底面の Ø9mm の逃げ穴から先端が平らな Ø5mm の丸棒を入れ、ブッシュの端面を押します。
+* **押さえ板の着脱**　パイプを抜き、本体手前の2本の横桟の下と押さえ板のくぼみから糸引きを取り除きます。矢印を上にしてブッシュ台を両側から挟み、押さえ板の奥を底面に対して約38°持ち上げます。上向きのフック2つをパイプの溝側から手前に向け、横桟の下に斜めに通します。先端が手前に出たら奥を下げ、左右のくぼみに横桟を収めます。取り外しは逆の手順です。
+* **手前の支点**　くぼみの底面が横桟を下から押し上げ、上向きの先端が横桟の外側に掛かって奥への抜けを防ぎます。アーム下の段で沈み込みを制限します。支点に軸ピンやねじは不要です。
+* **奥のフック**　各フックはばね部の外側から3.2mm突き出し、先端の厚さは2.4mmです。左右のばね部が元の位置に戻ると、窓の上縁との掛かり代は片側2.65mmになります。
+* **固定と解除**　Ø8mm の端材を通し、奥のつまみ2か所を同時に押し下げます。左右の窓から両方のフックが掛かったことを確認します。解除するときは軽く押し下げ、矢印に沿って2つの突起が触れるまでつまみを内側に寄せ、手前のフックを掛けたまま奥を約12°持ち上げます。奥のフックが両方とも窓から抜けたら、つまみを離します。保管時はロックを外します。
+* **試し締め**　Ø8mm のパイプを固定するとき、2か所の押さえ部のたわみは設計上0.6mmです。穴あけ前に、パイプがずれたり回ったりしないことを確かめます。片方でもフックが掛からない場合、過度な力が要る場合、ばね部に白化や亀裂がある場合は使用を中止します。
+* **レール**　本体とレールを同じ平面に置きます。平座金を付けたボルト2本をレールの長穴に通し、裏側のナットで固定します。最初は長穴の中央で締めます。パイプの軸方向に約 ±3mm 調整できます。
+* **ストッパー**　残りのナットをレールの底面に入れます。刻印を上にし、使用する番号の横の三角印をブッシュに向け、対応する溝をレールの突起にはめます。ブッシュから離れる方向に軽く押し当て、浮かないように押さえて、位置の合う穴に残りのボルトを通して固定します。R は反射器、D1–D12 は導波器です。段を変えるときはストッパーのボルトを外します。反対側を使うときは刻印を上にしたまま水平に180°回します。両側の D6 は同じ長さです。
 
 #### 推奨印刷設定
 
@@ -366,13 +394,13 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 | **ノズル径**   | 0.4mm                |
 | **積層ピッチ**  | 0.2mm                |
 | **壁の厚さ**   | 4 層                  |
-| **上部レイヤー** | 4 層                  |
-| **底部レイヤー** | 4 層                  |
-| **充填密度**   | 25%                  |
-| **充填パターン** | クロスハッチ (Cross Hatch) |
+| **上部レイヤー** | 5 層                  |
+| **底部レイヤー** | 5 層                  |
+| **充填密度**   | 30%                  |
+| **充填パターン** | ジャイロイド (Gyroid)    |
 
 #### 配置とサポート
-* **配置:** スリット（開口部）のある面をプリントベッド側（下）に向け、ドリルブッシュ用の皿穴（沈み穴）が上を向くように配置してください。
+* **配置**　STEP ファイルの向きで配置します。本体のブッシュ取付穴とレールの突起を上にし、押さえ板の矢印がある面とストッパーの刻印面をプリントベッドに付けます。
 * **サポート:** **不要です。**
 
 ---
