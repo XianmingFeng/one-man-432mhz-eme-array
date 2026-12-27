@@ -73,7 +73,7 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 
 For hand bending, one [adjustable stop and bend gauge](../3d_print/tube_bender_stop/README.md#english) can be used for all eight arms. Set the stop with an offcut from the same batch. Check the 7.58° bend after springback and mark both cuts through the gauge slots.
 
-The model shares the feed box origin. Rotate a copy 180° about the Y axis through the feed point for the other arm. The Ø8mm bore fits over the hexagonal ends of `feed_box_isolator`, which measure 8.10mm across the corners. This gives 0.05mm of radial interference at each corner.
+The model shares the feed box origin. The positive Y axis points towards D12. Both arm tips bend towards the reflector (−Y). Rotate a copy 180° about the Y axis through the feed point for the other arm. The Ø8mm bore fits over the hexagonal ends of `feed_box_isolator`, which measure 8.10mm across the corners. This gives 0.05mm of radial interference at each corner.
 
 ---
 #### Module 5 — Reflector and directors
@@ -170,7 +170,7 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 
 手动弯管时，8 根半臂可共用一套[弯管器限位器和弯曲检具](../3d_print/tube_bender_stop/README.md#中文-chinese)。先用同批余料试弯，调好限位器。卸力回弹后，用检具检查 7.58° 弯角，再从两处划线槽标出切口。
 
-半臂与馈电盒共用坐标原点。复制一件，绕经过馈电中心的 Y 轴旋转 180°，即为另一臂。铝管内径 Ø8mm，`feed_box_isolator` 两侧六角插头的对角尺寸为 8.10mm，棱角处单边过盈 0.05mm。
+半臂与馈电盒共用坐标原点。Y 轴正向指向 D12，两臂均向反射器方向（−Y）弯曲。复制一件，绕经过馈电中心的 Y 轴旋转 180°，即为另一臂。铝管内径 Ø8mm，`feed_box_isolator` 两侧六角插头的对角尺寸为 8.10mm，棱角处单边过盈 0.05mm。
 
 ---
 #### 模块 5 反射器和引向器
@@ -267,7 +267,7 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 
 Beim Biegen von Hand genügt für alle acht Dipolhälften ein Satz aus [verstellbarem Anschlag und Biegelehre](../3d_print/tube_bender_stop/README.md#deutsche-german). Den Anschlag mit einem Probestück derselben Charge einstellen. Nach dem Rückfedern den Biegewinkel von 7,58° prüfen und beide Schnittstellen durch die Schlitze der Lehre markieren.
 
-Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Für die zweite Hälfte eine Kopie um 180° um die Y-Achse durch den Speisepunkt drehen. Die Sechskantzapfen an `feed_box_isolator` messen 8,10mm über Eck. Bei 8mm Rohrinnendurchmesser beträgt das radiale Übermaß an jeder Ecke 0,05mm.
+Dipolhälfte und Speisebox haben denselben Koordinatenursprung. Die positive Y-Achse zeigt in Richtung D12. Beide Dipolenden sind zum Reflektor (−Y) hin gebogen. Für die zweite Hälfte eine Kopie um 180° um die Y-Achse durch den Speisepunkt drehen. Die Sechskantzapfen an `feed_box_isolator` messen 8,10mm über Eck. Bei 8mm Rohrinnendurchmesser beträgt das radiale Übermaß an jeder Ecke 0,05mm.
 
 ---
 #### Modul 5 — Reflektor und Direktoren
@@ -364,7 +364,7 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 
 手動で曲げる場合は、8本のアームに同じ[調整式ストッパーと曲げ角度ゲージ](../3d_print/tube_bender_stop/README.md#日本語-japanese)を使えます。同じロットの端材で試し曲げをしてストッパーを調整します。スプリングバック後の角度が7.58°になっていることをゲージで確認し、2本のけがき溝から切断位置に印を付けます。
 
-アームと給電ボックスの原点は共通です。アームを複製し、給電中心を通る Y 軸の周りに180°回転させると反対側のアームになります。パイプの内径は8mm、`feed_box_isolator` 両端の六角部の対角寸法は8.10mmで、各角の半径方向の締め代は0.05mmです。
+アームと給電ボックスの原点は共通です。Y軸の正方向がD12側で、両アームの先端は反射器側（−Y）に曲がります。アームを複製し、給電中心を通る Y 軸の周りに180°回転させると反対側のアームになります。パイプの内径は8mm、`feed_box_isolator` 両端の六角部の対角寸法は8.10mmで、各角の半径方向の締め代は0.05mmです。
 
 ---
 #### モジュール 5 反射器と導波器

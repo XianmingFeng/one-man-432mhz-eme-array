@@ -150,9 +150,9 @@ See [DG7YBN's GTV 70-14m bent dipole sketch](https://dg7ybn.de/432MHz/GTV70_14.h
 
 #### Wiring the Feed Boxes
 
-> **Check the feed polarity.** Two Yagis turn 180° about their boom axes when mounted. Wire their boxes as mirror images so that the center conductors all feed the same side of the array.
+> **Check the feed polarity.** Two Yagis mount upright and two rotate 180° about their booms. To feed all four in phase, use two "Standard" (L) and two "Mirrored" (R) feed boxes as shown below. **After assembly, the center conductors should connect to the same side of each driven element.**
 
-To identify left and right, orient all four boxes alike with the mounting screw pointing down and the tips of the arms bent towards you. This is the view from the reflector looking towards D12.
+For wiring, place all four boxes with the rear covers facing you and the mounting screws pointing down. Left and right in the table are as seen from behind the reflector looking towards D12.
 
 | Assembly Type | Quantity to Build | Wiring Configuration |
 |:---|:---|:---|
@@ -161,7 +161,7 @@ To identify left and right, orient all four boxes alike with the mounting screw 
 
 1.  **Install the heat-set inserts.** Each [feed box](../CAD/3d_print/feed_box/README.md#english) takes ten M3x4x5 brass inserts. Fit one in the bottom and one in each side of the T-shaped `feed_box_isolator`, three in `feed_box_front` and four in `feed_box_rear`. The four boxes take **40 inserts** in all.
 2.  **Fit the mounting screw.** Pass the M3x40 socket head screw down through the isolator. Tighten it through the bottom insert, leaving the threaded end projecting below the box to mount it on the boom.
-3.  **Fit the arms.** Slide the inner ends of the tubes over the two sides of the isolator. Align the holes. Both tips bend towards the face with the two side inserts.
+3.  **Fit the arms.** Orient the isolator so its two side inserts face `feed_box_front`. Slide the inner ends of the tubes onto the isolator with both tips bent towards `feed_box_rear`. Align the holes.
 4.  **Connect the coax.** Position the two lugs from Step 4.1 according to the L/R table. From the side opposite the inserts, pass each M3x8 button head screw through a lug and the tube wall into its insert. Route the free end of the coax through the cable openings and slip on the crimp ferrule. Solder the center conductor to the N-type socket's center contact and crimp the braid to the outer conductor.
 5.  **Close the box.** Seat the arms in the grooves of `feed_box_middle` and `feed_box_rear` with the mounting screw projecting through the bottom. Seat the O-ring and align the N-type flange with the front cover. Keep the wires clear of the mating faces and fasten the three shell parts and socket with seven M3x24 screws.
 6.  **Check and label.** Use a multimeter to check continuity from the center contact and the socket body to their respective arms. Check that the arms are insulated from one another. Label the box **L** or **R** and mark the arm connected to the center conductor.
@@ -199,7 +199,7 @@ Unfold and latch the boom. Measure all hole centers from the **rear cut face of 
 
 1.  **Position the clip.** Fit `element_mount` over the boom with the operating groove perpendicular to it. Seat the labeled element in the groove. Align its center hole with the clip and the Ø3.3mm hole in the boom.
 2.  **Secure the element.** Pass the partially threaded M3x40 screw through from the element side and fit the wing nut on the opposite face of the boom. Repeat for all 52 parasitic elements.
-3.  **Fit the feed box.** Pass the mounting screw from Step 5.1 through the **144.5mm** hole and secure it with the remaining wing nut. Both arms should bend towards the reflector. Measured along the boom, the centers of the two tips should be **128mm** from the rear end (144.5 − 16.5).
+3.  **Fit the feed box.** Position the feed box on the boom with the N-type socket facing D12 and both arms bent towards the reflector. Pass the mounting screw through the **144.5mm** hole and secure it with the remaining wing nut. Measured along the boom, the centers of both tips should be **128mm** from the rear end (144.5 − 16.5).
 4.  **Check the folded position.** Remove the feed box wing nut and lift off the feed box with both driven element arms attached. Loosen the wing nut on each parasitic element just enough to lift it out of its operating groove. Rotate the element into the angled storage groove and retighten by hand. Check the clearance between elements, especially where the reflector, D1 and D2 pass neighboring clips and screw heads. For operation, return the elements to their operating grooves before refitting the feed box.
 
 ---
@@ -221,7 +221,8 @@ Unfold and latch the boom. Measure all hole centers from the **rear cut face of 
 1.  **Trial-fit the T-connectors.** Use two `boom_sleeve` halves around each 20mm boom to fit a 25x25mm T-connector. With all the elements and feed boxes fitted, check the balance. Mark each connector center at the same distance from the rear end of its boom.
 2.  **Mount the booms.** Fit the two Yagis with L boxes upright. Rotate each Yagi with an R box 180° about the boom axis. Support the boom, depress the button at the end of the mast and slide on the T-connector. Check that the button springs out to retain the connector. Tighten the M6x30 wing bolt and M6 wing nut.
 3.  **Check retention.** Keep the boom supported. Loosen the wing bolt slightly, check that the button stops the connector from sliding off, then retighten. To remove the boom, support it, loosen the bolt and depress the button before sliding the connector off.
-4.  **Check alignment.** The four booms should be parallel with all D12s pointing the same way. Corresponding elements should line up in the same plane across the array. Looking from the reflectors towards D12, the four arms marked for the center conductor should be on the same side.
+4.  **Check alignment.** The four booms should be parallel with all D12s pointing the same way. Corresponding elements should line up in the same plane across the array.
+5.  **Verify feed polarity.** Before connecting the phasing lines, stand behind the reflectors and look towards D12. Check the center conductor marks from Step 5.1 on each Yagi. **All four marks should be to the left of their respective booms.**
 
 ### Step 6.3: Connecting the Phasing Lines
 
@@ -229,7 +230,7 @@ For an equal-split, in-phase four-way power divider, use four [phasing lines](ht
 
 1.  **Prepare the lines.** Measure the longest cable route from the divider to a feed box. Allow for connectors and movement of the tripod head. Make all four lines from the same reel of coax with matching terminations.
 2.  **Compare phase.** Use a two-port VNA with the same calibration for all four lines. Measure S21 phase at 432MHz. Use one line as the reference. The phase difference for each of the other three should be close to 0°.
-3.  **Connect the array.** Connect each N-type socket to a separate branch port on the divider. Secure the lines along the booms and H-frame, clear of hinges, latches and retaining buttons.
+3.  **Connect the array.** Connect each phasing line to its feed box's N-type socket. Run it forward along the boom to the H-frame, then along the frame to a separate branch port on the power divider. Secure the lines clear of hinges, latches and retaining buttons.
 4.  **Check the assembly.** Move the tripod head slowly through its range. Check cable slack and ground clearance at the rear of the booms. Measure SWR across the operating band at the common port of the divider. Disconnect the VNA and connect the main feedline.
 
 <img src="../images/array_christmas_island.jpg" width="400">
