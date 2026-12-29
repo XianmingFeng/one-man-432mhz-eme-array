@@ -219,6 +219,7 @@ For the two 5 mm boom joints, select the `_5mm` trial versions of both caps list
 |                               | SVY-50-3 coaxial cable sections, one per feed box    | 4   |
 |                               | N-type flange socket, crimp ferrule and O-ring, one set per box | 4   |
 |                               | [Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/) ferrite sleeve, one per feed box | 4   |
+|                               | [Waterproof silicone sealant for the seams, coax openings and arm entries](./instruction/README.md#seal-both-seams-and-all-four-openings) | As needed |
 |                               |                                                      |     |
 | Yagi Boom Folding Mechanism   | Small Double Spring Toggle Latch (No lock hole)      | 8   |
 |                               | Latch Catch A320B-0-2                                | 8   |

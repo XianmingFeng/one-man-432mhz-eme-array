@@ -287,7 +287,25 @@ Die Schnittzeichnung zeigt den vorderen Deckel unten und den hinteren oben. Zwis
 
 ![Schraubenköpfe an beiden Seiten, zur besseren Sicht ohne Kabelschlaufe und Ferrithülse](../images/h_frame/feed-screws.png)
 
-23. Schieben Sie die Ferrithülse außen bis an die obere Bohrung und richten Sie die Kabelschlaufe aus. Trennen Sie die externe Speiseleitung. Prüfen Sie mit dem Multimeter **den Durchgang vom Mittelkontakt zur markierten Dipolhälfte und vom Buchsengehäuse zur anderen Hälfte sowie die Isolation zwischen den Dipolhälften**. Kennzeichnen Sie die Box mit L oder R und lassen Sie die Markierung am Innenleiteranschluss stehen.
+23. Richten Sie die äußere Kabelschlaufe aus und schieben Sie die Ferrithülse so weit zurück, dass der Rand der oberen Bohrung frei liegt. Trennen Sie die externe Speiseleitung. Prüfen Sie mit dem Multimeter **den Durchgang vom Mittelkontakt zur markierten Dipolhälfte und vom Buchsengehäuse zur anderen Hälfte sowie die Isolation zwischen den Dipolhälften**. Kennzeichnen Sie die Box mit L oder R und lassen Sie die Markierung am Innenleiteranschluss stehen.
+
+##### Beide Fugen und alle vier Durchführungen abdichten
+
+**Zuerst alle sieben Schrauben festziehen und Durchgang und Polung prüfen. Erst dann abdichten.** Fugen und Öffnungen reinigen und trocknen. Gold kennzeichnet die wasserfeste Silikondichtmasse, die orangefarbenen Pfeile markieren die leeren Nuten.
+
+**Zwei Gehäusefugen.** An beiden Deckeln bildet die Fase mit der geraden Kante des Mittelrahmens außen eine V-Nut. Die Dichtmasse an Vorder- und Rückseite bis zum Nutgrund eindrücken und durchgehend glattstreichen. Besonders an den Ecken auf Lücken achten.
+
+![Links die beiden Fugen ohne Kabelschlaufe und Ferrithülse. Rechts oben die leeren Nuten, darunter die gefüllten Querschnitte](../images/h_frame/feed-seal.png)
+
+**Vier Durchführungen, jede rundum abdichten.** Die Fasen so ausfüllen, dass das Silikon sowohl am Gehäuse als auch am Kabelmantel oder Rohr anliegt.
+
+* **Oben links, Kabelaustritt.** Den Spalt zwischen dem Kabelmantel und der 5-mm-Bohrung im grünen hinteren Deckel rundum abdichten.
+* **Oben rechts, Kabeleintritt.** Die Ferrithülse zurückgeschoben lassen. Den Mantel an der oberen 5,5-mm-Bohrung im dunkelblauen vorderen Deckel rundum abdichten.
+* **Untere Reihe, beide Dipolhälften.** Die ringförmige Fase an jedem 10-mm-Rohr dort ausfüllen, wo Mittelrahmen und hinterer Deckel das Rohr halten. Auch die verdeckten Rohrseiten und die Übergänge zur Gehäusefuge prüfen.
+
+![Kabelaustritt hinten links oben, Kabeleintritt oben rechts und beide Rohrdurchführungen unten. Gold kennzeichnet die vier Dichtstellen](../images/h_frame/feed-seal-ports.png)
+
+Beide Fugen und alle vier Dichtringe auf Lücken prüfen. Der O-Ring dichtet weiterhin den Flansch der N-Buchse ab. Das Silikon nach Herstellerangabe vollständig aushärten lassen. Erst dann die Ferrithülse wieder an die obere Öffnung schieben, ohne auf die Silikonraupe zu drücken.
 
 ![Seiten-, Rück- und Vorderansicht der fertigen Box mit Ferrithülse, Kabelschlaufe und N-Buchse](../images/h_frame/feed-finished.png)
 

@@ -287,7 +287,25 @@ The cross section shows the front cover at the bottom and the rear cover at the 
 
 ![Locations of the three rear and four flange screw heads, with the external loop and sleeve omitted for clarity](../images/h_frame/feed-screws.png)
 
-23. Slide the ferrite sleeve down to the outside of the top hole and dress the loop. With the external feedline disconnected, use a multimeter to check **continuity from the center contact to the marked arm, continuity from the socket body to the opposite arm, and isolation between arms**. Label the box L or R and keep the center-conductor mark on the arm.
+23. Dress the external loop and slide the ferrite sleeve away from the top hole to expose the rim. With the external feedline disconnected, use a multimeter to check **continuity from the center contact to the marked arm, continuity from the socket body to the opposite arm, and isolation between arms**. Label the box L or R and keep the center-conductor mark on the arm.
+
+##### Seal both seams and all four openings
+
+**Tighten all seven screws and check continuity and polarity before sealing.** Clean and dry the joints and openings. Gold shows the waterproof silicone sealant. Orange arrows point to the empty grooves.
+
+**Two housing seams.** At each cover, the chamfer meets the straight edge of the center frame to form an external V-groove. Press sealant into both grooves, front to frame and frame to rear. Smooth each bead and check the corners for gaps.
+
+![Left, the two seams with the cable loop and ferrite omitted. Right, the empty grooves above and the filled sections below](../images/h_frame/feed-seal.png)
+
+**Four openings, one continuous bead around each.** Fill the chamfer so the silicone contacts both the housing and the cable jacket or tube.
+
+* **Upper left, coax exit.** Seal all the way around the coax jacket where it leaves the 5 mm hole in the green rear cover.
+* **Upper right, coax return.** Keep the ferrite clear. Seal around the jacket where it re-enters the dark blue front cover through the 5.5 mm top hole.
+* **Bottom row, both driven-element arms.** Fill the annular chamfer around each 10 mm tube where the center frame and rear cover clamp it. Check the hidden side of each tube and the points where each bead joins the housing seam.
+
+![Rear coax exit at upper left, top return at upper right and the two arm entries below. Gold marks all four beads](../images/h_frame/feed-seal-ports.png)
+
+Check both seams and all four beads for gaps. The O-ring still seals the N-type flange. Let the silicone cure fully as directed, then slide the ferrite back near the top hole without pressing on the bead.
 
 ![Side, rear and front views of the finished cable loop, sleeve and socket](../images/h_frame/feed-finished.png)
 
