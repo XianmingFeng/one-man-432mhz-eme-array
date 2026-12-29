@@ -219,6 +219,7 @@
 |            | SVY-50-3 同轴线（每盒一段）        | 4  |
 |            | N 型法兰座、压接套管及防水 O 形圈（每盒 1 套） | 4  |
 |            | [Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/) 穿心磁管（每盒 1 只） · [采购参考](https://item.taobao.com/item.htm?id=555062849668) | 4  |
+|            | [防水硅胶（盒体拼缝、馈线孔和振子管根）](./instruction/README_zh.md#合盖后密封两道接缝和四个开口) | 适量 |
 |            |                                 |    |
 | 八木折叠机构     | 双弹簧扣锁 小号无锁孔                     | 8  |
 |            | 锁扣勾 A320B-0-2                   | 8  |

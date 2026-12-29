@@ -219,6 +219,7 @@ Für zwei 5-mm-Spalte beide Passkappen der Tabelle in der Probeausführung `_5mm
 | | Koaxialleitung SVY-50-3, ein Stück je Speisebox | 4 |
 | | N-Flanschbuchse mit Crimphülse und O-Ring, ein Satz je Speisebox | 4 |
 | | [Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/) Ferrithülse, eine je Speisebox | 4 |
+| | [Wasserfeste Silikondichtmasse für Gehäusefugen, Kabel- und Rohrdurchführungen](./instruction/README_de.md#beide-fugen-und-alle-vier-durchführungen-abdichten) | Nach Bedarf |
 | | | |
 | Yagi-Boom-Klappmechanismus | Kleiner Doppelfeder-Kippverschluss (ohne Schlossloch) | 8 |
 | | Verschluss-Gegenhaken A320B-0-2 | 8 |

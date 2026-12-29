@@ -17,6 +17,8 @@ These parts assemble into a weatherproof box for the antenna's feed point. This 
 
 After printing, try a coax offcut in the 5 mm rear exit and the 5.5 mm top hole in the front cover. Follow the [feed box wiring guide](../../../instruction/README.md#wiring-the-feed-boxes) to thread the cable before crimping the lugs. The two side inserts in the isolator face the rear cover.
 
+When removing supports, preserve the chamfers on the cover edges and arm entries, and any chamfers at the coax openings. The current STEP files show straight bores for the 5 mm rear exit and 5.5 mm top return. With either edge profile, [seal both seams and all four openings](../../../instruction/README.md#seal-both-seams-and-all-four-openings) after closing the box.
+
 ### Note
 These parts are under moderate stress. The following general-purpose mechanical part settings are recommended.
 
@@ -71,6 +73,8 @@ The following settings apply to **all four parts** in this directory. Part-speci
 这些零件用于组装成一个馈电点防水盒。它用于保护馈电点、固定激励振子，并固定馈线连接座 (例如 N 型连接器)。它由三个外壳零件和一个 T 字形的绝缘零件组成。
 
 打印后，用同轴线余料试穿后盖 Ø5 mm 孔和前盖 Ø5.5 mm 顶孔。按[馈电盒接线图解](../../../instruction/README_zh.md#馈电盒接线)穿线后再压端子。安装时，T 形件两侧的铜嵌件朝向后盖。
+
+清理支撑时，保留前后盖拼合边、左右振子管口和馈线进出孔已有的倒角。当前 STEP 中，后盖 Ø5 mm 和前盖顶部 Ø5.5 mm 馈线孔画作直孔。孔口无论有无倒角，都要在合盖后[沿外缝和管线根部封胶](../../../instruction/README_zh.md#合盖后密封两道接缝和四个开口)。
 
 ### 注意
 这些零件承受中等强度的受力，建议使用以下通用的机械零件参数进行打印。
@@ -127,6 +131,8 @@ Diese Teile werden zu einer wetterfesten Box für den Speisepunkt der Antenne zu
 
 Prüfen Sie nach dem Druck mit einem Kabelrest die hintere 5-mm-Bohrung und die obere 5,5-mm-Bohrung im vorderen Deckel. Fädeln Sie das Kabel nach der [Anleitung zur Verdrahtung](../../../instruction/README_de.md#speiseboxen-verdrahten) ein, bevor Sie die Ringkabelschuhe crimpen. Die beiden seitlichen Gewindeeinsätze im T-Isolator zeigen zum hinteren Deckel.
 
+Beim Entfernen der Stützen die Fasen an den Fügekanten und Rohrdurchführungen sowie vorhandene Fasen an den Kabelöffnungen erhalten. Die aktuellen STEP-Dateien zeigen die Kabelbohrungen hinten (5 mm) und oben (5,5 mm) ohne Fase. Nach dem Schließen [beide Fugen und alle vier Durchführungen abdichten](../../../instruction/README_de.md#beide-fugen-und-alle-vier-durchführungen-abdichten), auch bei ungefasten Kabelbohrungen.
+
 ### Hinweis
 Diese Teile sind einer mäßigen Belastung ausgesetzt. Die folgenden Einstellungen für mechanische Standardbauteile werden empfohlen.
 
@@ -181,6 +187,8 @@ Die folgenden Einstellungen gelten für **alle vier Bauteile** in diesem Verzeic
 これらのパーツは、アンテナの給電点用の耐候性ボックス（防水箱）を構成します。このボックスは給電点を保護し、給電素子を固定し、給電コネクタ（N型コネクタなど）を保持します。3つのシェルパーツと1つのT字型絶縁パーツで構成されています。
 
 印刷後、同軸ケーブルの端材を後ろカバーのØ5 mm穴と前カバー上部のØ5.5 mm穴に通してみます。[給電ボックスの配線手順](../../../instruction/README_ja.md#給電ボックスの配線)に従い、ケーブルを通してから丸形端子を圧着します。T字形絶縁部品の左右のインサートは後ろカバー側に向けます。
+
+サポート除去時は、前後のカバーの合わせ目、左右のアームの穴、同軸ケーブルの出入口にある面取りを残します。現行のSTEPでは後ろのØ5 mm穴と上部のØ5.5 mm穴は面取りのない直穴です。面取りの有無にかかわらず、ケースを閉じてから[合わせ目2本と開口部4か所を防水します](../../../instruction/README_ja.md#合わせ目2本と開口部4か所の防水)。
 
 ### 注意
 これらのパーツには中程度の負荷がかかります。以下の一般的な機械部品用の設定で印刷することを推奨します。
