@@ -19,8 +19,8 @@ There are two primary methods to manufacture these parts:
 * Parts can be cut to length with a hand saw and drilled using a hand drill or drill press.
 * **Drilling Jigs (CRITICAL):** For all critical hole alignments (e.g., hinge and latch holes on the booms, hinge holes on the H-frame), it is **ESSENTIAL** to 3D print and use the corresponding drilling jigs available in the `../3d_print/drilling_jig/` directory. This ensures all folding components align and operate smoothly.
     * Use `hinge_drill_jig_17_5.step` (P17.5) on the boom element mounting face and its opposite. Turn the tube 90° and use `hinge_drill_jig_10.step` (P10) or `hinge_drill_jig_13_5.step` (P13.5) as listed below. All hinge and latch holes are Ø4.2mm.
-    * Use `mast_drill_jig_hinge.step` for the hinge end and `mast_drill_jig_pin.step` for the pin end of each vertical mast.
-    * Use `spreader_drill_jig.step` for the Ø5.2mm hinge holes at both ends of the horizontal spreader.
+    * Use [mast_drill_jig_hinge_modular.step](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) for the hinge end and [mast_drill_jig_pin.step](../3d_print/drilling_jig/mast_drill_jig_pin.step) for the pin end of each vertical mast.
+    * [spreader_drill_jig_modular.step](../3d_print/drilling_jig/spreader_drill_jig_modular.step) — One jig for the joint and hinge holes in all three spreader parts.
 * For the tube ends, seat the cut end against the stop. Drill one wall at a time from the outside. Remove the bushing and turn the tube and jig together 180° to drill the opposite wall.
 
 **2. Professional (CNC) Machining**
@@ -30,6 +30,8 @@ There are two primary methods to manufacture these parts:
 ---
 
 ### Bill of Materials (BOM) & Machining Details
+
+Quantities in Modules 1, 3, 4 and 5 cover four Yagis. Double them for eight. For Module 2 use the separate expansion column.
 
 #### Module 1: Yagi Antenna Booms (4 Assemblies total)
 These components assemble to create four individual, three-section, foldable 14-element Yagis.
@@ -48,21 +50,42 @@ Measure each hole center from the **rear cut end of that section**, towards D12.
 2. **Side holes** Deburr the holes, rotate the tube 90° and fit [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step). Pass a Ø3.2mm pin through the side openings and both Ø3.3mm holes. Tighten the screws, **withdraw the pin** and drill the two Ø6mm holes from the outside, one wall at a time.
 
 ---
-#### Module 2: H-Frame (Stacking Frame) (1 Assembly total)
-These components form the main folding H-frame used to stack the four Yagi antennas.
+#### Module 2
 
-| Part File (STEP)                    | Material              | Qty (per Array) | Description & Machining Notes                                                                                                                                                                                                                                                                                           |
-|:------------------------------------|:----------------------|:----------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm Square Tube | 4               | **Vertical Mast.** <br> • These four tubes form the two vertical "legs" of the H-frame. <br> • **Hole pattern:** On each of the two opposite faces, drill three Ø5.2mm holes at the hinge end and one Ø6mm hole at the pin end. <br> • **Jig:** Highly recommend using `mast_drill_jig_hinge.step` and `mast_drill_jig_pin.step` for manual drilling. |
-| `stacking_horizontal_spreader.step` | 30x30x1mm Square Tube | 1               | **Horizontal Spreader.** <br> • This single, heavy-duty tube is the central horizontal spine that bears the weight of the entire array. <br> • **Hinge Holes:** Holes at both ends are for mounting the 90-degree folding hinges. <br> • **Jig:** Highly recommend using `spreader_drill_jig.step` for manual drilling. |
+##### Modular H-frame for four or eight Yagis
+
+[Hstack.step](../assembly/Hstack.step) · [Hstack_8.step](../assembly/Hstack_8.step) · [Jig setup](../3d_print/drilling_jig/README.md#modular-spreader) · [Original 1450 mm frame and jigs](../../instruction/legacy-h-frame/README.md)
+
+Build the two inner columns first. To add two outer columns, keep the center tube and both inner segments. The hole patterns distinguish the two 1016 mm parts. Mark the outboard end of each before drilling.
+
+| Part | Square tube × length (mm) | For four | Add for eight | Drilling jig |
+|---|---|---|---|---|
+| [Center tube](./stacking_horizontal_spreader_center.step) | 30×30×1 × 188 | 1 | 0 | [Spreader](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Inner segment](./stacking_horizontal_spreader_inner.step) | 30×30×1 × 1016 | 2 | 0 | [Spreader](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Outer segment](./stacking_horizontal_spreader_outer.step) | 30×30×1 × 1016 | 0 | 2 | [Spreader](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Mast](./stacking_vertical_mast_modular.step) | 25×25×1 × 650 | 4 | 4 | [Hinge](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [Button](../3d_print/drilling_jig/mast_drill_jig_pin.step) |
+
+**Trial joint before cutting.** Fit the actual coupler, M8×40 lever and two offcuts together. With a 100 mm coupler, the drawing assumes 78 mm between side holes, 33 mm from each hole to its tube end and a 12 mm gap. Each tube enters 44 mm. If the coupler stops at 43 mm, the gap becomes 14 mm. Check the hole pitch, tube lengths and column spacing again before using the 33 mm stop.
+
+**Side faces, Ø5.2 mm.** Drill on the centerline 33 mm from both ends of the center tube and of each inner segment. On the outer segments drill only the end facing the center. The holes in the inner tubes serve for alignment. Leave them free of rivets.
+
+**Top and bottom faces, Ø5.2 mm.** Measure from the outboard end toward the center. Each pair straddles the centerline. Repeat all five holes on the opposite face. The center tube has no hinge holes.
+
+| Tube | Pair, ±7 mm | Center hole | Pair, ±10.5 mm |
+|---|---|---|---|
+| Inner | 403 mm | 419.5 mm | 455 mm |
+| Outer | 16 mm | 32.5 mm | 68 mm |
+
+Use the same two opposite faces for both ends of each 25 mm mast. At the hinge end drill two Ø5.2 mm holes 8 mm from the end, 7 mm either side of the centerline, and a third on the centerline at **29 mm**. The Ø6 mm button hole is centered 13 mm from the other end.
 
 ---
+
 #### Module 3: Interface & Adapter Parts
 This part serves as a shim or sleeve to ensure a tight fit between the booms and the mounting connectors.
 
 | Part File (STEP)   | Material                | Qty (per Array) | Description & Machining Notes                                                                                                                                                                                                                                                                         |
 |:-------------------|:------------------------|:----------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `boom_sleeve.step` | 25x25x2.5mm Square Tube | 8               | **Boom Sleeve / Adapter.** <br> • This part adapts the 20x20mm Yagi boom to fit snugly inside the 25x25mm quick-release T-connectors. <br> • **Manufacture:** Simply cut the 25x25x2.5mm tube in half lengthwise (longitudinally). <br> • **Precision:** No high precision is required for this part. |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | One file represents one half. Cut four 25 mm blanks and split each along its length. Finish to the U-profile and Ø5.2 mm hole in the model. Two halves per T-connector. Make eight more halves for eight Yagis. |
 
 ---
 #### Module 4 — Driven element arms (4 pairs)
@@ -116,8 +139,8 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 * 可以使用手锯切割长度，并使用手电钻或台钻钻孔。
 * **钻孔夹具 (关键):** 对于所有关键的孔位对齐（例如，主梁上的铰链和锁扣孔，H 型框架上的铰链孔），**必须** 3D 打印并使用 `../3d_print/drilling_jig/` 目录中相应的钻孔夹具。这能确保所有折叠部件正确对齐且运行顺畅。
     * 八木主梁的铰链孔和锁扣孔均为 Ø4.2mm。先用 `hinge_drill_jig_17_5.step` (P17.5) 钻振子安装面和对面的孔。将方管转 90°，按下表选用 `hinge_drill_jig_10.step` (P10) 或 `hinge_drill_jig_13_5.step` (P13.5) 钻侧面的孔。
-    * 垂直梁 (Vertical mast) 的铰链端使用 `mast_drill_jig_hinge.step`，销孔端使用 `mast_drill_jig_pin.step`。
-    * 水平梁 (Horizontal spreader) 两端的 Ø5.2mm 铰链孔均使用 `spreader_drill_jig.step`。
+    * 立杆 的铰链端使用 [mast_drill_jig_hinge_modular.step](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step)，弹珠端使用 [mast_drill_jig_pin.step](../3d_print/drilling_jig/mast_drill_jig_pin.step)。
+    * [spreader_drill_jig_modular.step](../3d_print/drilling_jig/spreader_drill_jig_modular.step) — 一套钻模加工中央短管、内段和外段的对接孔及铰链孔。
 * 加工管端孔时，将方管切口抵住夹具内的挡面。每次从外向内钻一层管壁，钻好一面后取出钻套，将方管连同夹具一起翻转 180°，再钻另一面。
 
 **2. 专业 (CNC) 加工**
@@ -127,6 +150,8 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 ---
 
 ### 物料清单 (BOM) 与加工详情
+
+模块 1、3、4、5 按四根八木列出用量，制作八根时数量加倍。模块 2 的 H 型架按表内的增配数量备料。
 
 #### 模块 1: 八木天线主梁 (Yagi Booms) (共 4 套)
 这些组件用于组装成四根独立、三段式、可折叠的 14 单元八木天线。
@@ -145,21 +170,42 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 2. **两侧孔**　清除孔口毛刺，将方管转 90°，换上 [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step)。将 Ø3.2mm 定位销穿过夹具两侧的开口和方管上已钻好的两个 Ø3.3mm 孔。拧紧螺钉，**抽出定位销**，按同样的方法从两侧分别钻 Ø6mm 孔。
 
 ---
-#### 模块 2: H型框架 (Stacking Frame) (共 1 套)
-这些组件构成了用于堆叠四根八木天线的主折叠 H 型框架。
+#### 模块 2
 
-| 零件文件 (STEP)                         | 材料           | 阵列所需数量 | 描述与加工说明                                                                                                                                                   |
-|:------------------------------------|:-------------|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm 方管 | 4      | **H型架垂直梁。** <br> • 这四根管子组成了 H 型框架的两条垂直“腿”。 <br> • **孔位:** 在相对的两个面分别加工，铰链端每面 3 个 Ø5.2mm 孔，另一端每面 1 个 Ø6mm 销孔。 <br> • **夹具:** 手动钻孔时，**强烈建议**使用 `mast_drill_jig_hinge.step` 和 `mast_drill_jig_pin.step`。 |
-| `stacking_horizontal_spreader.step` | 30x30x1mm 方管 | 1      | **H型架水平梁。** <br> • 这根单独的、加强的管材是 H 型架的中央水平脊柱，承载整个阵列的重量。 <br> • **铰链孔:** 两端的孔洞用于安装 90 度折叠“桌腿”铰链。 <br> • **夹具:** 手动钻孔时，**强烈建议**使用 `spreader_drill_jig.step`。 |
+##### 分段式 H 型架（四阵列、八阵列）
+
+[Hstack.step](../assembly/Hstack.step) · [Hstack_8.step](../assembly/Hstack_8.step) · [钻模用法](../3d_print/drilling_jig/README.md#分段式水平梁) · [1450 mm 整梁版及配套钻模](../../instruction/legacy-h-frame/README_zh.md)
+
+先做中间两列。扩到八阵列时保留中央短管和两根内段，在左右各加一根外段。内、外段都是 1016 mm，孔位不同，应先标出各自朝外的一端。
+
+| 零件 | 方管规格 × 长度（mm） | 四阵列 | 扩至八阵列另加 | 钻孔夹具 |
+|---|---|---|---|---|
+| [中央短管](./stacking_horizontal_spreader_center.step) | 30×30×1 × 188 | 1 | 0 | [横梁](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [内段](./stacking_horizontal_spreader_inner.step) | 30×30×1 × 1016 | 2 | 0 | [横梁](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [外段](./stacking_horizontal_spreader_outer.step) | 30×30×1 × 1016 | 0 | 2 | [横梁](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [立杆](./stacking_vertical_mast_modular.step) | 25×25×1 × 650 | 4 | 4 | [铰链](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [弹珠](../3d_print/drilling_jig/mast_drill_jig_pin.step) |
+
+**下料前先试一处接头。** 用两段余料装上实物对接夹和 M8×40 可调位手柄。图中按夹长 100 mm、侧孔中心距 78 mm 设计。两侧孔心各距管端 33 mm，管端相距 12 mm，每端插入 44 mm。若实物每端只能插入 43 mm，管端间隙会变成 14 mm。此时应重新核对孔距、管长和列距，暂不使用 33 mm 挡位。
+
+**前、后侧面，对接孔 Ø5.2 mm。** 中央短管和内段两端都钻，外段只钻靠内的一端。孔心在中线上，距端面 33 mm。内段两端的孔只用于对位，均不铆接。
+
+**上、下表面，铰链孔 Ø5.2 mm。** 从朝外的端面向中央量。双孔的偏距分别从中线向两侧量，每面五孔。中央短管不钻铰链孔。
+
+| 管件 | 双孔，偏距 ±7 mm | 中孔 | 双孔，偏距 ±10.5 mm |
+|---|---|---|---|
+| 内段 | 403 mm | 419.5 mm | 455 mm |
+| 外段 | 16 mm | 32.5 mm | 68 mm |
+
+每根 25 mm 立杆的两端在同一对相对面上钻孔。铰链端距端面 8 mm 处在中线两侧各偏 7 mm 钻一孔，距端面 **29 mm** 处在中线上钻一孔，三孔均为 Ø5.2 mm。另一端沿中线距端面 13 mm 钻 Ø6 mm 弹珠孔。
 
 ---
+
 #### 模块 3: 转接与适配零件
 此零件用作垫片或套筒，以确保主梁和安装连接件之间紧密配合。
 
 | 零件文件 (STEP)        | 材料             | 阵列所需数量 | 描述与加工说明                                                                                                                                                    |
 |:-------------------|:---------------|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `boom_sleeve.step` | 25x25x2.5mm 方管 | 8      | **主梁套筒 / 转接件。** <br> • 用于将 20x20mm 的八木主梁适配，使其能紧密安装在 25x25mm 内径的快装 T 型连接件中。 <br> • **制造:** 只需将 25x25x2.5mm 的管材沿长度方向（纵向）锯成两半。 <br> • **精度:** 此零件**没有高精度要求**。 |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | 文件为一片。取四段 25 mm 长的方管，每段纵向剖成两片，按图修成 U 形并加工 Ø5.2 mm 孔。每个 T 形接头用两片。扩至八阵列另做八片。 |
 
 ---
 #### 模块 4　激励振子半臂（共 4 对）
@@ -213,8 +259,8 @@ Es gibt zwei Hauptmethoden, um diese Teile herzustellen:
 * Teile können mit einer Handsäge auf Länge geschnitten und mit einer Handbohrmaschine oder Ständerbohrmaschine gebohrt werden.
 * **Bohrschablonen (ENTSCHEIDEND):** Für alle kritischen Lochausrichtungen (z. B. Scharnier- und Riegellöcher an den Booms, Scharnierlöcher am H-Rahmen) ist es **UNERLÄSSLICH**, die entsprechenden Bohrschablonen aus dem Verzeichnis `../3d_print/drilling_jig/` in 3D zu drucken und zu verwenden. Dies stellt sicher, dass alle Klappkomponenten ausgerichtet sind und reibungslos funktionieren.
     * Verwenden Sie `hinge_drill_jig_17_5.step` (P17.5) für die Elementseite des Booms und die Gegenseite. Drehen Sie das Rohr um 90° und verwenden Sie je nach Rohrende `hinge_drill_jig_10.step` (P10) oder `hinge_drill_jig_13_5.step` (P13.5) gemäß der Tabelle. Alle Scharnier- und Riegelbohrungen am Boom haben Ø4,2mm.
-    * Verwenden Sie am vertikalen Mast `mast_drill_jig_hinge.step` für das Scharnier und `mast_drill_jig_pin.step` für den Sicherungsstift am anderen Ende.
-    * Verwenden Sie `spreader_drill_jig.step` für die Scharnierbohrungen mit Ø5,2mm an beiden Enden der horizontalen Traverse.
+    * Verwenden Sie am vertikalen Mast [mast_drill_jig_hinge_modular.step](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) für das Scharnier und [mast_drill_jig_pin.step](../3d_print/drilling_jig/mast_drill_jig_pin.step) für den Sicherungsstift am anderen Ende.
+    * [spreader_drill_jig_modular.step](../3d_print/drilling_jig/spreader_drill_jig_modular.step) — Eine Lehre für alle Verbinder- und Scharnierbohrungen der drei Traversenteile.
 * Für die Bohrungen an den Rohrenden schieben Sie das Rohr bis zum Anschlag ein. Bohren Sie jede Rohrwand einzeln von außen. Entnehmen Sie die Bohrbuchse und drehen Sie das Rohr mit der Bohrlehre um 180°, um die gegenüberliegende Wand zu bohren.
 
 **2. Professionelle (CNC) Bearbeitung**
@@ -224,6 +270,8 @@ Es gibt zwei Hauptmethoden, um diese Teile herzustellen:
 ---
 
 ### Stückliste (BOM) & Bearbeitungsdetails
+
+Die Stückzahlen der Module 1, 3, 4 und 5 gelten für vier Yagis. Für acht verdoppeln. Bei Modul 2 die Spalte für die Erweiterung verwenden.
 
 #### Modul 1: Yagi-Antennenbäume (Insgesamt 4 Baugruppen)
 Diese Komponenten werden zu vier einzelnen, dreiteiligen, faltbaren 14-Element-Yagis zusammengebaut.
@@ -242,21 +290,42 @@ Messen Sie die Lochmitten in der Tabelle vom **hinteren Ende des jeweiligen Rohr
 2. **Seitenflächen** Entgraten Sie die Bohrungen und drehen Sie das Rohr um 90°. Setzen Sie [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step) an. Schieben Sie den Stift Ø3,2mm durch beide seitlichen Öffnungen der Lehre und die beiden Ø3,3mm-Bohrungen im Rohr. Ziehen Sie die Schrauben an und **entfernen Sie den Stift**. Bohren Sie die beiden Ø6mm-Löcher wie oben einzeln von außen.
 
 ---
-#### Modul 2: H-Rahmen (Stacking Frame) (Insgesamt 1 Baugruppe)
-Diese Komponenten bilden den faltbaren Haupt-H-Rahmen, der zur Stapelung der vier Yagi-Antennen verwendet wird.
+#### Modul 2
 
-| Bauteildatei (STEP)                 | Material               | Menge (pro Array) | Beschreibung & Bearbeitungshinweise                                                                                                                                                                                                                                                                                                                                  |
-|:------------------------------------|:-----------------------|:------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm Vierkantrohr | 4                 | **Vertikaler Mast.** <br> • Diese vier Rohre bilden die beiden vertikalen "Beine" des H-Rahmens. <br> • **Lochbild:** Je bearbeiteter Rohrwand drei Bohrungen Ø5,2 mm am Scharnierende und eine Bohrung Ø6 mm am Stiftende. <br> • **Bohrschablone:** Beim manuellen Bohren wird dringend empfohlen, `mast_drill_jig_hinge.step` und `mast_drill_jig_pin.step` zu verwenden. |
-| `stacking_horizontal_spreader.step` | 30x30x1mm Vierkantrohr | 1                 | **Horizontale Traverse.** <br> • Dieses einzelne, hochbelastbare Rohr ist das zentrale horizontale Rückgrat, das das Gewicht des gesamten Arrays trägt. <br> • **Scharnierlöcher:** Löcher an beiden Enden zur Montage der 90-Grad-Klappscharniere. <br> • **Bohrschablone:** Beim manuellen Bohren wird dringend empfohlen, `spreader_drill_jig.step` zu verwenden. |
+##### Teilbarer H-Rahmen für vier oder acht Yagis
+
+[Hstack.step](../assembly/Hstack.step) · [Hstack_8.step](../assembly/Hstack_8.step) · [Bohrlehre einrichten](../3d_print/drilling_jig/README.md#teilbare-traverse) · [Ursprünglicher 1450-mm-Rahmen mit Bohrlehren](../../instruction/legacy-h-frame/README_de.md)
+
+Zuerst die beiden inneren Spalten bauen. Für zwei weitere Spalten bleiben Mittelstück und Innenstücke erhalten. Die 1016 mm langen Innen- und Außenstücke haben unterschiedliche Bohrbilder. Vor dem Bohren jeweils das äußere Ende kennzeichnen.
+
+| Bauteil | Vierkantrohr × Länge (mm) | Für vier | Zusätzlich für acht | Bohrlehre |
+|---|---|---|---|---|
+| [Mittelstück](./stacking_horizontal_spreader_center.step) | 30×30×1 × 188 | 1 | 0 | [Traverse](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Innenstück](./stacking_horizontal_spreader_inner.step) | 30×30×1 × 1016 | 2 | 0 | [Traverse](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Außenstück](./stacking_horizontal_spreader_outer.step) | 30×30×1 × 1016 | 0 | 2 | [Traverse](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Mast](./stacking_vertical_mast_modular.step) | 25×25×1 × 650 | 4 | 4 | [Scharnier](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [Knopf](../3d_print/drilling_jig/mast_drill_jig_pin.step) |
+
+**Vor dem Zuschnitt eine Verbindung erproben.** Zwei Reststücke mit Verbinder und M8×40-Klemmhebel montieren. Die Zeichnung setzt 100 mm Verbinderlänge, 78 mm Lochabstand und je 33 mm vom Loch zum Rohrende voraus. Bei 12 mm Spalt beträgt die Einstecktiefe 44 mm je Seite. Bei nur 43 mm ergibt sich ein Spalt von 14 mm. Dann vor dem Einsatz des 33-mm-Anschlags Lochabstände, Rohrlängen und Spaltenabstand neu prüfen.
+
+**Vorder- und Rückseite, Ø5,2 mm.** Am Mittelstück und an beiden Innenstücken jeweils 33 mm von beiden Enden auf der Mittellinie bohren. Bei den Außenstücken nur am inneren Ende bohren. Die Löcher der Innenstücke dienen zum Ausrichten und bleiben frei von Nieten.
+
+**Ober- und Unterseite, Ø5,2 mm.** Vom äußeren Rohrende zur Mitte messen. Lochpaare symmetrisch zur Mittellinie setzen. Die fünf Bohrungen auf der Gegenseite wiederholen. Das Mittelstück hat keine Scharnierbohrungen.
+
+| Rohr | Lochpaar ±7 mm | Mittelloch | Lochpaar ±10,5 mm |
+|---|---|---|---|
+| Innenstück | 403 mm | 419,5 mm | 455 mm |
+| Außenstück | 16 mm | 32,5 mm | 68 mm |
+
+An beiden Enden jedes 25-mm-Masts dasselbe Paar gegenüberliegender Flächen bearbeiten. Am Scharnierende zwei Bohrungen Ø5,2 mm im Abstand von 8 mm zur Stirnfläche und je 7 mm beidseits der Mittellinie setzen. Die dritte Bohrung Ø5,2 mm liegt mittig bei **29 mm**. Am anderen Ende mittig bei 13 mm für den Federknopf mit Ø6 mm bohren.
 
 ---
+
 #### Modul 3: Schnittstellen- & Adapterteile
 Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen den Booms und den Montageverbindern zu gewährleisten.
 
 | Bauteildatei (STEP) | Material                 | Menge (pro Array) | Beschreibung & Bearbeitungshinweise                                                                                                                                                                                                                                                            |
 |:--------------------|:-------------------------|:------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `boom_sleeve.step`  | 25x25x2.5mm Vierkantrohr | 8                 | **Boom-Hülse / Adapter.** <br> • Passt den 20x20mm Yagi-Boom an, damit er fest in die 25x25mm Schnellverschluss-T-Verbinder passt. <br> • **Herstellung:** Das 25x25x2.5mm Rohr einfach der Länge nach halbieren. <br> • **Präzision:** Für dieses Teil ist keine hohe Präzision erforderlich. |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | Die Datei zeigt eine Schale. Vier 25 mm lange Stücke längs teilen. U-Profil und Bohrung Ø5,2 mm nach Modell fertigen. Zwei Schalen je T-Verbinder. Für acht Yagis acht weitere Schalen anfertigen. |
 
 ---
 #### Modul 4 — Dipolhälften (4 Paare)
@@ -310,8 +379,8 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 * 部品は手鋸で長さに切断し、ハンドドリルやボール盤で穴をあけることができます。
 * **穴あけ治具 (重要):** すべての重要な穴の位置合わせ（例: ブームのヒンジやラッチの穴、Hフレームのヒンジ穴）には、`../3d_print/drilling_jig/` ディレクトリにある対応する穴あけ治具を3Dプリントして**必ず使用**してください。これにより、すべての折りたたみコンポーネントが正しく位置合わせされ、スムーズに動作することが保証されます。
     * 八木ブームのヒンジ穴とラッチ穴はすべてØ4.2mmです。エレメント取付面とその反対面には `hinge_drill_jig_17_5.step` (P17.5) を使用します。角パイプを90°回し、側面には下表に従って `hinge_drill_jig_10.step` (P10) または `hinge_drill_jig_13_5.step` (P13.5) を使用します。
-    * 垂直マストのヒンジ側には `mast_drill_jig_hinge.step`、ピン側には `mast_drill_jig_pin.step` を使用します。
-    * 水平スプレッダーの両端のØ5.2mmのヒンジ穴には `spreader_drill_jig.step` を使用します。
+    * 垂直マストのヒンジ側には [mast_drill_jig_hinge_modular.step](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step)、ピン側には [mast_drill_jig_pin.step](../3d_print/drilling_jig/mast_drill_jig_pin.step) を使用します。
+    * [spreader_drill_jig_modular.step](../3d_print/drilling_jig/spreader_drill_jig_modular.step) — 中央管、内側管、外側管の継手穴とヒンジ穴を1組の治具で加工します。
 * 端部の穴を加工するときは、角パイプの切断面を治具の突き当てに合わせます。外側から片側の管壁だけに穴を開け、ブッシュを抜いてから治具ごと180°回し、反対側も外側から加工します。
 
 **2. 専門業者 (CNC) 加工**
@@ -321,6 +390,8 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 ---
 
 ### 部品表 (BOM) と加工詳細
+
+モジュール1、3、4、5は八木4基分です。8基なら数量を倍にします。モジュール2のフレームは追加分の列を参照します。
 
 #### モジュール 1: 八木アンテナブーム (Yagi Booms) (合計 4 セット)
 これらのコンポーネントは、4本（それぞれ3セクションで構成される）の折りたたみ式14エレメント八木アンテナを組み立てるために使用されます。
@@ -339,21 +410,42 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 2. **両側面**　バリを取り、パイプを90°回して [boom_element_drill_jig_6.step](../3d_print/drilling_jig/boom_element_drill_jig_6.step) に替えます。治具両側の開口部と加工済みの2か所の Ø3.3mm 穴に Ø3.2mm の位置決めピンを通します。ボルトを締め、**ピンを抜いてから**、同じ手順で左右の Ø6mm 穴をそれぞれ外側から加工します。
 
 ---
-#### モジュール 2: Hフレーム (Stacking Frame) (合計 1 セット)
-これらのコンポーネントは、4本の八木アンテナをスタックするために使用される、メインの折りたたみ式Hフレームを構成します。
+#### モジュール 2
 
-| パーツファイル (STEP)                      | 材質             | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                               |
-|:------------------------------------|:---------------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `stacking_vertical_mast.step`       | 25x25x1mm 角パイプ | 4         | **垂直マスト。** <br> • これら4本のパイプがHフレームの2本の垂直な「脚」を構成します。 <br> • **穴位置:** 片面につきヒンジ側に Ø5.2 mm の穴を 3 個、ピン側に Ø6 mm の穴を 1 個開けます。 <br> • **治具:** 手動で穴をあける際は、`mast_drill_jig_hinge.step` と `mast_drill_jig_pin.step` の使用を**強く推奨**します。 |
-| `stacking_horizontal_spreader.step` | 30x30x1mm 角パイプ | 1         | **水平スプレッダー。** <br> • この1本の頑丈なパイプは、アレイ全体の重量を支える中央の水平な背骨となります。 <br> • **ヒンジ用の穴:** 両端にある穴は、90度折りたたみヒンジを取り付けるためのものです。 <br> • **治具:** 手動で穴をあける際は、`spreader_drill_jig.step` の使用を**強く推奨**します。 |
+##### 分割式Hフレーム（4基・8基）
+
+[Hstack.step](../assembly/Hstack.step) · [Hstack_8.step](../assembly/Hstack_8.step) · [治具の使い方](../3d_print/drilling_jig/README.md#分割式水平スプレッダー) · [1450 mm一体型と専用治具](../../instruction/legacy-h-frame/README_ja.md)
+
+中央の2列を先に組みます。8基に拡張するときは中央管と両側の内側管をそのまま使います。内側管と外側管は同じ1016 mmでも穴位置が異なります。穴あけの前に外向きの端を決めて印を付けます。
+
+| 部品 | 角パイプ × 長さ（mm） | 4基分 | 8基への追加分 | 穴あけ治具 |
+|---|---|---|---|---|
+| [中央管](./stacking_horizontal_spreader_center.step) | 30×30×1 × 188 | 1 | 0 | [水平管](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [内側管](./stacking_horizontal_spreader_inner.step) | 30×30×1 × 1016 | 2 | 0 | [水平管](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [外側管](./stacking_horizontal_spreader_outer.step) | 30×30×1 × 1016 | 0 | 2 | [水平管](../3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [マスト](./stacking_vertical_mast_modular.step) | 25×25×1 × 650 | 4 | 4 | [ヒンジ](../3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [ボタン](../3d_print/drilling_jig/mast_drill_jig_pin.step) |
+
+**切断前に継手を仮組みします。** 端材2本と実際の継手、M8×40の位置調整式レバーを組み合わせます。図面は継手長100 mm、側面の穴間隔78 mm、各管端から穴中心まで33 mmで、管端の隙間は12 mm、片側の差し込み量は44 mmです。片側43 mmまでしか入らないと隙間は14 mmになります。この場合は33 mmのストッパーを使う前に穴間隔、管長、列間隔を再確認します。
+
+**前面と背面の継手穴はØ5.2 mm。** 中央管と内側管は両端、外側管は中央に向く端だけ、端面から33 mmの中心線上に開けます。内側管の両端の穴は位置合わせ用です。リベットは打ちません。
+
+**上下面のヒンジ穴はØ5.2 mm。** 外側の端面から中央に向かって測ります。2穴は中心線から左右に等距離です。反対側にも同じ5穴を開けます。中央管にヒンジ穴はありません。
+
+| 管 | 2穴、左右7 mm | 中央穴 | 2穴、左右10.5 mm |
+|---|---|---|---|
+| 内側管 | 403 mm | 419.5 mm | 455 mm |
+| 外側管 | 16 mm | 32.5 mm | 68 mm |
+
+25 mm角のマストは両端とも同じ一対の対向面に加工します。ヒンジ側は端面から8 mm、中心線の左右7 mmに各1穴、端面から**29 mm**の中心線上に1穴、いずれもØ5.2 mmです。反対側は端面から13 mmの中心線上にØ6 mmのボタン穴を開けます。
 
 ---
+
 #### モジュール 3: インターフェースとアダプター部品
 この部品は、ブームと取り付けコネクタ間の確実な固定を保証するためのシム（詰め物）またはスリーブとして機能します。
 
 | パーツファイル (STEP)     | 材質               | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                   |
 |:-------------------|:-----------------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `boom_sleeve.step` | 25x25x2.5mm 角パイプ | 8         | **ブームスリーブ / アダプター。** <br> • 20x20mmの八木ブームを、内径25x25mmのクイックリリースT型コネクタにぴったりと適合させます。 <br> • **製造:** 25x25x2.5mmのパイプを長手方向に沿って半分に切断するだけです。 <br> • **精度:** この部品に**高い精度は要求されません**。 |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | 図面は片側1枚分です。長さ25 mmの角パイプ4個を縦に二分し、図面のU形に仕上げØ5.2 mmの穴を開けます。T字継手1個に2枚使います。8基にはさらに8枚追加します。 |
 
 ---
 #### モジュール 4　給電素子のアーム（4組）

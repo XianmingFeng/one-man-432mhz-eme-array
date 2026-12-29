@@ -1,10 +1,12 @@
 # 便携式 432MHz (70cm) EME 八木天线阵列
 
-**一款轻量化、免工具、可单人背负的 2x2x14 单元八木天线阵列，专为 432 MHz EME 野外应急通联设计。**
+**便携式 432 MHz EME 八木阵列。默认使用分段式 H 型架，先装中间四根八木，再向两侧扩至八根。**
 
 ---
 
 [English](/README.md) | [Deutsch](/README_de.md) | [日本語](/README_ja.md)
+
+[图解装配](./instruction/README_zh.md) · [四阵列 STEP](./CAD/assembly/Hstack.step) · [八阵列 STEP](./CAD/assembly/Hstack_8.step) · [钻孔夹具](./CAD/3d_print/drilling_jig/README.md#分段式水平梁) · [防脱式中央夹具](./CAD/3d_print/power_divider_mount/CAPTIVE.md#中文-chinese) · [1450 mm 整梁版及配套钻模](./instruction/legacy-h-frame/README_zh.md)
 
 ## 项目简介
 
@@ -14,20 +16,15 @@
 
 传统的 EME 天线阵列通常非常庞大且为固定架设，但本设计的重点不同：它旨在满足 EME 通联最低增益需求的前提下，优先实现**便携性、轻量化以及单人快速操作**。
 
-<img src="./images/array-deployed.jpg" width="400">
+![分段式 H 型架中间两列的四根十四单元八木](./images/h_frame/array-4.png)
 
-## 实践验证与航空便携性
+## 原四阵列的野外使用记录
 
-这套系统不仅仅是一个概念。其可用性已在 **2025年的VK9QO圣诞岛远征活动** 期间成功得到证实。
-
-<img src="./images/array_christmas_island.jpg" width="400">
-
-整套系统符合航空旅行要求，可以作为行李托运（带上飞机）。这使其成为一个经过验证的、理想的解决方案，适用于 "Rover"（漫游者）和 DX 远征爱好者，帮助他们携带高增益设备到偏远或稀有的 DXCC 实体进行 EME 操作。
+2025 年 VK9QO 圣诞岛远征使用了原四阵列，连同渔具包的收纳重量在 10 kg 以内。该记录只对应当时的配置。分段式 H 型架及八阵列扩展后的整套重量与承载能力尚未实测。
 
 ## 主要特点
 
-* **单人便携：** 整套天线阵列系统，包括钓鱼包在内，总重量控制在 **10 千克以内**。
-* **紧凑收纳：** 所有部件均可收纳在一个渔具包内，实现单人轻松携带。
+* **分段收纳**　内段和外段管长均为 1016 mm，各自的一对立杆可折回。中央夹具、快装板和两副对接夹留在 188 mm 短管上。
 * **免工具装拆：** 野外**部署和拆卸**完全徒手进行，不需要任何螺丝刀或扳手。
 * **快速部署与撤离：** 以快速拆装为核心设计。这是通过以下方式实现的：
     * 尽量减少零散部件。
@@ -41,6 +38,7 @@
 读者只需要拥有最基础的工具即可完成天线的制作：
 * 手枪钻
 * 手锯
+* 中央夹具用 1/4″-20 UNC 盲孔丝锥及 8 mm 薄壁套筒
 * 手动拉铆枪
 * 适用于 Ø10mm 铝管的弯管器和切管器，可配合[弯管器限位器和激励振子弯曲检具](./CAD/3d_print/tube_bender_stop/README.md#中文-chinese)使用
 * 3D 打印机 (所有必需的 `.step` 文件均位于 [`/CAD/3d_print`](/CAD/3d_print) 目录下)
@@ -76,7 +74,9 @@
 
 `/CAD/aluminum_pipe` 目录收录了折叠式八木主梁、H 型框架和各振子的 6063 铝合金管材模型。
 
-<img src="./images/h_frame.jpg" width="400">
+![两根内段插入中央对接夹，展开四根立杆](./images/h_frame/inner-frame.png)
+
+[方管长度和孔位](./CAD/aluminum_pipe/README.md#分段式-h-型架四阵列八阵列) · [spreader_drill_jig_modular.step](./CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) · [mast_drill_jig_hinge_modular.step](./CAD/3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [mast_drill_jig_pin.step](./CAD/3d_print/drilling_jig/mast_drill_jig_pin.step)
 
 ### 制造方法
 * **1. 手动 (DIY) 加工:** 您可以手动切割和钻孔。使用此方法时，**必须** 3D 打印并使用位于 `/CAD/3d_print/drilling_jig/` 中的钻孔夹具，以确保所有铰链和锁扣孔都能精确对齐。
@@ -102,9 +102,9 @@
 ## 技术规格
 
 * **工作波段：** 432 MHz (70cm)
-* **阵列配置：** 2x2x14 单元八木阵列 (由 4 根 14 单元八木天线以 2x2 方式组成堆叠阵列)。
+* **阵列配置**　2 列 × 2 排，每根八木 14 单元。机械结构可扩至 4 列 × 2 排。
 * **极化方式：** 水平极化。
-* **堆叠框架：** 定制 H 形架。
+* **主梁中心距**　相邻两列 1415 mm，上下两排 1506 mm。馈电图和阵列仿真数据适用于四阵列。
 
 ### 理论性能 (模拟数据)
 
@@ -125,30 +125,23 @@
 
 ## 安装系统 (三脚架)
 
-本天线阵列系统设计为安装在标准三脚架上。连接通过 3D 打印的夹具 **`spreader_mount`** (文件位于 `/CAD/3d_print`) 实现。
+[防脱式中央夹具](./CAD/3d_print/power_divider_mount/CAPTIVE.md#中文-chinese) · [divider_mount_captive.step](./CAD/3d_print/power_divider_mount/divider_mount_captive.step) · [captive_fit.step](./CAD/3d_print/power_divider_mount/captive_fit.step)
 
-该夹具用于将天线阵列的 H 形架连接到三脚架云台的快装板上。
+先将防脱式夹具装在 188 mm 中央短管上，挡块朝 D12，再铆两端的对接夹。上、下夹体由四颗 M5×50 手拧螺丝连接，四角各有一只压簧和一颗防脱螺母。用一颗 1/4″-20 UNC 螺丝穿过长槽快装板，拧入下夹体。核对螺纹旋入深度，将快装板锁在云台上。
 
-**快装板要求:**
-`spreader_mount` 夹具的设计具有良好的兼容性。它可以适配任何满足以下条件的“长槽型”快装板：
-* **长度:** 超过 80mm。
-* **安装方式:** 用于拧螺栓的槽是长条形（而非单个固定孔）。
-* **螺栓:** 兼容标准的 1/4 英制三脚架螺栓。
+![一颗螺丝固定快装板，两副对接夹铆在中央短管上](./images/h_frame/tripod-plate.png)
 
-*（示例：本人使用的是 38mm 宽度的阿卡 (Arca-Swiss) 快装板，搭配液压阻尼云台。）*
-
-**三脚架建议:**
-强烈建议使用**高度不低于 1.8 米**的三脚架。
-
-* **原因:** 高度过低会导致天线旋转到高仰角时（例如跟踪月球时），阵列的尾部会过于靠近地面，甚至与地面发生碰撞。
+快装板水平时，八木主梁向 D12 端上仰 45°。先在低处托稳并调平衡，检查俯仰全行程中主梁尾端的离地间隙。分段式 H 型架与夹具的承载能力尚未实测。升高前应按实际载荷核对架体、快装板、云台和支架。
 
 ## 设计详情
 
-### H形架堆叠系统
+### 分段式 H 型架
 
-用于堆叠四根八木天线的 H 形架专为免工具、快速部署而设计。其设计灵感来自于折叠桌子的桌腿机械结构。这个概念使得框架可以在几秒钟内展开并锁定到位，或者解锁并折叠以便收纳。
+四阵列横梁由中央短管和两根内段组成，全长 2244 mm。每副对接夹只铆住一端。扩展时在两侧各接一根带对接夹的 1016 mm 外段，总长 4300 mm。每只 90° 折叠铰链在横梁上铆五颗，在立杆上铆三颗。八阵列部分说明机械装配和八路同相要求。
 
-<img src="./images/h_frame.jpg" width="400">
+![八阵列总图，绿色为外加的两列](./images/h_frame/array-8.png)
+
+[四阵列总装](./instruction/README_zh.md#步骤-61-组装四阵列-h-型架) · [四路馈电](./instruction/README_zh.md#步骤-63-四阵列馈电) · [扩至八阵列](./instruction/README_zh.md#步骤-64-扩至八阵列) · [收纳](./instruction/README_zh.md#步骤-65-拆卸和收纳)
 
 *H形折叠框架的最初想法来自于 **BI1QGX**。*
 
@@ -192,7 +185,7 @@
 
 本项目的一个关键设计是用于固定所有无源振子（反射器和引向器）的3D打印安装扣 (`element_mount.step`)。
 
-<img src="./images/element_mount.jpg" height="400">
+![螺栓穿过振子、振子扣和主梁，下方装蝶形螺母](./images/h_frame/element-mount.png)
 
 * **双槽设计:** 该零件具有两个圆弧槽。一个槽用于在“工作状态”时将振子固定在垂直于主梁的位置。另一个近乎垂直的槽用于在“收纳状态”时固定折叠后的振子。
 * **无干涉收纳:** “收纳槽”被刻意设计了一个小的偏移角度 (`parking_angle`)。这确保了振子在折叠收纳时，并不会与主梁完全平行，从而避免了与相邻的振子或固定螺栓头发生干涉。
@@ -201,11 +194,9 @@
 关于此设计的完整详情、参数（用于适配您自己的主梁宽度、振子直径、收纳角度等）和 `.scad` 文件，请参见其独立的项目仓库：
 **[https://github.com/XianmingFeng/yagi_element_mounting](https://github.com/XianmingFeng/yagi_element_mounting)**
 
-<img src="./images/element_mount_openscad.png" width="400">
-
 ## 物料清单 (BOM)
 
-这是一个不完整的物料清单，后续会继续添加。
+第一张表列出四根八木和四套 T 形接头的用料，扩到八阵列时再备一套。下方的 H 型架表单独列出共用件和增配数量。
 
 | 类别         | 零件                              | 数量 |
 |:-----------|:--------------------------------|:---|
@@ -230,26 +221,44 @@
 |            | 锁扣勾 A320B-0-2                   | 8  |
 |            | 铁鸡嘴铰链 20mm                      | 16 |
 |            | 圆头抽芯拉铆钉 M4x5                    | 96 |
-|            | `boom_hinge_cap_front` 3D 打印件 | 8  |
-|            | `boom_hinge_cap_rear` 3D 打印件   | 8  |
+|            | [boom_hinge_cap_front](./CAD/3d_print/boom_hinge/README.md#中文-chinese) 3D 打印件 | 8  |
+|            | [boom_hinge_cap_rear](./CAD/3d_print/boom_hinge/README.md#中文-chinese) 3D 打印件   | 8  |
 | 主梁H形架快装拆机构 | 方管两通T字连接头 25x25                 | 4  |
 |            | 蝶形螺栓 M6x30                      | 4  |
 |            | 蝶形螺母 M6                         | 4  |
 |            | V形弹簧 F5mm 单头空心 珠高8长37           | 4  |
 |            | 圆头抽芯拉铆钉 M5x8                    | 8  |
 |            | `boom_sleeve` 铝制半衬套           | 8  |
-| H形架折叠机构    | 折叠桌腿90度折头铰链 迷你小号 右腿             | 2  |
-|            | 折叠桌腿90度折头铰链 迷你小号 左腿             | 2  |
-|            | 圆头抽芯拉铆钉 M5x6                    | 24 |
-| 三脚架安装 | `spreader_mount_upper` 3D 打印件   | 1  |
-|            | `spreader_mount_lower` 3D 打印件   | 1  |
+
+### 分段式 H 型架和中央夹具
+
+| 零件 | 四阵列 | 扩至八阵列另加 | 八阵列合计 |
+|---|---|---|---|
+| [188 mm 中央短管](./CAD/aluminum_pipe/stacking_horizontal_spreader_center.step) · 30×30×1 mm | 1 | 0 | 1 |
+| [1016 mm 内段](./CAD/aluminum_pipe/stacking_horizontal_spreader_inner.step) · 30×30×1 mm | 2 | 0 | 2 |
+| [1016 mm 外段](./CAD/aluminum_pipe/stacking_horizontal_spreader_outer.step) · 30×30×1 mm | 0 | 2 | 2 |
+| [650 mm 立杆](./CAD/aluminum_pipe/stacking_vertical_mast_modular.step) · 25×25×1 mm | 4 | 4 | 8 |
+| 90° 折叠桌腿铰链，左 / 右 | 2 / 2 | 2 / 2 | 4 / 4 |
+| M5×6 圆头抽芯铆钉，每只铰链 5 + 3 颗 | 32 | 32 | 64 |
+| 30×30 mm 方管对接夹，两片为一副 | 2 | 2 | 4 |
+| M8×40 外螺纹可调位手柄 | 2 | 2 | 4 |
+| Ø5 mm 抽芯铆钉，每副对接夹固定端两颗 | 4 | 4 | 8 |
+| [防脱式中央夹具，上下各一件为一副](./CAD/3d_print/power_divider_mount/divider_mount_captive.step) | 1 | 0 | 1 |
+| M5×50 全牙滚花手拧螺丝 | 4 | 0 | 4 |
+| M5 方螺母，DIN 557 | 4 | 0 | 4 |
+| M5 尼龙圈自锁螺母，DIN 985 | 4 | 0 | 4 |
+| WL10-20 圆线压簧 | 4 | 0 | 4 |
+| 长槽快装板，配一颗 1/4″-20 UNC 螺丝 | 1 | 0 | 1 |
+
+对接夹铆钉按实测叠厚选择夹持范围。四阵列馈电另备一只四路等分同相功分器和四根等电气长度相位线。固定功分器用两只包胶弹性管夹、两颗 M3×10 法兰头螺丝和两颗 M3 螺母，也可选绑带。 [功分器安装](./CAD/3d_print/power_divider_mount/README.md#中文-chinese) · [防脱式中央夹具](./CAD/3d_print/power_divider_mount/CAPTIVE.md#中文-chinese)
 
 ## 仓库内容
 
 * **`/CAD`**: 包含所有 3D 模型文件。
     * **`/CAD/3d_print`** 包含 3D 打印零件的 `.step` 文件和各零件的打印说明。
     * **`/CAD/aluminum_pipe`**: 包含所有铝管/方管部件的 `.step` 文件。此目录现在也包含一份详细的 **`README.md`** 加工说明。详情请参见上方的 **“铝管加工指南”** 章节。
-* **`/images`**: 包含本 README 文件中使用的图片。
+    * [/CAD/assembly](./CAD/assembly/README.md#中文-chinese)　四阵列、八阵列总装 STEP 文件及坐标基准。
+* [/images/h_frame](./images/h_frame)　由三维模型绘制的装配图。
 * **`/instruction`**: 包含详细的分步装配指南 (`README.md` 和各语言翻译版本)。
 * **`LICENSE`**: 本项目的开源许可协议文件。
 * **`README.md`**: 英文版 README。
@@ -268,7 +277,6 @@
     * 部分物料清单 (BOM) 已提供。
 * **待补充：**
     * 完整的物料清单 (BOM) (例如：铝管、螺丝的具体规格)。
-    * 装配细节照片和视频。
     * 天线模拟文件 (如 EZNEC/4nec2)。
     * 用于直接打印的 `.stl` 文件 (推荐)。
 

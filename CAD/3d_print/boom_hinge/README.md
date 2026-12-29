@@ -6,9 +6,17 @@
 
 ## English
 
-### Parts
-* `boom_hinge_cap_front.step`
-* `boom_hinge_cap_rear.step`
+### End caps for a 5 mm joint
+
+[boom_hinge_cap_front_5mm.step](./boom_hinge_cap_front_5mm.step) · [boom_hinge_cap_rear_5mm.step](./boom_hinge_cap_rear_5mm.step)
+
+Use one pair per joint, two pairs per boom. Each shoulder projects 2.5 mm. With both 6 mm shanks fully seated and the locating features engaged, the aluminum ends are 5 mm apart. Try one pair before printing the rest.
+
+![Male and female caps entering the matching tubes and a section through the joint](../../../images/h_frame/boom-joint.png)
+
+Original 6.8 mm pair, 3.4 mm per shoulder. Keep the two sizes separate.
+
+[boom_hinge_cap_front.step](./boom_hinge_cap_front.step) · [boom_hinge_cap_rear.step](./boom_hinge_cap_rear.step)
 
 ### Purpose
 These parts are installed at the Yagi boom's folding hinge. They serve to align the boom segments and fill the gap at the pivot.
@@ -37,9 +45,17 @@ These components are under **significant pressure** during assembly and use. It 
 
 ## 中文 (Chinese)
 
-### 零件
-* `boom_hinge_cap_front.step`
-* `boom_hinge_cap_rear.step`
+### 5 mm 接缝用定位端盖
+
+[boom_hinge_cap_front_5mm.step](./boom_hinge_cap_front_5mm.step) · [boom_hinge_cap_rear_5mm.step](./boom_hinge_cap_rear_5mm.step)
+
+每处接头用一对，每根主梁两对。每只台肩外露 2.5 mm。两端 6 mm 长的方榫插到底，凸台和凹槽合拢，铝管切口之间应为 5 mm。批量打印前先试装一对。
+
+![一凸一凹端盖的装入方向和接合剖面](../../../images/h_frame/boom-joint.png)
+
+原规格两只台肩各厚 3.4 mm，配合后为 6.8 mm。两种规格应成对使用。
+
+[boom_hinge_cap_front.step](./boom_hinge_cap_front.step) · [boom_hinge_cap_rear.step](./boom_hinge_cap_rear.step)
 
 ### 用途
 这两个零件用于安装在八木 (Yagi) 主梁的折叠处。它们用于对齐主梁位置，并填补转轴处的隙间。
@@ -68,9 +84,17 @@ These components are under **significant pressure** during assembly and use. It 
 
 ## Deutsche (German)
 
-### Bauteile
-* `boom_hinge_cap_front.step`
-* `boom_hinge_cap_rear.step`
+### Passkappen für 5 mm Stoßbreite
+
+[boom_hinge_cap_front_5mm.step](./boom_hinge_cap_front_5mm.step) · [boom_hinge_cap_rear_5mm.step](./boom_hinge_cap_rear_5mm.step)
+
+Pro Stoß ein Paar verwenden, pro Boom zwei Paare. Jeder Absatz steht 2,5 mm vor. Wenn beide 6 mm langen Zapfen vollständig sitzen und die Passflächen ineinandergreifen, liegen 5 mm zwischen den Rohrenden. Erst ein Paar erproben.
+
+![Passkappen in den Rohrenden und Schnitt durch die Verbindung](../../../images/h_frame/boom-joint.png)
+
+Ursprüngliches Paar für 6,8 mm mit je 3,4 mm Absatz. Die Größen paarweise verwenden.
+
+[boom_hinge_cap_front.step](./boom_hinge_cap_front.step) · [boom_hinge_cap_rear.step](./boom_hinge_cap_rear.step)
 
 ### Zweck
 Diese Teile werden am Klappscharnier des Yagi-Booms (Mastträgers) installiert. Sie dienen dazu, die Boom-Segmente auszurichten und den Spalt am Gelenk zu füllen.
@@ -99,9 +123,17 @@ Diese Komponenten stehen bei der Montage und im Gebrauch unter **erheblichem Dru
 
 ## 日本語 (Japanese)
 
-### パーツ
-* `boom_hinge_cap_front.step`
-* `boom_hinge_cap_rear.step`
+### 継ぎ目5 mm用の位置決めキャップ
+
+[boom_hinge_cap_front_5mm.step](./boom_hinge_cap_front_5mm.step) · [boom_hinge_cap_rear_5mm.step](./boom_hinge_cap_rear_5mm.step)
+
+継ぎ目1か所に1組、ブーム1本に2組使います。肩の厚さは片側2.5 mmです。長さ6 mmの角ほぞを奥まで入れて凹凸を合わせたときに、両管の切断面の間隔は5 mmになります。まず1組を試作します。
+
+![凹凸キャップの挿入方向と接合部の断面](../../../images/h_frame/boom-joint.png)
+
+従来品は肩が各3.4 mmで組立間隔は6.8 mmです。異なる寸法を混用しません。
+
+[boom_hinge_cap_front.step](./boom_hinge_cap_front.step) · [boom_hinge_cap_rear.step](./boom_hinge_cap_rear.step)
 
 ### 目的
 これらのパーツは、八木アンテナのブームの折りたたみヒンジ部分に取り付けられます。ブームセグメントの位置を合わせ、ヒンジ（軸）部分の隙間を埋める役割を果たします。

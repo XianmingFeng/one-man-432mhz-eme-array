@@ -83,17 +83,37 @@ Please use the specific settings for each part.
 
 #### Tube ends
 
-<img src="../../../images/drilling_jigs.png" width="400">
-
 * **Parts:**
     * `hinge_drill_jig_17_5.step` Boom, element mounting face and opposite face (P17.5)
     * `hinge_drill_jig_10.step` Side holes at the front ends of the rear and middle boom sections (P10)
     * `hinge_drill_jig_13_5.step` Side holes at the rear ends of the middle and front boom sections (P13.5)
-    * `mast_drill_jig_hinge.step` Vertical mast, hinge end
-    * `mast_drill_jig_pin.step` Vertical mast, pin end
-    * `spreader_drill_jig.step` Horizontal spreader, both ends
+    * [mast_drill_jig_hinge_modular.step](./mast_drill_jig_hinge_modular.step) Vertical mast, hinge end
+    * [mast_drill_jig_pin.step](./mast_drill_jig_pin.step) Vertical mast, pin end
+    * [spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) Center tube, inner segments and outer segments
 * **Note:** Each tube end jig has two halves and uses four M3x24mm socket head screws and four M3 hex nuts.
 * **Steel drill bushings:** Use 4.2x10x15mm for the boom hinges and latches, 5.2x12x15mm for the H-frame hinges and 6x12x15mm for the mast pin holes (ID x OD x length).
+
+#### Masts for the modular frame
+
+Use the same two opposite faces for both ends of each 25 mm mast. At the hinge end drill two Ø5.2 mm holes 8 mm from the end, 7 mm either side of the centerline, and a third on the centerline at **29 mm**. The Ø6 mm button hole is centered 13 mm from the other end.
+
+![Three hinge holes and one button hole at opposite ends of the same mast](../../../images/h_frame/mast-drilling.png)
+
+#### Modular spreader
+
+[spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) contains two jaws and one removable stop. Assemble the jaws with four M3x24mm socket head screws and nuts. Use a 5.2x12x15mm steel bushing. Keep the marked faces down for printing and lay the stop flat as supplied.
+
+Read the views from left to right. Use one bushing, moving it from hole to hole. The seat is 11 mm deep, leaving 4 mm exposed. The green arrow points to the outboard end.
+
+![Coupler stop, inner hinge datum window, outer hinge stop](../../../images/h_frame/spreader-drilling.png)
+
+* **33** — Insert the stop in the opening marked 33. Push the tube up to it and drill only the single center hole on each side. Use it on both ends of the 188mm center tube and each inner segment, and on the joint end of each outer segment.
+* **Inner segment** — Remove the stop. Mark a line 419.5mm from the outboard end of the tube. Point the 32.5 mark outwards and align the line with both tips of the diamond window. Tighten alternately and recheck. Drill all five positions on both hinge faces.
+* **32.5** — Insert the stop at 32.5. Seat the free end of an outer segment against it. Drill the five holes on each of the two hinge faces.
+
+The hinge and coupler holes are on adjacent faces. Turn the tube 90° between setups. Hold the jig securely, drill one wall at a time and remove the bushing before turning the clamped assembly over. Both sides use the same datum. Try the coupler and hinge on offcuts first.
+
+For the 1450 mm frame only, use `mast_drill_jig_hinge.step` (24.5 mm) and `spreader_drill_jig.step` (three holes). [Original 1450 mm frame and jigs](../../../instruction/legacy-h-frame/README.md)
 
 #### Recommended Print Settings
 
@@ -194,17 +214,37 @@ Please use the specific settings for each part.
 
 #### 方管端部
 
-<img src="../../../images/drilling_jigs.png" width="400">
-
 * **零件:**
     * `hinge_drill_jig_17_5.step` 主梁振子安装面及其对面 (P17.5)
     * `hinge_drill_jig_10.step` 主梁后段和中段前端的侧孔 (P10)
     * `hinge_drill_jig_13_5.step` 主梁中段和前段后端的侧孔 (P13.5)
-    * `mast_drill_jig_hinge.step` 垂直梁铰链端
-    * `mast_drill_jig_pin.step` 垂直梁销孔端
-    * `spreader_drill_jig.step` 水平梁两端
+    * [mast_drill_jig_hinge_modular.step](./mast_drill_jig_hinge_modular.step) 垂直梁铰链端
+    * [mast_drill_jig_pin.step](./mast_drill_jig_pin.step) 垂直梁销孔端
+    * [spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) 中央短管、内段、外段
 * **注意:** 每套管端夹具分上、下两件，使用 4 颗 M3x24mm 杯头内六角螺钉和 4 颗 M3 六角螺母。
 * **钢钻套:** 主梁铰链孔和锁扣孔使用 4.2x10x15mm，H 型架铰链孔使用 5.2x12x15mm，垂直梁销孔使用 6x12x15mm（内径 x 外径 x 高度）。
+
+#### 分段式 H 型架立杆
+
+每根 25 mm 立杆的两端在同一对相对面上钻孔。铰链端距端面 8 mm 处在中线两侧各偏 7 mm 钻一孔，距端面 **29 mm** 处在中线上钻一孔，三孔均为 Ø5.2 mm。另一端沿中线距端面 13 mm 钻 Ø6 mm 弹珠孔。
+
+![立杆两端的铰链三孔和弹珠单孔](../../../images/h_frame/mast-drilling.png)
+
+#### 分段式水平梁
+
+[spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) 内含上下两片夹具及一块挡片。用 4 颗 M3x24mm 杯头内六角螺栓和 4 颗 M3 六角螺母装夹，用 5.2x12x15mm 钢钻套。打印时两片夹具刻字面朝下，挡片按文件中的方向平放。
+
+下图从左向右对应三种装夹方法。每次用一只钻套，钻完一孔再换到下一孔。钻套座深 11 mm，装到底后外露 4 mm。绿箭头指向内段的外端。
+
+![从左到右为对接孔挡位、内段铰链划线对窗、外段铰链挡位](../../../images/h_frame/spreader-drilling.png)
+
+* **33**　将挡片插入刻有 33 的槽内。管端抵紧挡片，每面只钻正中一孔。188mm 短管和内段两端均用此挡，外段只钻与内段对接的一端。
+* **内段五孔组**　抽出挡片。从内段靠外的管端量取 419.5mm，在侧面划一条横线。夹具刻有 32.5 的一端朝外，横线对准菱形窗口的上、下尖角。交替拧紧螺栓，复核划线后在两面各钻 5 个孔。
+* **32.5**　将挡片插入刻有 32.5 的槽内。外段的自由端抵紧挡片，在铰链安装面和对面各钻 5 个孔。
+
+对接孔和铰链孔在相邻的两个面上，换工序时应将方管转 90°。固定好夹具，每次从外向内钻一层管壁。取出钻套，保持夹紧，将方管连同夹具翻转 180°，再固定好钻另一面。正式加工前应用余料试钻，装上对接夹和铰链核对孔位。
+
+仅 1450 mm 整梁版用 `mast_drill_jig_hinge.step`（中孔 24.5 mm）和 `spreader_drill_jig.step`（三孔）。 [1450 mm 整梁版及配套钻模](../../../instruction/legacy-h-frame/README_zh.md)
 
 #### 推荐打印参数
 
@@ -305,17 +345,37 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 
 #### Rohrenden
 
-<img src="../../../images/drilling_jigs.png" width="400">
-
 * **Bauteile:**
     * `hinge_drill_jig_17_5.step` Boom, Elementseite und Gegenseite (P17.5)
     * `hinge_drill_jig_10.step` Seitliche Bohrungen am vorderen Ende des hinteren und des mittleren Boom-Abschnitts (P10)
     * `hinge_drill_jig_13_5.step` Seitliche Bohrungen am hinteren Ende des mittleren und des vorderen Boom-Abschnitts (P13.5)
-    * `mast_drill_jig_hinge.step` Vertikaler Mast, Scharnierende
-    * `mast_drill_jig_pin.step` Vertikaler Mast, Sicherungsstift
-    * `spreader_drill_jig.step` Horizontale Traverse, beide Enden
+    * [mast_drill_jig_hinge_modular.step](./mast_drill_jig_hinge_modular.step) Vertikaler Mast, Scharnierende
+    * [mast_drill_jig_pin.step](./mast_drill_jig_pin.step) Vertikaler Mast, Sicherungsstift
+    * [spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) Mittelstück sowie Innen- und Außenstücke
 * **Hinweis:** Jede Bohrlehre für Rohrenden besteht aus zwei Hälften. Pro Lehre werden vier Innensechskantschrauben M3x24mm und vier Sechskantmuttern M3 benötigt.
 * **Stahlbohrbuchsen:** Verwenden Sie 4,2x10x15mm für Scharniere und Riegel am Boom, 5,2x12x15mm für die Scharniere des H-Rahmens und 6x12x15mm für die Sicherungsstifte der Masten (Innen-Ø x Außen-Ø x Länge).
+
+#### Maststücke des teilbaren Rahmens
+
+An beiden Enden jedes 25-mm-Masts dasselbe Paar gegenüberliegender Flächen bearbeiten. Am Scharnierende zwei Bohrungen Ø5,2 mm im Abstand von 8 mm zur Stirnfläche und je 7 mm beidseits der Mittellinie setzen. Die dritte Bohrung Ø5,2 mm liegt mittig bei **29 mm**. Am anderen Ende mittig bei 13 mm für den Federknopf mit Ø6 mm bohren.
+
+![Drei Scharnierbohrungen und eine Federknopfbohrung an den beiden Mastenden](../../../images/h_frame/mast-drilling.png)
+
+#### Teilbare Traverse
+
+[spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) enthält zwei Backen und einen herausnehmbaren Anschlag. Vier Innensechskantschrauben M3x24mm mit Muttern und eine Stahlbohrbuchse 5,2x12x15mm verwenden. Die beschrifteten Flächen der Backen nach unten legen, den Anschlag wie in der Datei flach drucken.
+
+Die Bilder von links nach rechts lesen. Eine Bohrbuchse von Bohrung zu Bohrung umsetzen. Bei 11 mm Sitztiefe stehen 4 mm über. Der grüne Pfeil zeigt zum äußeren Ende des Innenstücks.
+
+![Anschlag für Verbinder, Sichtfenster am Innenstück und Anschlag am Außenstück](../../../images/h_frame/spreader-drilling.png)
+
+* **33** — Anschlag bei 33 einstecken. Das Rohr bis zum Anschlag einschieben. Auf jeder Seite nur durch die einzelne mittlere Bohrung bohren. Dies gilt für beide Enden des 188mm langen Mittelstücks und der Innenstücke sowie für das Verbindungsende der Außenstücke.
+* **Innenstück** — Anschlag herausziehen. Vom äußeren Ende 419,5mm abmessen und seitlich einen Querstrich anreißen. Die Markierung 32.5 weist nach außen. Den Strich an den beiden Spitzen des Rautenfensters ausrichten. Schrauben abwechselnd anziehen, Ausrichtung prüfen und beidseitig je fünf Löcher bohren.
+* **32.5** — Anschlag bei 32.5 einsetzen. Das freie Ende des Außenstücks anschlagen. Auf der Scharnierseite und der gegenüberliegenden Seite je fünf Löcher bohren.
+
+Die Verbinder- und Scharnierbohrungen liegen auf benachbarten Flächen. Das Rohr beim Wechsel um 90° drehen. Die Vorrichtung sichern, jeweils nur eine Wand durchbohren und die Buchse herausnehmen. Rohr und Vorrichtung eingespannt um 180° wenden und erneut sichern. Verbinder und Scharnier zunächst an Reststücken prüfen.
+
+Nur für die 1450-mm-Traverse sind `mast_drill_jig_hinge.step` (24,5 mm) und `spreader_drill_jig.step` (drei Löcher) vorgesehen. [Ursprünglicher 1450-mm-Rahmen mit Bohrlehren](../../../instruction/legacy-h-frame/README_de.md)
 
 #### Empfohlene Druckeinstellungen
 
@@ -416,17 +476,37 @@ Bitte verwenden Sie die spezifischen Einstellungen für jedes Bauteil.
 
 #### 角パイプの端部
 
-<img src="../../../images/drilling_jigs.png" width="400">
-
 * **パーツ:**
     * `hinge_drill_jig_17_5.step` ブームのエレメント取付面とその反対面 (P17.5)
     * `hinge_drill_jig_10.step` ブーム後部と中央部の前端側面 (P10)
     * `hinge_drill_jig_13_5.step` ブーム中央部と前部の後端側面 (P13.5)
-    * `mast_drill_jig_hinge.step` 垂直マストのヒンジ側
-    * `mast_drill_jig_pin.step` 垂直マストのピン側
-    * `spreader_drill_jig.step` 水平スプレッダーの両端
+    * [mast_drill_jig_hinge_modular.step](./mast_drill_jig_hinge_modular.step) 垂直マストのヒンジ側
+    * [mast_drill_jig_pin.step](./mast_drill_jig_pin.step) 垂直マストのピン側
+    * [spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) 中央管、内側管、外側管
 * **注意:** 端部用の治具は上下2つのパーツで構成されます。1組につきM3x24mmの六角穴付きボルト4本とM3六角ナット4個を使用します。
 * **鋼製ドリルブッシュ:** ブームのヒンジ穴とラッチ穴には4.2x10x15mm、Hフレームのヒンジ穴には5.2x12x15mm、垂直マストのピン穴には6x12x15mmを使用します（内径 x 外径 x 長さ）。
+
+#### 分割式のマスト
+
+25 mm角のマストは両端とも同じ一対の対向面に加工します。ヒンジ側は端面から8 mm、中心線の左右7 mmに各1穴、端面から**29 mm**の中心線上に1穴、いずれもØ5.2 mmです。反対側は端面から13 mmの中心線上にØ6 mmのボタン穴を開けます。
+
+![マスト両端のヒンジ用3穴とボタン用1穴](../../../images/h_frame/mast-drilling.png)
+
+#### 分割式水平スプレッダー
+
+[spreader_drill_jig_modular.step](./spreader_drill_jig_modular.step) には上下の治具と着脱式のストッパーが入っています。M3x24mmの六角穴付きボルトとナットを各4個、5.2x12x15mmの鋼製ドリルブッシュを使います。上下の治具は刻印面を下にし、ストッパーはファイルの向きで平らに印刷します。
+
+図は左から順に3通りの使い方を示します。ブッシュは1個を順に移します。座の深さは11 mmで4 mmが外に出ます。緑の矢印は内側管の外端を示します。
+
+![継手用ストッパー、内側管の窓合わせ、外側管用ストッパー](../../../images/h_frame/spreader-drilling.png)
+
+* **33**　33の溝にストッパーを入れ、管端を当てます。両面とも中央の1か所だけを加工します。188mmの中央管と内側管は両端、外側管は接続側の端だけに使います。
+* **内側管の5穴**　ストッパーを抜き、外側の管端から419.5mmの位置に横線を引きます。32.5の刻印を外に向け、ひし形窓の上下の頂点に線を合わせます。ボルトを交互に締め、線を再確認して両面を各5か所加工します。
+* **32.5**　32.5の溝にストッパーを入れ、外側管の自由端を当てます。ヒンジ面と反対面に各5か所の穴を加工します。
+
+ジョイント穴とヒンジ穴は隣り合う面にあります。工程を変えるときは角パイプを90°回します。治具を固定し、外から片側の管壁だけを貫通させます。ブッシュを抜き、締めたまま管ごと180°反転して再固定し、反対側を加工します。最初に端材で試し、ジョイントとヒンジの穴位置を確認します。
+
+`mast_drill_jig_hinge.step`（中央穴24.5 mm）と`spreader_drill_jig.step`（3穴）は1450 mm一体型専用です。 [1450 mm一体型と専用治具](../../../instruction/legacy-h-frame/README_ja.md)
 
 #### 推奨印刷設定
 

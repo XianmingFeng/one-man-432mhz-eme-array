@@ -1,10 +1,12 @@
 # Portable 432MHz (70cm) EME Yagi Array
 
-**A lightweight, tool-less, single-person-portable 2x2x14-element Yagi array for 432 MHz EME operations.**
+**A portable 432 MHz EME array. Build the four center Yagis first, then add two outer columns on the same modular H-frame.**
 
 ---
 
 [中文](/README_zh.md) | [Deutsch](/README_de.md) | [日本語](/README_ja.md)
+
+[Assembly guide](./instruction/README.md) · [4-Yagi STEP](./CAD/assembly/Hstack.step) · [8-Yagi STEP](./CAD/assembly/Hstack_8.step) · [Drilling jigs](./CAD/3d_print/drilling_jig/README.md#modular-spreader) · [Captive center clamp](./CAD/3d_print/power_divider_mount/CAPTIVE.md#english) · [Original 1450 mm frame and jigs](./instruction/legacy-h-frame/README.md)
 
 ## Overview
 
@@ -14,20 +16,16 @@ The motivation for this design stems from a personal need: the inability to inst
 
 While traditional EME arrays are often large and permanently installed, this design focuses on achieving the minimum required gain for EME while prioritizing **portability, light weight, and rapid, single-person operation.**
 
-<img src="./images/array-deployed.jpg" width="400">
+![Four 14-element Yagis on the two inner columns](./images/h_frame/array-4.png)
 
-## Proven Field Use & Air Travel
+## Field use of the original four-Yagi array
 
-This system is not just a concept. Its usability was successfully confirmed during the **VK9QO Christmas Island DXpedition in 2025**.
-
-<img src="./images/array_christmas_island.jpg" width="400">
-
-The entire system is compliant with air travel requirements and can be checked as luggage. This makes it an ideal and proven solution for "Rovers" and DXpeditioners who wish to carry high-gain equipment to remote or rare DXCC entities to conduct EME operations.
+The original four-Yagi array was used on the 2025 VK9QO Christmas Island expedition. Its packed weight including the bag was under 10 kg. These figures apply to that build. The modular frame and the eight-Yagi extension have not been weighed or load-tested as complete assemblies.
 
 ## Key Features
 
-* **Single-Person Portability:** The total weight of the entire array system, including the carrying bag, is **under 10 kg**.
-* **Compact Storage:** All components are designed to be stored in a single fishing rod bag, making it easy for one person to carry.
+* **Transport.** The inner and outer sections are each 1016 mm long. Each pair of masts folds against its section. Both center couplers, the clamp and the plate stay on the 188 mm tube.
+
 * **Tool-less Assembly:** No tools (screwdrivers, wrenches, etc.) are required for field setup or teardown. The entire process can be completed by hand.
 * **Rapid Deployment & Takedown:** The design is optimized for speed. This is achieved by:
     * Minimizing the number of loose parts.
@@ -41,6 +39,7 @@ A primary goal of this project is to enable anyone to easily build this antenna 
 Builders should be able to complete the entire antenna with only the most basic tools:
 * Hand drill (pistol drill)
 * Hand saw
+* 1/4″-20 UNC bottoming tap and thin-wall 8 mm socket for the center clamp
 * Manual rivet gun
 * Tube bender and tubing cutter for 10mm OD aluminum tube, with an optional [adjustable stop and bend gauge](./CAD/3d_print/tube_bender_stop/README.md#english) for the driven element arms
 * 3D Printer (All required `.step` files are available in the [`/CAD/3d_print`](/CAD/3d_print) directory)
@@ -76,7 +75,9 @@ Failure to follow these part-specific instructions may result in parts that do n
 
 The `/CAD/aluminum_pipe` directory contains the CAD files for the 6063 aluminum tubes used in the folding Yagi booms, H-frame and antenna elements.
 
-<img src="./images/h_frame.jpg" width="400">
+![Slide both inner segments into the central couplers and unfold the four masts](./images/h_frame/inner-frame.png)
+
+[Tube lengths and hole positions](./CAD/aluminum_pipe/README.md#modular-h-frame-for-four-or-eight-yagis) · [spreader_drill_jig_modular.step](./CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) · [mast_drill_jig_hinge_modular.step](./CAD/3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [mast_drill_jig_pin.step](./CAD/3d_print/drilling_jig/mast_drill_jig_pin.step)
 
 ### Manufacturing Methods
 * **1. Manual (DIY) Machining:** Parts can be cut and drilled by hand. For this method, it is **ESSENTIAL** to 3D print and use the drilling jigs found in `/CAD/3d_print/drilling_jig/` to ensure all hinge and latch holes are aligned correctly.
@@ -102,9 +103,9 @@ Trial-fit one Yagi and check the folding joints and element positions before mak
 ## Technical Specifications
 
 * **Band:** 432 MHz (70cm)
-* **Array Configuration:** 2x2x14-element Yagi array (Four 14-element Yagis stacked in a 2x2 grid).
+* **Array** 2 × 2 Yagis, 14 elements each. Two more columns give a 4 × 2 mechanical layout.
 * **Polarization:** Horizontal.
-* **Stacking Frame:** Custom H-frame.
+* **Spacing** 1415 mm between adjacent columns and 1506 mm between boom rows. The feed diagram and array simulations cover four Yagis.
 
 ### Theoretical Performance (Simulated)
 
@@ -125,28 +126,23 @@ Trial-fit one Yagi and check the folding joints and element positions before mak
 
 ## Mounting System (Tripod)
 
-The array system is designed to be mounted on a standard tripod. The connection is made using the 3D printed part **`spreader_mount`** (files available in `/CAD/3d_print`).
+[Captive center clamp](./CAD/3d_print/power_divider_mount/CAPTIVE.md#english) · [divider_mount_captive.step](./CAD/3d_print/power_divider_mount/divider_mount_captive.step) · [captive_fit.step](./CAD/3d_print/power_divider_mount/captive_fit.step)
 
-This mount connects the array's H-frame to a tripod head's quick-release (QR) plate.
+Mount the clamp on the 188 mm center tube before riveting the end couplers. The upper stop faces D12. Four M5×50 captive screws and their springs keep the two jaws together. The lower jaw takes one 1/4″-20 UNC screw through a slotted tripod plate. Check the available thread depth and lock the plate in the head.
 
-**Quick-Release Plate Requirements:**
-The `spreader_mount` part is designed to be versatile. It is compatible with any long-slot style QR plate that meets these criteria:
-* **Length:** Greater than 80mm.
-* **Mounting:** Uses a long slot for the bolt (not a single fixed-position hole).
-* **Bolt:** Compatible with a standard 1/4" (imperial) tripod bolt.
+![Single plate screw and two couplers fixed to the short tube](./images/h_frame/tripod-plate.png)
 
-*As an example, the author uses a 38mm wide Arca-Swiss style QR plate paired with a fluid video head.*
-
-**Tripod Recommendation:**
-It is highly recommended to use a tripod with a **minimum height of 1.8 meters (approx. 6 feet)**.
-
-* **Reason:** A tripod that is too short will cause the tail end of the antenna array to hit or drag on the ground when rotating to high elevation angles (e.g., tracking the moon).
+With the plate level, the booms point up 45° toward D12. Support and balance the assembly at low height and check that the boom tails clear the ground throughout the tilt range. Check the frame, plate, head and support under the intended load before raising it. The modular frame and clamp have no verified load rating.
 
 ## Design Details
 
 ### H-Frame Stacking System
 
-The H-frame used to stack the four Yagis is designed for tool-less, rapid deployment. Its design is inspired by the folding leg mechanism of a portable table. This concept allows the frame to be deployed and locked into place, or unlocked and folded for storage, in seconds.
+The 2244 mm spreader uses a center tube and two inner tubes. Each end coupler is riveted to just one tube. To extend the span to 4300 mm, slide a 1016 mm outer segment with its own coupler onto each free end. Each 90° hinge takes five rivets on the spreader and three on the mast. The eight-Yagi guide covers mechanical assembly and the requirement for eight in-phase paths.
+
+![Eight Yagis with the two outer columns in green](./images/h_frame/array-8.png)
+
+[H-frame assembly](./instruction/README.md#step-61--the-four-yagi-h-frame) · [Four-way feed](./instruction/README.md#step-63--feed-the-four-inner-yagis) · [Expand to eight](./instruction/README.md#step-64--extend-the-frame-to-eight-yagis) · [Packing](./instruction/README.md#step-65--packing)
 
 *The initial idea for this folding H-frame concept came from **BI1QGX**.*
 
@@ -189,7 +185,7 @@ In addition to the electrical design, this project introduces significant *mecha
 
 A key feature of this design is the 3D-printed element mount (`element_mount.step`) used for all parasitic elements (reflectors and directors).
 
-<img src="./images/element_mount.jpg" height="400">
+![Bolt through element, mount and boom, wing nut underneath](./images/h_frame/element-mount.png)
 
 * **Dual-Slot Design:** The part features two slots. One slot holds the element perpendicular to the boom for operation. A second slot, at a near-perpendicular angle, is used to hold the element in its folded (stowed) position.
 * **Interference-Free Storage:** The "storage" slot is intentionally offset by a small angle (the `parking_angle`). This ensures that when folded, the elements do not lie perfectly parallel to the boom, preventing them from interfering with adjacent elements or the mounting bolt heads.
@@ -198,11 +194,9 @@ A key feature of this design is the 3D-printed element mount (`element_mount.ste
 For full details, parameters (to adapt it for your own boom size, element diameter, storage angle, etc.), and `.scad` files, please see the dedicated project repository:
 **[https://github.com/XianmingFeng/yagi_element_mounting](https://github.com/XianmingFeng/yagi_element_mounting)**
 
-<img src="./images/element_mount_openscad.png" width="400">
-
 ## Bill of Materials (BOM)
 
-This is a partial BOM and will be updated as the project progresses.
+The first table covers four Yagis and their T-connectors. To extend to eight, make a second set of the same parts. The H-frame table below counts the shared parts separately.
 
 | Category                      | Part                                                 | Qty |
 |:------------------------------|:-----------------------------------------------------|:----|
@@ -227,26 +221,44 @@ This is a partial BOM and will be updated as the project progresses.
 |                               | Latch Catch A320B-0-2                                | 8   |
 |                               | Iron Gooseneck Hinge 20mm                            | 16  |
 |                               | Round Head Blind Rivet M4x5                          | 96  |
-|                               | `boom_hinge_cap_front` 3D Printed Part               | 8   |
-|                               | `boom_hinge_cap_rear` 3D Printed Part                | 8   |
+|                               | [boom_hinge_cap_front](./CAD/3d_print/boom_hinge/README.md#english) 3D Printed Part               | 8   |
+|                               | [boom_hinge_cap_rear](./CAD/3d_print/boom_hinge/README.md#english) 3D Printed Part                | 8   |
 | Boom-to-H-Frame Quick Release | Square Tube 2-Way T-Connector 25x25                  | 4   |
 |                               | Wing Bolt M6x30                                      | 4   |
 |                               | Wing Nut M6                                          | 4   |
 |                               | V-Spring Clip F5mm Single Pin (Hollow), L:37mm H:8mm | 4   |
 |                               | Round Head Blind Rivet M5x8                          | 8   |
 |                               | `boom_sleeve` aluminum half-sleeves                  | 8   |
-| H-Frame Folding Mechanism     | 90-Degree Folding Table Leg Hinge, Mini Size, Right  | 2   |
-|                               | 90-Degree Folding Table Leg Hinge, Mini Size, Left   | 2   |
-|                               | Round Head Blind Rivet M5x6                          | 24  |
-| Tripod Mount                  | `spreader_mount_upper` 3D printed part               | 1   |
-|                               | `spreader_mount_lower` 3D printed part               | 1   |
+
+### Modular H-frame and center mount
+
+| Part | Four Yagis | Add for eight | Total for eight |
+|---|---|---|---|
+| [188 mm center tube](./CAD/aluminum_pipe/stacking_horizontal_spreader_center.step) · 30×30×1 mm | 1 | 0 | 1 |
+| [1016 mm inner segment](./CAD/aluminum_pipe/stacking_horizontal_spreader_inner.step) · 30×30×1 mm | 2 | 0 | 2 |
+| [1016 mm outer segment](./CAD/aluminum_pipe/stacking_horizontal_spreader_outer.step) · 30×30×1 mm | 0 | 2 | 2 |
+| [650 mm mast](./CAD/aluminum_pipe/stacking_vertical_mast_modular.step) · 25×25×1 mm | 4 | 4 | 8 |
+| 90° folding hinge, left / right | 2 / 2 | 2 / 2 | 4 / 4 |
+| M5×6 blind rivets, 5 + 3 per hinge | 32 | 32 | 64 |
+| Coupler for 30×30 mm tube, pair of jaws | 2 | 2 | 4 |
+| M8×40 adjustable clamping lever | 2 | 2 | 4 |
+| Ø5 mm blind rivets, two per fixed joint end | 4 | 4 | 8 |
+| [Captive clamp, upper and lower jaws](./CAD/3d_print/power_divider_mount/divider_mount_captive.step) | 1 | 0 | 1 |
+| M5×50 fully threaded thumb screws | 4 | 0 | 4 |
+| M5 square nuts, DIN 557 | 4 | 0 | 4 |
+| M5 nylon insert locknuts, DIN 985 | 4 | 0 | 4 |
+| WL10-20 compression springs | 4 | 0 | 4 |
+| Slotted tripod plate with one 1/4″-20 UNC screw | 1 | 0 | 1 |
+
+Select coupler rivets by the actual grip range. For the four-Yagi feed add one equal-split in-phase four-way divider and four electrically equal phasing lines. Secure it with two rubber-coated clips, two M3×10 flange screws and two M3 nuts, or use the strap option. [Divider mounting](./CAD/3d_print/power_divider_mount/README.md#english) · [Captive center clamp](./CAD/3d_print/power_divider_mount/CAPTIVE.md#english)
 
 ## Repository Contents
 
 * **`/CAD`**: Contains all 3D model files.
     * **`/CAD/3d_print`** contains the `.step` files and printing instructions for each part.
     * **`/CAD/aluminum_pipe`**: Contains `.step` files for all aluminum tube/pipe components. This directory now also contains a detailed **`README.md`** with machining instructions. See the **Aluminum Pipe Machining** section above.
-* **`/images`**: Contains images used in this README.
+    * [/CAD/assembly](./CAD/assembly/README.md#english)　Four- and eight-Yagi frame assemblies and reference axes.
+* [/images/h_frame](./images/h_frame)　Assembly views rendered from the models.
 * **`/instruction`**: Contains the detailed step-by-step assembly guide (`README.md` and translations).
 * **`LICENSE`**: The project's open-source license file.
 * **`README.md`**: This file (English).
@@ -265,7 +277,6 @@ This is a partial BOM and will be updated as the project progresses.
     * A partial Bill of Materials (BOM) is now available.
 * **To Be Added:**
     * Complete Bill of Materials (BOM) (e.g., specific aluminum pipe sizes, screws).
-    * Close-up photos and videos of the assembly process.
     * Simulation Files (e.g., EZNEC/4nec2).
     * Print-ready `.stl` files (recommended).
 ## Acknowledgements

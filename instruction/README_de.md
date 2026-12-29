@@ -2,9 +2,13 @@
 
 ## 1. Einführung
 
-Dieses Dokument bietet eine Schritt-für-Schritt-Anleitung zur Fertigung und Montage aller Komponenten für das portable 432MHz EME Yagi-Array.
+Der teilbare H-Rahmen ist die Standardausführung. Schritte 3 bis 6.3 beschreiben die vier mittleren Yagis einschließlich Speisung. Schritt 6.4 ergänzt die beiden äußeren Spalten für acht Yagis.
 
-**Wichtiger Hinweis:** Bitte folgen Sie den Schritten in der angegebenen Reihenfolge. Einige Schritte (wie der 3D-Druck) erzeugen Werkzeuge (Bohrschablonen), die für spätere Schritte (wie die Aluminiumbearbeitung) benötigt werden.
+[Rahmen montieren](#schritt-61--h-rahmen-für-vier-yagis) · [Viererspeisung](#schritt-63--speisung-der-vier-mittleren-yagis) · [Auf acht erweitern](#schritt-64--erweiterung-auf-acht-yagis) · [Abbau](#schritt-65--abbau-und-transport)
+
+[Rohrmaße](../CAD/aluminum_pipe/README.md#teilbarer-h-rahmen-für-vier-oder-acht-yagis) · [Bohrlehren](../CAD/3d_print/drilling_jig/README.md#teilbare-traverse) · [Baugruppen](../CAD/assembly/README.md#deutsche-german) · [Ursprünglicher 1450-mm-Rahmen mit Bohrlehren](./legacy-h-frame/README_de.md)
+
+![Vier 14-Element-Yagis auf den beiden inneren Säulen](../images/h_frame/array-4.png)
 
 Die [Stückliste (BOM)](../README_de.md#stückliste-bom) steht in der Projektübersicht.
 
@@ -21,6 +25,7 @@ Stellen Sie vor Beginn sicher, dass die folgenden grundlegenden Werkzeuge vorhan
 * Zwei 10mm-Maulschlüssel bei Verwendung des verstellbaren Anschlags
 * Schraubstock, Stahllineal, Messschieber und Anschlagwinkel
 * Manuelle Blindnietzange
+* Sacklochgewindebohrer 1/4″-20 UNC und dünnwandiger Steckschlüssel SW 8 (Außendurchmesser bis 13,7 mm)
 * Lötkolben für die Gewindeeinsätze und die N-Buchsen
 * Innensechskantschlüssel und Multimeter
 * Abisolierwerkzeug / Koaxkabelschneider
@@ -43,6 +48,8 @@ Dies ist der **erste** Fertigungsschritt. Die 3D-gedruckten Teile, insbesondere 
 3.  Prüfen Sie die Druckausrichtung und die Stützstrukturen für jedes Teil. Die Angaben zur Elementhalterung stehen in [read_before_printing.md](../CAD/3d_print/element_mount/read_before_printing.md#deutsche-german), die der übrigen Teile in der jeweiligen `README.md`.
 4.  Drucken Sie alle benötigten Teile und achten Sie besonders auf die Teile im Verzeichnis `drilling_jig/`, die für Schritt 3.2 benötigt werden.
 5.  Für Schritt 5.1 können Sie einen [verstellbaren Anschlag und eine Biegelehre](../CAD/3d_print/tube_bender_stop/README.md#deutsche-german) für alle acht Dipolhälften verwenden. Drucken Sie Anschlag, Klemmplatte und Lehre je einmal und legen Sie die in der Druckanleitung aufgeführten Befestigungsteile bereit.
+
+Beide Rahmengrößen verwenden denselben Satz aus Halter und Bohrlehren. [Mittelhalter mit unverlierbaren Schrauben](../CAD/3d_print/power_divider_mount/CAPTIVE.md#deutsche-german) · [spreader_drill_jig_modular.step](../CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) · [mast_drill_jig_hinge_modular.step](../CAD/3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [mast_drill_jig_pin.step](../CAD/3d_print/drilling_jig/mast_drill_jig_pin.step)
 
 > **Hinweis** Bereiten Sie für die manuelle Bearbeitung die Bohrlehren und Stahlbohrbuchsen nach der [Druckanleitung](../CAD/3d_print/drilling_jig/README.md#deutsche-german) vor.
 
@@ -90,9 +97,32 @@ Schneiden und bohren Sie die Vierkantrohre nach der [Bearbeitungsanleitung](../C
 | Modul | Teiledatei(en) | Material | Menge | Wichtige Bearbeitungshinweise |
 |:---|:---|:---|:---|:---|
 | **Yagi-Booms** | `yagi_boom_front.step`<br>`yagi_boom_middle.step`<br>`yagi_boom_rear.step` | 20x20x1mm Vierkantrohr | Je 4<br>(12 insgesamt) | • Gemäß STEP-Datei auf Länge schneiden.<br>• An jeder Elementposition mit `boom_element_drill_jig_3_3.step` die Elementseite und die Gegenseite bohren, dann mit `boom_element_drill_jig_6.step` die Seitenflächen.<br>• **Scharniere und Riegel** Die Elementseiten mit `hinge_drill_jig_17_5.step` bohren. Rohr um 90° drehen und dasselbe Ende mit `hinge_drill_jig_10.step` oder `hinge_drill_jig_13_5.step` bearbeiten. |
-| **H-Frame** | `stacking_vertical_mast.step` | 25x25x1mm Vierkantrohr | 4 | • Bildet die beiden vertikalen Beine.<br>• **Entscheidend:** `mast_drill_jig_hinge.step` am Scharnierende und `mast_drill_jig_pin.step` am Stiftende verwenden. |
-| **H-Frame** | `stacking_horizontal_spreader.step` | 30x30x1mm Vierkantrohr | 1 | • Zentraler horizontaler Träger.<br>• **Entscheidend:** Für Scharnierlöcher `spreader_drill_jig.step` verwenden. |
 | **Adapter** | `boom_sleeve.step` | 25x25x2,5mm Vierkantrohr | 8 Halbschalen | Schneiden Sie 25mm lange Stücke ab. Teilen Sie jedes Stück längs und arbeiten Sie die beiden U-Profile nach der STEP-Datei aus. Jede Halbschale erhält eine Ø5,2mm-Bohrung. Je T-Verbinder werden zwei Halbschalen benötigt. |
+
+##### Teilbarer H-Rahmen
+
+[Rohrmaße](../CAD/aluminum_pipe/README.md#teilbarer-h-rahmen-für-vier-oder-acht-yagis) · [Bohrlehren](../CAD/3d_print/drilling_jig/README.md#teilbare-traverse) · [Baugruppen](../CAD/assembly/README.md#deutsche-german) · [Ursprünglicher 1450-mm-Rahmen mit Bohrlehren](./legacy-h-frame/README_de.md)
+
+| Bauteil | Vierkantrohr × Länge (mm) | Für vier | Zusätzlich für acht | Bohrlehre |
+|---|---|---|---|---|
+| [Mittelstück](../CAD/aluminum_pipe/stacking_horizontal_spreader_center.step) | 30×30×1 × 188 | 1 | 0 | [Traverse](../CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Innenstück](../CAD/aluminum_pipe/stacking_horizontal_spreader_inner.step) | 30×30×1 × 1016 | 2 | 0 | [Traverse](../CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Außenstück](../CAD/aluminum_pipe/stacking_horizontal_spreader_outer.step) | 30×30×1 × 1016 | 0 | 2 | [Traverse](../CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) |
+| [Mast](../CAD/aluminum_pipe/stacking_vertical_mast_modular.step) | 25×25×1 × 650 | 4 | 4 | [Scharnier](../CAD/3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [Knopf](../CAD/3d_print/drilling_jig/mast_drill_jig_pin.step) |
+
+**Vor dem Zuschnitt eine Verbindung erproben.** Zwei Reststücke mit Verbinder und M8×40-Klemmhebel montieren. Die Zeichnung setzt 100 mm Verbinderlänge, 78 mm Lochabstand und je 33 mm vom Loch zum Rohrende voraus. Bei 12 mm Spalt beträgt die Einstecktiefe 44 mm je Seite. Bei nur 43 mm ergibt sich ein Spalt von 14 mm. Dann vor dem Einsatz des 33-mm-Anschlags Lochabstände, Rohrlängen und Spaltenabstand neu prüfen.
+
+Eine Stahlbuchse 5,2×12×15 mm einsetzen. Von außen nur eine Rohrwand durchbohren. Buchse entnehmen, Rohr und Lehre zusammen ohne Lösen um 180° wenden und erneut einspannen. Gegenwand von außen bohren. Für die Scharnierflächen das Rohr gegenüber den Verbinderbohrungen um 90° drehen.
+
+![Anschlag für Verbinder, Sichtfenster am Innenstück und Anschlag am Außenstück](../images/h_frame/spreader-drilling.png)
+
+1. **Links, Verbinder.** Bei Anschlag 33 beidseitig nur in der Mitte bohren. Mittelstück und Innenstücke an beiden Enden, Außenstücke nur am inneren Ende bohren.
+2. **Mitte, Scharnier am Innenstück.** Anschlag entfernen. 419,5 mm vom äußeren Ende anreißen und den Strich durch die Spitzen des Rautenfensters legen. Die Markierung 32.5 zeigt nach außen. Je Seite fünf Löcher bohren.
+3. **Rechts, Scharnier am Außenstück.** Das freie Ende am Anschlag 32.5 anlegen. Je Seite dieselben fünf Löcher bohren.
+
+![Drei Scharnierbohrungen und eine Federknopfbohrung an den beiden Mastenden](../images/h_frame/mast-drilling.png)
+
+An beiden Enden jedes 25-mm-Masts dasselbe Paar gegenüberliegender Flächen bearbeiten. Am Scharnierende zwei Bohrungen Ø5,2 mm im Abstand von 8 mm zur Stirnfläche und je 7 mm beidseits der Mittellinie setzen. Die dritte Bohrung Ø5,2 mm liegt mittig bei **29 mm**. Am anderen Ende mittig bei 13 mm für den Federknopf mit Ø6 mm bohren. Für den Knopf die Buchse 6×12×15 mm verwenden. Alle Bohrungen entgraten.
 
 ---
 
@@ -178,8 +208,12 @@ Der Reflektor sitzt hinten, D12 vorne. Jeder Boom besteht aus drei Abschnitten m
 | `yagi_boom_middle.step` | 895mm | 13,5mm | 10mm |
 | `yagi_boom_front.step` | 997,5mm | 13,5mm | — |
 
+Zum Spalt von 5 mm in der Baugruppe passen die optionalen Kappen mit dem Zusatz `_5mm` und je 2,5 mm Absatz. Die ursprünglichen Kappen haben je 3,4 mm Absatz, zusammen 6,8 mm. Größen paarweise verwenden. Vor dem Vernieten beide Spalte prüfen.
+
+![Passkappen in den Rohrenden und Schnitt durch die Verbindung](../images/h_frame/boom-joint.png)
+
 1.  **Abschnitte ausrichten.** Legen Sie die drei Rohre mit den Elementbohrungen nach oben in eine Linie. Das Ende des mittleren Abschnitts mit 13,5mm Lochabstand gehört nach hinten, das mit 10mm nach vorne.
-2.  **Kappen einsetzen.** Verwenden Sie pro Gelenk ein Paar [Zentrierkappen](../CAD/3d_print/boom_hinge/README.md#deutsche-german). Stecken Sie den Schaft von `boom_hinge_cap_front` in das nach vorne weisende Rohrende und `boom_hinge_cap_rear` in das gegenüberliegende Ende des nächsten Rohrs. Der Teil der Kappe, der im Rohr sitzt, hat einen Querschnitt von 18x18mm und ist 6mm lang. Bei gestrecktem Boom sitzt der Zapfen in der Vertiefung.
+2.  **Kappen einsetzen.** Verwenden Sie pro Gelenk ein Paar [Zentrierkappen](../CAD/3d_print/boom_hinge/README.md#deutsche-german). Stecken Sie den Schaft von `front` in das nach vorne weisende Rohrende und `rear` in das gegenüberliegende Ende des nächsten Rohrs. Der Teil der Kappe, der im Rohr sitzt, hat einen Querschnitt von 18x18mm und ist 6mm lang. Bei gestrecktem Boom sitzt der Zapfen in der Vertiefung.
 3.  **Beschläge anpassen.** Im gestreckten Zustand beträgt der Abstand zwischen den **Schnittflächen der Aluminiumrohre je 5mm**, die Gesamtlänge **2900mm**. Passen Sie je Gelenk zwei 20mm-Gänsehalsscharniere, einen kleinen Doppelfeder-Kippverschluss und einen Gegenhaken A320B-0-2 an die Lochbilder an. Fixieren Sie die Teile provisorisch. Prüfen Sie, ob sich alle drei Abschnitte zusammenklappen lassen und nach dem Aufklappen und Verriegeln fluchten.
 4.  **Beschläge vernieten.** Messen Sie bei geschlossenen Verschlüssen beide Spalte mit dem Messschieber nach. Ist ein Spalt zu breit, prüfen Sie den Überstand der beiden Kappen an den Rohrenden. Stimmen die Spaltmaße und fluchten die Bohrungen, setzen Sie die Rundkopf-Blindniete M4x5. Sie benötigen 12 pro Gelenk, 24 pro Boom und 96 für das Array. Öffnen und schließen Sie die Verschlüsse und prüfen Sie die Gelenke auf Spiel.
 
@@ -195,42 +229,104 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 | Mitte | D6, D7, D8 | 1192 · 1477 · 1764 |
 | Vorne | D9, D10, D11, D12 | 2054 · 2345 · 2627 · 2860 |
 
-<img src="../images/element_mount.jpg" height="400">
+![Schraube durch Element, Halter und Boom mit Flügelmutter unten](../images/h_frame/element-mount.png)
 
 1.  **Halterung aufsetzen.** Setzen Sie `element_mount` mit der Betriebsnut quer zum Boom auf. Legen Sie das zugehörige Element in die Nut und richten Sie seine mittlere Bohrung auf die Halterung und die Ø3,3mm-Bohrung im Boom aus.
 2.  **Element befestigen.** Stecken Sie die Teilgewindeschraube M3x40 von der Elementseite durch und drehen Sie die Flügelmutter auf der gegenüberliegenden Seite auf. Montieren Sie so alle 52 parasitären Elemente.
 3.  **Speisebox befestigen.** Setzen Sie die Speisebox so auf den Boom, dass die N-Buchse in Richtung D12 zeigt und beide Dipolhälften zum Reflektor hin gebogen sind. Stecken Sie die Befestigungsschraube durch die Bohrung bei **144,5mm** und ziehen Sie die Flügelmutter an. Die Mittelpunkte der äußeren Stirnflächen liegen in Längsrichtung des Booms **128mm** vom hinteren Ende entfernt (144,5 − 16,5).
 4.  **Transportstellung prüfen.** Schrauben Sie die Flügelmutter der Speisebox ab und nehmen Sie die Box zusammen mit beiden Dipolhälften ab. Lösen Sie die Flügelmutter jedes parasitären Elements so weit, dass Sie das Element aus der Betriebsnut heben können. Drehen Sie es in die schräge Transportnut und ziehen Sie die Mutter von Hand an. Prüfen Sie die Abstände zwischen den Elementen. Achten Sie bei Reflektor, D1 und D2 besonders auf den Abstand zu benachbarten Halterungen und Schraubenköpfen. Legen Sie die Elemente zum Betrieb wieder in die Quernuten und montieren Sie dann die Speisebox.
 
+![N-Buchse nach vorne, Innenleitermarkierung von hinten in beiden Reihen links](../images/h_frame/feed-orientation.png)
+
 ---
 
 ## 6. Teil 4: Endmontage
 
-### Schritt 6.1: H-Rahmen montieren
+### Schritt 6.1 – H-Rahmen für vier Yagis
 
-<img src="../images/h_frame.jpg" width="400">
+Zuerst die beiden mittleren Spalten mit vier Yagis aufbauen. Die Zeichnungen zeigen vereinfachte Beschläge. Die gekauften Teile vor der Montage prüfen.
 
-1.  **Rohre auslegen.** Legen Sie die 1450mm lange Traverse flach hin. Ordnen Sie an beiden Enden jeweils zwei 650mm lange Maststücke an. Das Ende mit den drei Ø5,2mm-Bohrungen zeigt zum Scharnier, die Ø6mm-Bohrung nach außen.
-2.  **Scharniere anpassen.** Ordnen Sie die zwei linken und zwei rechten 90°-Klapptischbein-Scharniere wie abgebildet an. Fixieren Sie sie provisorisch und prüfen Sie, ob sich alle vier Maststücke an die Traverse anklappen lassen und ausgeklappt bei 90° einrasten.
-3.  **Scharniere vernieten.** Richten Sie die Dreiergruppen der Bohrungen aus. Verwenden Sie pro Scharnier drei Rundkopf-Blindniete M5x6 an der Traverse und drei am Maststück, insgesamt 24 Stück.
-4.  **Sicherungsfedern einsetzen.** Schieben Sie je einen V-Federclip ins freie Ende der vier Maststücke. Der Druckknopf muss aus der Ø6mm-Bohrung 13mm vom Rohrende herausragen. Drücken Sie jeden Knopf ein und prüfen Sie, ob er frei zurückfedert.
-5.  **Stativhalterung montieren.** Spannen Sie die Traverse mittig zwischen die V-Nuten der [beiden Klemmteile](../CAD/3d_print/spreader_mount/README.md#deutsche-german). Ziehen Sie die vier Eckschrauben gleichmäßig an. Befestigen Sie das Unterteil an der Schnellwechselplatte mit Langloch und verriegeln Sie die Platte im Stativkopf.
+#### Mittelhalter und Schnellwechselplatte
+
+![Vierkantmuttern, vier Rändelschrauben mit Federn und Sicherungsmuttern von unten](../images/h_frame/captive-clamp.png)
+
+Das Mittelstück erhält nur die beiden seitlichen Lochpaare. Das Stativgewinde sitzt im gedruckten Unterteil. Die M5-Schrauben verlaufen neben dem Rohr.
+
+1. **Vor dem Vernieten der Verbinder** ein 1/4″-20-UNC-Gewinde in die 20 mm tiefe Bodenbohrung schneiden. Vier M5-Vierkantmuttern von den Stirnseiten einschieben. Unterteil mittig am 188-mm-Rohr ausrichten. Bis zu jedem Rohrende bleiben 64 mm.
+2. Je eine Feder WL10-20 in die vier Senkungen setzen. Den Anschlag am Oberteil zu D12 richten. Vier M5×50-Rändelschrauben durch die Federn stecken und stufenweise über Kreuz anziehen.
+3. Schraubenkopf festhalten und von unten je eine M5-Sicherungsmutter mit Polyamidring nach außen anbringen. Etwa 2 mm Gewinde vorstehen lassen. Drei freie Umdrehungen prüfen, wieder festziehen. Die Platte mit **einer Schraube 1/4″-20 UNC** befestigen. Freigang der vier Schraubenspitzen und Einschraubtiefe prüfen.
+
+[Mittelhalter mit unverlierbaren Schrauben](../CAD/3d_print/power_divider_mount/CAPTIVE.md#deutsche-german) · [Probestück](../CAD/3d_print/power_divider_mount/captive_fit.step)
+
+![Eine Plattenschraube und zwei fest vernietete Verbinder am Mittelstück](../images/h_frame/tripod-plate.png)
+
+#### Verbinder und Innenstücke
+
+Je einen Verbinder auf beide Enden des Mittelstücks setzen. Am festen Ende auf jeder Seite einen Blindniet Ø5 mm setzen, insgesamt vier. Den Klemmbereich nach der gemessenen Materialdicke wählen. Die andere Hälfte beider Verbinder und **beide Enden beider Innenstücke** bleiben steckbar.
+
+![Feste Seite mit zwei Nieten, Steckseite und Schraube im Rohrspalt](../images/h_frame/coupler.png)
+
+Die Schraube des M8×40-Klemmhebels läuft im **12 mm breiten Spalt zwischen den Rohrenden**. Seitenlöcher der Steckseite ausrichten. Prüfen, dass die Schraube keine Rohrkante berührt, dann festziehen. Hebel nach außen stellen und auf Verschieben und Verdrehen prüfen.
+
+#### Scharniere und Maststücke
+
+Je zwei linke und rechte 90°-Klappscharniere verwenden. An jedem Innenstück eines oben und eines unten ansetzen. Provisorisch befestigen und prüfen, dass die Masten nach innen klappen und bei 90° einrasten. Die beiden Blätter sind zur Darstellung der Löcher einzeln gezeigt. Das Scharnier bleibt zusammengebaut.
+
+![Fünf Niete an der Traverse, drei am Mast und Entriegelung am Scharnier](../images/h_frame/hinge.png)
+
+Je Scharnier **fünf Blindniete M5×6 an der Traverse und drei am Mast** setzen, insgesamt 32. Am Mast nur die am beweglichen Blatt anliegende Wand vernieten. Die drei Gegenlöcher bleiben frei. Entriegelung und Feder auf Freigang prüfen. In jedes freie Mastende eine V-Feder einsetzen und den Rücklauf des Knopfs in der Ø6-mm-Bohrung prüfen.
+
+![Innenstücke einstecken und die vier Maststücke ausklappen](../images/h_frame/inner-frame.png)
+
+Beide Seiten abstützen. Die längeren freien Enden der Innenstücke zur Mitte hin einstecken, ausrichten und festklemmen. Alle vier Maststücke ausklappen und einrasten lassen. Die Traverse ist **2244 mm** lang. Der Abstand der Mastachsen beträgt **1415 mm**. Mit unabhängiger Fangleine in geringer Höhe Halt und Freiraum am Stativkopf prüfen, bevor die Antennen angebracht werden.
 
 ### Schritt 6.2: Yagis am H-Rahmen montieren
 
-1.  **T-Verbinder anpassen.** Legen Sie je zwei Halbschalen `boom_sleeve` um den 20mm-Boom, damit er in den 25x25mm-T-Verbinder passt. Prüfen Sie die Balance mit montierten Elementen und Speiseboxen. Markieren Sie die Mitte der Verbinder an allen vier Booms im gleichen Abstand vom hinteren Ende.
+![Halbschalen, T-Verbinder, Federknopf und Flügelschraube](../images/h_frame/boom-socket.png)
+
+1.  **T-Verbinder anpassen.** Legen Sie je zwei Halbschalen `boom_sleeve` um den 20mm-Boom, damit er in den 25x25mm-T-Verbinder passt. Prüfen Sie die Balance mit montierten Elementen und Speiseboxen. Markieren Sie die Mitte der Verbinder an allen vier Booms im gleichen Abstand vom hinteren Ende. In der Baugruppe liegt die Mitte 1438,5 mm vor der hinteren Schnittfläche. Die Montagebohrungen fehlen bewusst am Boom-Modell. Schwerpunkt und Löcher an Schalen und T-Stück prüfen, dann passend bohren und mit zwei Blindnieten M5×8 befestigen.
 2.  **Booms montieren.** Montieren Sie die beiden Yagis mit L-Boxen aufrecht. Drehen Sie die beiden Yagis mit R-Boxen um 180° um die Boomachse. Halten Sie den Boom fest, drücken Sie den Knopf am Mastende ein und schieben Sie den T-Verbinder auf. Prüfen Sie, ob der Knopf wieder herausspringt und den Verbinder sichert. Ziehen Sie die Flügelschraube M6x30 und die Flügelmutter M6 an.
 3.  **Sicherung prüfen.** Halten Sie den Boom fest und lockern Sie die Flügelschraube etwas. Prüfen Sie, ob der Knopf den Verbinder am Abrutschen hindert. Ziehen Sie die Schraube wieder an. Zum Abnehmen den Boom abstützen, die Schraube lösen, den Knopf eindrücken und den Verbinder abziehen.
 4.  **Ausrichtung prüfen.** Die vier Booms müssen parallel liegen und mit D12 in dieselbe Richtung zeigen. Die jeweils gleich nummerierten Elemente liegen in einer gemeinsamen Ebene quer zu den Booms.
 5.  **Polung prüfen.** Stellen Sie sich vor dem Anschließen der Phasenleitungen hinter die Reflektoren und blicken Sie in Richtung D12. Prüfen Sie an jeder Yagi die Markierung für den Innenleiter aus Schritt 5.1. **Alle vier Markierungen sollten links vom jeweiligen Boom liegen.**
 
-### Schritt 6.3: Phasenleitungen anschließen
+Beide L-Boxen sitzen oben, die umgedrehten R-Boxen unten. Der vertikale Achsabstand beträgt 1506 mm.
+
+![Zwei aufrechte Yagis oben, zwei umgedrehte unten](../images/h_frame/mount-yagis.png)
+
+### Schritt 6.3 – Speisung der vier mittleren Yagis
+
+Den Leistungsteiler parallel zu den Booms auf die beiden Auflagen des [Mittelhalters](../CAD/3d_print/power_divider_mount/README.md#deutsche-german) legen. Die Schulter am Anschlag anlegen und das Rohr mit Federclips oder Klettbändern befestigen. Von den Reflektoren aus in Richtung D12 gesehen weisen die vier Abgänge X-förmig zu den vier Yagis. Die gemeinsame N-Buchse zeigt zu den Reflektoren.
+
+![Teiler in beide Clips einsetzen und Gehäuse bis zum Anschlag schieben](../images/h_frame/divider-clips.png)
 
 Für einen gleichphasigen Vierfach-Leistungsteiler mit gleicher Leistungsverteilung benötigen Sie vier [Phasenleitungen](https://dg7ybn.de/Phasing/Phasing.htm) gleicher elektrischer Länge. Die kurzen Koaxialleitungen aus Schritt 4.1 gehören zu den Speiseboxen.
+
+![Rückansicht der vier Phasenkabel mit den vier Ausgängen in X-Anordnung](../images/h_frame/four-way.png)
 
 1.  **Leitungen anfertigen.** Messen Sie den längsten Verlegeweg vom Leistungsteiler zur Speisebox. Lassen Sie Spiel für die Stecker und die Bewegung des Stativkopfs. Verwenden Sie für alle vier Leitungen Kabel von derselben Rolle und die gleichen Steckertypen.
 2.  **Phase vergleichen.** Messen Sie mit einem Zweitor-VNA bei unveränderter Kalibrierung die Phase von S21 bei 432MHz. Nehmen Sie eine Leitung als Referenz. Die Phasendifferenz der übrigen drei zu dieser Leitung sollte jeweils nahe 0° liegen.
 3.  **Kabel anschließen.** Schließen Sie jede Phasenleitung an die N-Buchse der jeweiligen Speisebox an. Führen Sie die Leitung am Boom entlang nach vorn zum H-Rahmen und von dort am Rahmen entlang zu einem eigenen Abgang des Leistungsteilers. Befestigen Sie die Leitungen so, dass Scharniere, Verschlüsse und Druckknöpfe frei bleiben.
 4.  **Aufbau prüfen.** Bewegen Sie den Stativkopf langsam über den vorgesehenen Schwenkbereich. Prüfen Sie die Bewegungsfreiheit der Kabel und die Bodenfreiheit der hinteren Boomenden. Messen Sie am gemeinsamen Anschluss des Leistungsteilers das Stehwellenverhältnis im Betriebsbereich. Trennen Sie den VNA und schließen Sie die Hauptspeiseleitung an.
 
-<img src="../images/array_christmas_island.jpg" width="400">
+### Schritt 6.4 – Erweiterung auf acht Yagis
+
+Grün kennzeichnet die beiden neuen äußeren Spalten. Das Mittelstück, beide Innenstücke und die vier Maststücke bleiben erhalten. Anlage absenken und abstützen. Vor der Erweiterung Kabel, Teiler und Antennen abnehmen.
+
+![Grüne Außenteile mit Verbindern auf die freien Enden der Innenstücke schieben](../images/h_frame/outer-frame.png)
+
+1. **Zwei Außenstücke vorbereiten.** Je einen Verbinder mit zwei gegenüberliegenden Nieten am inneren Ende des 1016-mm-Außenstücks befestigen. Die Öffnung weist zur Mitte. Vier weitere Maststücke und je zwei linke und rechte Scharniere montieren. Das Muster mit fünf plus drei Nieten aus Schritt 6.1 erfordert weitere 32 Niete.
+2. **Außenstücke ansetzen.** Beide Verbinder auf die freien Enden der Innenstücke schieben. Seitenlöcher ausrichten, beide 12-mm-Spalte prüfen und Hebel festziehen. Masten ausklappen und verriegeln. Die Traverse misst **4300 mm**. Der Abstand der Boomachsen beträgt waagerecht **1415 mm** und senkrecht **1506 mm**.
+3. **Yagis montieren.** Vier weitere Yagis mit je zwei L- und R-Boxen bauen. Nach Schritt 6.2 oben vier aufrechte und unten vier umgedrehte Yagis montieren. Parallelität prüfen. Vom Reflektor zu D12 gesehen liegen alle acht Innenleitermarkierungen links.
+
+![Acht Yagis mit den äußeren Spalten in Grün](../images/h_frame/array-8.png)
+
+**Anforderung an die Speisung.** Alle acht Strahler gleich gepolt und phasengleich speisen. Bei 432 MHz die vollständigen Wege von derselben Bezugsebene zu allen acht Speisepunkten einschließlich Teiler und Kabeln vergleichen. Schritt 6.3 zeigt nur die Viererspeisung. Die Auslegung und Verdrahtung eines Achtfachnetzes ist hier offen.
+
+Für den erweiterten Aufbau liegt keine Tragfähigkeitsprüfung vor. Vor dem Anheben Last, Balance, Rahmen, Platte, Kopf, Stativ und Bewegungsraum prüfen.
+
+### Schritt 6.5 – Abbau und Transport
+
+Rahmen abstützen und Kabel, Teiler und Yagis abnehmen. Bei acht Yagis zuerst die Außenstücke abziehen. Die mittleren Klemmhebel lösen, beide Innenstücke herausziehen und erst dann die Masten entriegeln und zur Mitte einklappen. Halter und beide inneren Verbinder bleiben auf dem Mittelstück. Die äußeren Verbinder bleiben an den Außenstücken.
+
+![Eingeklappte Innen- und Außenstücke sowie Mittelstück mit beiden Verbindern](../images/h_frame/stow.png)
