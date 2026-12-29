@@ -283,7 +283,7 @@ Unfold and latch the boom. Measure all hole centers from the **rear cut face of 
 
 Check the reflector, D1 and D2 against adjacent clips, bolt heads and elements. If an element rests on another part, stop and check the fit before tightening. Do not use the nut to force it into the groove.
 
-3. Release both latches and unhook the bars. Fold the rear and front sections to opposite sides of the middle tube. Strap the bundle in two places clear of the joints and clips. For use, straighten and latch the boom, return the elements to their operating grooves, then refit the feed box.
+3. Release both latches and unhook the bars. Keep both loose spring bails close to the boom as you fold the rear and front sections onto opposite sides of the middle tube. Check that the bail on the middle section clears the front tube and D11. Watch the tips of D6 and D10, then D7 and D9. If they touch, back off and check the fit. Strap the bundle in two places clear of the joints and clips. For use, straighten and latch the boom, return the elements to their operating grooves, then refit the feed box.
 
 ![With the feed box removed, park the 13 elements, fold both ends and secure the bundle with two straps](../images/h_frame/yagi-stow.png)
 

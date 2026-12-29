@@ -283,7 +283,7 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 
 Bei Reflektor, D1 und D2 auf benachbarte Halter, Schraubenköpfe und Elemente achten. Bei Kontakt die Lage prüfen. Das Element keinesfalls mit der Mutter in die Nut zwingen.
 
-3. Beide Verschlüsse öffnen und die Querstifte aushängen. Hinter- und Vorderrohr auf entgegengesetzte Seiten des Mittelrohrs klappen. Das Bündel an zwei Stellen abseits von Gelenken und Haltern mit Gurten sichern. Beim Aufbau erst den Boom strecken und verriegeln, dann die Elemente in die Betriebsnuten drehen und zuletzt die Speisebox montieren.
+3. Beide Verschlüsse öffnen und die Querstifte aushängen. Die losen Federbügel anlegen und das Hinter- und Vorderrohr auf entgegengesetzte Seiten des Mittelrohrs klappen. Darauf achten, dass der Bügel nicht am Vorderrohr oder an D11 anliegt. Die Enden von D6 und D10 sowie D7 und D9 im Blick behalten. Bei Berührung wieder etwas öffnen und die Lage prüfen. Das Bündel an zwei Stellen abseits von Gelenken und Haltern mit Gurten sichern. Beim Aufbau erst den Boom strecken und verriegeln, dann die Elemente in die Betriebsnuten drehen und zuletzt die Speisebox montieren.
 
 ![Nach Abnehmen der Speisebox die 13 Elemente eindrehen, beide Rohrenden umklappen und das Bündel mit zwei Gurten sichern](../images/h_frame/yagi-stow.png)
 
