@@ -178,7 +178,7 @@ For a detailed explanation of the Boom Correction methodology, please visit [DG7
 
 In addition to the electrical design, this project introduces significant *mechanical* modifications to the original design to optimize it for portability and rapid assembly. These optimizations include:
 * [Fit the two pairs of boom hinges and the spring latches](./instruction/README.md#step-52-yagi-boom-assembly-hinges--latches).
-* A new feedbox design.
+* [Feed box wiring and crimping](./instruction/README.md#wiring-the-feed-boxes). Fit the N-type socket first. Thread the other end through the housing and ferrite sleeve before crimping the lugs.
 * A specialized element mounting system (see below).
 
 #### Element Mount (The `element_mount` part)
@@ -213,11 +213,12 @@ For the two 5 mm boom joints, select the `_5mm` trial versions of both caps list
 |                               | Socket Head Cap Screw M3x40                          | 4   |
 |                               | Knurled Brass Nut (Heat-set Insert) M3x4x5           | 40  |
 |                               | Socket Head Cap Screw M3x24                          | 28  |
-|                               | Copper Terminal Lug RNB-1.25-4                       | 16  |
+|                               | RNB-1.25-4 copper ring lugs, two per feed box · [Wiring](./instruction/README.md#wiring-the-feed-boxes) | 8   |
 |                               | Ø8mm aluminum tube, 1mm wall ([reflectors and directors](CAD/aluminum_pipe/README.md#module-5--reflector-and-directors))     | 52  |
 |                               | Ø10mm aluminum tube, 1mm wall ([driven element arms](CAD/aluminum_pipe/driven_element_arm.step))         | 8   |
 |                               | SVY-50-3 coaxial cable sections, one per feed box    | 4   |
-|                               | N-type flange sockets with O-rings                   | 4   |
+|                               | N-type flange socket, crimp ferrule and O-ring, one set per box | 4   |
+|                               | [Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/) ferrite sleeve, one per feed box | 4   |
 |                               |                                                      |     |
 | Yagi Boom Folding Mechanism   | Small Double Spring Toggle Latch (No lock hole)      | 8   |
 |                               | Latch Catch A320B-0-2                                | 8   |

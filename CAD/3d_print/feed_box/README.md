@@ -15,6 +15,8 @@
 ### Purpose
 These parts assemble into a weatherproof box for the antenna's feed point. This box protects the feed point, secures the driven element, and holds the feedline connector (e.g., N-type connector). It consists of three shell components and one T-shaped isolator.
 
+After printing, try a coax offcut in the 5 mm rear exit and the 5.5 mm top hole in the front cover. Follow the [feed box wiring guide](../../../instruction/README.md#wiring-the-feed-boxes) to thread the cable before crimping the lugs. The two side inserts in the isolator face the rear cover.
+
 ### Note
 These parts are under moderate stress. The following general-purpose mechanical part settings are recommended.
 
@@ -67,6 +69,8 @@ The following settings apply to **all four parts** in this directory. Part-speci
 
 ### 用途
 这些零件用于组装成一个馈电点防水盒。它用于保护馈电点、固定激励振子，并固定馈线连接座 (例如 N 型连接器)。它由三个外壳零件和一个 T 字形的绝缘零件组成。
+
+打印后，用同轴线余料试穿后盖 Ø5 mm 孔和前盖 Ø5.5 mm 顶孔。按[馈电盒接线图解](../../../instruction/README_zh.md#馈电盒接线)穿线后再压端子。安装时，T 形件两侧的铜嵌件朝向后盖。
 
 ### 注意
 这些零件承受中等强度的受力，建议使用以下通用的机械零件参数进行打印。
@@ -121,6 +125,8 @@ The following settings apply to **all four parts** in this directory. Part-speci
 ### Zweck
 Diese Teile werden zu einer wetterfesten Box für den Speisepunkt der Antenne zusammengebaut. Diese Box schützt den Speisepunkt, fixiert das Erregerelement und hält den Speiseleitungsanschluss (z. B. N-Buchse). Sie besteht aus drei Gehäusekomponenten und einem T-förmigen Isolator.
 
+Prüfen Sie nach dem Druck mit einem Kabelrest die hintere 5-mm-Bohrung und die obere 5,5-mm-Bohrung im vorderen Deckel. Fädeln Sie das Kabel nach der [Anleitung zur Verdrahtung](../../../instruction/README_de.md#speiseboxen-verdrahten) ein, bevor Sie die Ringkabelschuhe crimpen. Die beiden seitlichen Gewindeeinsätze im T-Isolator zeigen zum hinteren Deckel.
+
 ### Hinweis
 Diese Teile sind einer mäßigen Belastung ausgesetzt. Die folgenden Einstellungen für mechanische Standardbauteile werden empfohlen.
 
@@ -173,6 +179,8 @@ Die folgenden Einstellungen gelten für **alle vier Bauteile** in diesem Verzeic
 
 ### 目的
 これらのパーツは、アンテナの給電点用の耐候性ボックス（防水箱）を構成します。このボックスは給電点を保護し、給電素子を固定し、給電コネクタ（N型コネクタなど）を保持します。3つのシェルパーツと1つのT字型絶縁パーツで構成されています。
+
+印刷後、同軸ケーブルの端材を後ろカバーのØ5 mm穴と前カバー上部のØ5.5 mm穴に通してみます。[給電ボックスの配線手順](../../../instruction/README_ja.md#給電ボックスの配線)に従い、ケーブルを通してから丸形端子を圧着します。T字形絶縁部品の左右のインサートは後ろカバー側に向けます。
 
 ### 注意
 これらのパーツには中程度の負荷がかかります。以下の一般的な機械部品用の設定で印刷することを推奨します。

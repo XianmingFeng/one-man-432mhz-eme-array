@@ -4,7 +4,7 @@
 
 The modular H-frame is the default. Steps 3–6.3 build and feed the four inner Yagis. Step 6.4 adds the two outer columns for eight.
 
-[Boom joints](#step-52-yagi-boom-assembly-hinges--latches) · [Folding one Yagi](#packing-one-yagi) · [Mounting the Yagis](#step-62-mounting-the-yagis-on-the-h-frame)
+[Feed box wiring](#wiring-the-feed-boxes) · [Boom joints](#step-52-yagi-boom-assembly-hinges--latches) · [Folding one Yagi](#packing-one-yagi) · [Mounting the Yagis](#step-62-mounting-the-yagis-on-the-h-frame)
 
 [H-frame assembly](#step-61--the-four-yagi-h-frame) · [Four-way feed](#step-63--feed-the-four-inner-yagis) · [Expand to eight](#step-64--extend-the-frame-to-eight-yagis) · [Packing](#step-65--packing)
 
@@ -134,21 +134,27 @@ This section covers the preparation of off-the-shelf components before final ass
 
 ### Step 4.1: Coaxial Feedlines
 
-Each feed box uses a $3/4\lambda$ section of SVY-50-3 coax between the driven element and the N-type socket. This section also serves as the balun. Make four in all.
+**Two different cable lengths are involved.** Each feed box takes a short section of SVY-50-3 coax, **three quarters of a guided wavelength** long. End A connects to the N-type socket, B to the arms. The four 50 Ω phasing lines between the divider and the boxes are cut to suit the longest route and phase-matched in [Step 6.3](#step-63--feed-the-four-inner-yagis).
 
-1.  **Verify Velocity Factor (VF):** The VF for SVY-50-3 coax is approximately **0.66**. For best results, use a VNA to measure the precise VF of your specific coax cable.
-2.  **Calculate Length:** The formula is: $(\text{Wavelength} \times 0.75) \times \text{VF}$.
-    * Example calculation: $(69.4 \text{ cm} \times 0.75) \times 0.66 = \mathbf{34.353 \text{ cm}}$
-3.  **Cut the coax.** Use the calculated length as a starting point and allow for the terminations at both ends. Use the same reference points and a VNA to trim all four sections to the same electrical length.
-4.  **Prepare Ends (One Side):** On *one end* of each of the 4 cables:
-    * Strip back ~1.5 cm of the outer jacket to expose the shield.
-    * Carefully push the braided shield back, exposing the inner dielectric.
-    * Strip back ~0.5 - 1 cm of the dielectric to expose the center core.
-    * Twist the braided shield neatly into a single "pigtail."
-5.  **Crimp Lugs:**
-    * Crimp one **RNB-1.25-4** copper lug onto the center core.
-    * Crimp one **RNB-1.25-4** copper lug onto the twisted shield pigtail.
-    * You now have 4 coax cables, each with one end terminated in two lugs.
+From the center out, the cable has **one center conductor, a dielectric, a braided shield and an insulating outer jacket**. The upper lead in the right-hand view is the braid twisted into a pigtail.
+
+![Coax cross section, stepped cutaway and the braid gathered to one side of the insulated center conductor](../images/h_frame/feed-coax.png)
+
+#### Measure the short section between the ends of the shield
+
+1. **Calculate a starting length.** The [DG7YBN GTV 70-14m design](https://dg7ybn.de/432MHz/GTV70_14.htm) uses three quarter wavelengths in the cable. Use the velocity factor VF of your reel at the operating frequency. With f in MHz and L in millimeters, `L = 0.75 × 299792.458 × VF / f`. At 432 MHz with VF = 0.66, one guided wavelength is about 458.0 mm. **Three quarters is about 343.5 mm**, a one-way phase lag of 270°.
+2. **Tune a separate sample from the same reel.** Perform an open, short and load calibration on one VNA port. Move the reference plane to the near end of the sample shield, accounting for adapter and fixture delay. Cut the far end square and leave it open with no contact between center and braid. Sweep, for example, from 100 to 500 MHz. On an impedance or Smith chart, find the low-resistance points where reactance crosses zero. The first should be near 144 MHz. **Tune the second to 432 MHz.** Do not look for a minimum in SWR.
+3. **Transfer the result to the four blanks.** If the second crossing is below 432 MHz, the sample is long. Trim the open end a little at a time and recheck. If it is above target, use a longer sample. Estimate the new length by multiplying the sample length by the measured frequency and dividing by the target frequency. A 350 mm sample with a second crossing at 424 MHz gives about 343.5 mm. Approach that estimate in small cuts.
+
+![Green spans the intact shield. The two orange dimensions are the end preparation allowances.](../images/h_frame/feed-length.png)
+
+**Measure the green span from the end of the braid at the N socket to the point where the braid separates at B.** On an offcut, prepare each end for your actual parts. Measure from the original cut faces to those two marks. **Blank length = tuned shield length + A allowance + B allowance + trimming margin.** If the two allowances total 24 mm, start with 367.5 mm plus the margin. The drawing is shortened for clarity. Count the stripping allowances only once.
+
+To estimate this reel’s VF, multiply 4 by the sample length in mm and the frequency of the second low-resistance crossing in MHz, then divide by (3 × 299792.458).
+
+> **Cut and mark only.** Leave both ends of the four blanks intact. Fit the socket at A first when [wiring the feed boxes](#wiring-the-feed-boxes). The test sample has no allowance at its open end. If you can calibrate only to the N mating face, connector delay remains in the reading. Use that setup for relative comparisons only.
+
+[DG7YBN on practical trimming](https://dg7ybn.de/Building/Building.htm) · [Open-circuit impedance test](https://practicalantennas.com/measurements/measuring-feedline/measure-velocity/). A 3/4-wave line and a 1/4-wave line give the same ideal impedance transformation but differ by 180° in transmission phase. Use the same length in all four boxes. The original design also uses a ground connection at the N socket and ferrite near the feed point. Length alone does not establish common-mode suppression in a printed box.
 
 ---
 
@@ -182,21 +188,110 @@ See [DG7YBN's GTV 70-14m bent dipole sketch](https://dg7ybn.de/432MHz/GTV70_14.h
 
 #### Wiring the Feed Boxes
 
-> **Check the feed polarity.** Two Yagis mount upright and two rotate 180° about their booms. To feed all four in phase, use two "Standard" (L) and two "Mirrored" (R) feed boxes as shown below. **After assembly, the center conductors should connect to the same side of each driven element.**
+> **Fit the N-type socket to A first. Keep B intact until it has passed through the housing and ferrite sleeve and back into the front cover.** The ring lugs will not fit through the 5 mm rear hole or the 5.5 mm top hole.
 
-For wiring, place all four boxes with the rear covers facing you and the mounting screws pointing down. Left and right in the table are as seen from behind the reflector looking towards D12.
+Use one piece of coax per box. **End A connects to the N-type socket and end B to the two driven-element arms.** The front cover carries the socket and faces D12. The rear cover faces the reflector. Cable layers, loop shape and lug profiles are schematic.
 
-| Assembly Type | Quantity to Build | Wiring Configuration |
-|:---|:---|:---|
-| **"Standard" (L)** | 2 | **Center Core** $\rightarrow$ **Left** DE Half<br>**Shield** $\rightarrow$ **Right** DE Half |
-| **"Mirrored" (R)** | 2 | **Center Core** $\rightarrow$ **Right** DE Half<br>**Shield** $\rightarrow$ **Left** DE Half |
+![Exploded feed box and assembled unit with the N-type socket, ferrite sleeve and external loop](../images/h_frame/feed-box.png)
 
-1.  **Install the heat-set inserts.** Each [feed box](../CAD/3d_print/feed_box/README.md#english) takes ten M3x4x5 brass inserts. Fit one in the bottom and one in each side of the T-shaped `feed_box_isolator`, three in `feed_box_front` and four in `feed_box_rear`. The four boxes take **40 inserts** in all.
-2.  **Fit the mounting screw.** Pass the M3x40 socket head screw down through the isolator. Tighten it through the bottom insert, leaving the threaded end projecting below the box to mount it on the boom.
-3.  **Fit the arms.** Orient the isolator so its two side inserts face `feed_box_front`. Slide the inner ends of the tubes onto the isolator with both tips bent towards `feed_box_rear`. Align the holes.
-4.  **Connect the coax.** Position the two lugs from Step 4.1 according to the L/R table. From the side opposite the inserts, pass each M3x8 button head screw through a lug and the tube wall into its insert. Route the free end of the coax through the cable openings and slip on the crimp ferrule. Solder the center conductor to the N-type socket's center contact and crimp the braid to the outer conductor.
-5.  **Close the box.** Seat the arms in the grooves of `feed_box_middle` and `feed_box_rear` with the mounting screw projecting through the bottom. Seat the O-ring and align the N-type flange with the front cover. Keep the wires clear of the mating faces and fasten the three shell parts and socket with seven M3x24 screws.
-6.  **Check and label.** Use a multimeter to check continuity from the center contact and the socket body to their respective arms. Check that the arms are insulated from one another. Label the box **L** or **R** and mark the arm connected to the center conductor.
+##### Prepare the printed parts and inserts
+
+1. Identify the four [printed parts](../CAD/3d_print/feed_box/README.md#english). Clear the through holes and counterbores. Test a coax offcut in the front cover’s top hole and the rear exit hole. The rear hole is the tightest.
+2. Fit **ten M3×4×5 heat-set brass inserts** per box. Fit three in the dark blue front cover `feed_box_front`, one in each side and one in the bottom of the orange T-shaped `feed_box_isolator`, and four in the green rear cover `feed_box_rear`. The light blue center frame `feed_box_middle` takes none. Let the inserts cool, test the threads and remove any raised plastic.
+
+![Three front inserts, three in the T-shaped isolator including the bottom one, and four rear inserts](../images/h_frame/feed-inserts.png)
+
+##### Terminate A at the N-type socket
+
+3. Take the coax from [Step 4.1](#step-41-coaxial-feedlines). **Slide the socket’s crimp ferrule over A first** and move it back onto the intact jacket. Strip A to the dimensions specified for your socket.
+4. Solder the center conductor to the center contact. Spread the braid over the crimp barrel of the outer contact, slide the ferrule forward and crimp it. Check for stray strands touching the center conductor. Leave B unstripped.
+
+![Slide the ferrule back, fit the N-type socket and crimp the braid to the outer contact](../images/h_frame/feed-n-socket.png)
+
+##### Thread B through the housing and back into the front cover
+
+5. **Front cover.** Slip the O-ring over B and slide it up to the flange at A. Feed B through the 12 mm hole from the flange side. Leave the socket outside and the flange loose.
+6. **Center frame.** Align the two large holes. Pass B through the 12 mm hole in the frame with its semicircular grooves facing the rear cover.
+7. **Rear cover.** Enter the counterbore on the grooved face and exit through the 5 mm hole at the back. Keep all three housing parts free to slide along the coax.
+
+![The coax runs from the socket at right through the front cover, center frame and rear cover. Sections show the cable layers and rear exit.](../images/h_frame/feed-through.png)
+
+8. **Ferrite sleeve.** Loop B up outside the box. Pass the entire jacketed coax once through the bore of one [Fair-Rite 2631540002 ferrite sleeve](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/). Keep the sleeve outside the box. Its nominal bore is 6.35 mm, outside diameter 14.3 mm and length 28.6 mm.
+9. **Top hole.** Return B through the same front cover, this time down through the 5.5 mm hole on top. Pull B out of the rectangular recess on the inside. Leave enough free cable for stripping and crimping. The close-up at right omits the external loop.
+
+![One continuous cable loops through the ferrite sleeve and back down through the top hole. The right view shows the wiring recess.](../images/h_frame/feed-return.png)
+
+> **Trace the route before crimping.** N-type socket → O-ring → front cover bore → center frame bore → rear exit → external loop → ferrite sleeve → top hole → wiring recess. If you missed a part, pull B back and rethread it now.
+
+##### Strip B and crimp the two ring lugs
+
+10. Remove about **15 mm of the outer jacket only**. Expose the braid all the way around, leaving the white dielectric intact.
+11. Ease the braid off the dielectric, gather it to one side and twist it into a single pigtail. Then strip about **5 to 10 mm** of dielectric from the tip of the center conductor to suit the lug barrel. Keep the insulation intact where the leads separate.
+12. Crimp one **RNB-1.25-4 ring lug** onto the center conductor and one onto the twisted braid. Tug each lug gently to check the crimp and tuck in any loose strands.
+
+![Remove the jacket, gather the braid, strip the center conductor tip and crimp the two lugs separately](../images/h_frame/feed-lugs.png)
+
+##### Fit the isolator, arms and center frame
+
+13. Insert one M3×40 socket head screw down through the recess on top of the isolator. Tighten it through the bottom insert with its threaded end projecting down. **Both side inserts face the rear cover.** The close-up below shows just the straight inner ends.
+
+![Mounting screw inserted from above and tubes slid onto the hexagonal ends, with both inserts visible from the rear](../images/h_frame/feed-arms.png)
+
+14. **Sweep both tips towards the rear cover and reflector, away from the N socket.** Slide the short straight ends onto the hexagonal spigots and align the holes. Leave **8 mm** between the inner ends. In the top view below, the dark blue front cover and socket are at the top, the green rear cover at the bottom. Both tip centers must sit **16.5 mm** behind the axis of the straight inner sections. L and R boxes use the same sweep.
+
+![Full span at step 14. Green points towards the socket and D12. Both orange arrows point back towards the reflector, 16.5 mm behind the dashed datum.](../images/h_frame/feed-sweep.png)
+
+**Check both tips before fastening.** The gray dashed line extends the straight inner sections. Both arms must lie in one plane and both tips on the orange-arrow side. If one tip points forward, turn that arm 180° about its straight section and align the holes again. The 8.10 mm diagonal of the hexagon gives about 0.05 mm radial interference in the 8.00 mm bore. Do not pull the holes into line with the screws.
+
+15. Seat the arms in the semicircular grooves of the center frame. Center the isolator and drop the screw into the half-round slot at the bottom. Each front window should expose one tube hole. **Leave the rear cover loose on the coax.**
+
+![Seat the arms from the rear. The right view shows the inserts and screw tips after fastening.](../images/h_frame/feed-cradle.png)
+
+##### Mark the center-conductor arm before turning the box around
+
+16. **Look from the rear with the screw pointing down.** Hold all four boxes this way. Make two L and two R boxes. Use **one orange-red band for the center conductor and two blue bands for the braid**. Follow the marks when you turn the assembly around. Left and right reverse on the socket side.
+
+| Box | Rear view | Socket view | Installation |
+|:---|:---|:---|:---|
+| L (standard) | Center left, braid right | Braid left, center right | Top, upright |
+| R (mirrored) | Braid left, center right | Center left, braid right | Bottom, roll 180° about boom |
+
+![Rear view. The L box above stays upright and the R box below rolls 180° with the boom. Both finish with the single band on the left.](../images/h_frame/feed-polarity.png)
+
+> **Swapping the leads on one dipole reverses its phase by 180°.** The left column shows the bench markings. The right column shows the installed boxes as seen from the reflector towards D12. All four must have **center left, braid right**. Using L wiring for the lower row as well would put the rows in opposition after rotation. Equal fields would cancel straight ahead, even with good SWR. Correct the wiring before trimming any phasing line. [Feeding dipoles in phase](https://dg7ybn.de/Phasing/Phasing.htm)
+
+##### Fasten the lugs through the front windows
+
+17. Move the front cover aside. Working from the socket side, place the center-conductor lug against the marked arm. Pass an M3×8 button head screw through the lug, the front tube wall and the small hole in the isolator. Thread it into the insert on the rear side.
+18. Use the other M3×8 screw to attach the braid lug to the opposite arm. Turn both crimp barrels in towards the recess. Keep the lugs and loose strands clear of one another and of the mounting screw.
+
+![Screw and lug alignment at left, with the finished L box connections viewed from the socket side at right](../images/h_frame/feed-terminals.png)
+
+**Viewed from the N socket, L is shown at left and R at right.** Orange arrows identify the lugs connected to the single conductor inside the white dielectric. Blue arrows identify the braid lugs. Check the marks with a multimeter before closing the covers.
+
+![Socket side. Center conductor on the right for L and on the left for R. The braid goes to the opposite arm.](../images/h_frame/feed-lr.png)
+
+The cross section shows the front cover at the bottom and the rear cover at the top. The 10 mm tube has only 0.1 mm radial clearance in the 10.2 mm rear groove. Keep both lugs and screw heads in the front windows.
+
+![Section through the terminal screws showing the heads at the front and threaded ends in the rear inserts](../images/h_frame/feed-section.png)
+
+##### Close, fasten and test
+
+19. Gently draw the slack out through the top hole. Tuck the two terminations into the rectangular recess. Seat the long grooves in the rear cover against the arms, with the mounting screw projecting through the split hole at the bottom. Press the covers together by hand and check for pinched wires.
+20. **Three screws from the rear.** Start three M3×24 screws through the rear cover and center frame into the front inserts. Leave them loose enough to align the flange.
+21. **Four screws from the flange.** Seat the O-ring fully in its groove in the front cover. Bring the socket into place. Run four M3×24 screws through the flange, front cover and center frame into the rear inserts.
+
+![Three screws enter from the rear and four through the socket flange, with the O-ring between the flange and front cover](../images/h_frame/feed-closure.png)
+
+22. Tighten the flange screws gradually in a diagonal pattern, then tighten the three rear screws. Flange thickness affects thread engagement. Check that the screws have not bottomed out and the seams sit flush.
+
+![Locations of the three rear and four flange screw heads, with the external loop and sleeve omitted for clarity](../images/h_frame/feed-screws.png)
+
+23. Slide the ferrite sleeve down to the outside of the top hole and dress the loop. With the external feedline disconnected, use a multimeter to check **continuity from the center contact to the marked arm, continuity from the socket body to the opposite arm, and isolation between arms**. Label the box L or R and keep the center-conductor mark on the arm.
+
+![Side, rear and front views of the finished cable loop, sleeve and socket](../images/h_frame/feed-finished.png)
+
+After assembling the boom, complete steps 24 and 25 in [Step 5.3](#mount-the-feed-box-and-check-polarity).
 
 ---
 
@@ -270,9 +365,18 @@ Unfold and latch the boom. Measure all hole centers from the **rear cut face of 
 
 1.  **Position the clip.** Fit `element_mount` over the boom with the operating groove perpendicular to it. Seat the labeled element in the groove. Align its center hole with the clip and the Ø3.3mm hole in the boom.
 2.  **Secure the element.** Pass the partially threaded M3x40 screw through from the element side and fit the wing nut on the opposite face of the boom. Repeat for all 52 parasitic elements.
-3.  **Fit the feed box.** Position the feed box on the boom with the N-type socket facing D12 and both arms bent towards the reflector. Pass the mounting screw through the **144.5mm** hole and secure it with the remaining wing nut. Measured along the boom, the centers of both tips should be **128mm** from the rear end (144.5 − 16.5).
 
-![N socket facing forward and center-conductor marks on the left in both rows viewed from the rear](../images/h_frame/feed-orientation.png)
+#### Mount the feed box and check polarity
+
+Continue from step 23 of [Wiring the Feed Boxes](#wiring-the-feed-boxes).
+
+24. Seat the bottom channel of the feed box over the boom, with the N-type socket towards D12 and the arms bent towards the reflector. Pass the mounting screw through the hole **144.5 mm** from the rear end of the boom and secure it with an M3 wing nut. The tips sweep back 16.5 mm, placing both end-face centers **128 mm** from the rear end (144.5 − 16.5).
+
+![Mounting screw through the boom with the wing nut on the opposite side](../images/h_frame/feed-mount.png)
+
+25. Fit L boxes upright on the upper row and rotate R boxes 180° about their booms on the lower row. Looking from the reflector towards D12, **every center-conductor mark should be to the left of its boom**. At left, the green arrow points towards D12 and the orange arrows towards the reflector. At right, the orange-red band marks the center-conductor arm and the blue band marks the braid arm.
+
+![Top view of the arms swept towards the reflector and rear views of both rows with the center-conductor marks on the left](../images/h_frame/feed-orientation.png)
 
 #### Packing one Yagi
 
@@ -363,14 +467,30 @@ Place the divider on the front and rear seats of the [center clamp](../CAD/3d_pr
 
 ![Press the divider into the clips and seat the shoulder against the stop](../images/h_frame/divider-clips.png)
 
-For an equal-split, in-phase four-way power divider, use four [phasing lines](https://dg7ybn.de/Phasing/Phasing.htm) of equal electrical length. The short coax sections from Step 4.1 are already part of the feed boxes.
+#### Cut and phase-match the four lines
+
+**For an equal-split, in-phase divider with 50 Ω outputs, use four 50 Ω cables of equal electrical length.** Choose the common length to suit the longest route. No half-wave or odd-quarter-wave multiple is required. The 343.5 mm example in [Step 4.1](#step-41-coaxial-feedlines) applies only inside the boxes. If a cable is itself an impedance transformer, follow that network’s design instead. [DG7YBN on array feeds](https://dg7ybn.de/Phasing/Phasing.htm)
 
 ![Rear view of the four phasing lines and the X pattern of the four branch ports](../images/h_frame/four-way.png)
 
-1.  **Prepare the lines.** Measure the longest cable route from the divider to a feed box. Allow for connectors and movement of the tripod head. Make all four lines from the same reel of coax with matching terminations.
-2.  **Compare phase.** Use a two-port VNA with the same calibration for all four lines. Measure S21 phase at 432MHz. Use one line as the reference. The phase difference for each of the other three should be close to 0°.
-3.  **Connect the array.** Connect each phasing line to its feed box's N-type socket. Run it forward along the boom to the H-frame, then along the frame to a separate branch port on the power divider. Secure the lines clear of hinges, latches and retaining buttons.
-4.  **Check the assembly.** Move the tripod head slowly through its range. Check cable slack and ground clearance at the rear of the booms. Measure SWR across the operating band at the common port of the divider. Disconnect the VNA and connect the main feedline.
+1. **Measure all four runs.** Run a cord from each divider output’s mating face along the actual ties on the spreader, mast and boom to the corresponding socket’s mating face. Avoid hinges, latches and spring buttons. Allow for bend radius, plugging in and tripod movement. Use the longest run. The drawing gives a rough centerline route of 707.5 + 753 + (1438.5 − 144.5) = **2754.5 mm** per branch. Use it for stock planning only. Port offsets, bends and connectors change the cut length.
+2. **Fit a sample pair of plugs.** Measure the finished distance between mating faces and subtract the original blank length to find the net length added by both plugs. **Initial cut = longest run − net added length + trim margin.** For example, with a 2860 mm run, 30 mm added by the plugs and 20 mm margin, cut four **2850 mm** blanks from one reel. Substitute your measurements.
+3. **Fit one plug per cable. Leave the other end square-cut and open.** Number the cables 1–4. Calibrate the VNA and keep adapters, reference planes and cable layout unchanged. Sweep and compare open-end S11 phase slopes or round-trip delays. Choose the electrically shortest line that will still cover the longest route after fitting the second plug as your reference. Trim only lagging lines, a little at a time, and remeasure. Replace any line that is too short.
+4. **Fit the remaining plugs and verify.** Use the same plug type and stripping dimensions. Calibrate both ports to the mating faces. Compare unwrapped S21 phase and delay over the operating band. Each line should be **close to 0° relative to the reference at 432 MHz** with similar insertion loss. Matching at one frequency can hide a whole wavelength of difference. Check the sweep.
+
+![Top, an open-end S11 measurement crosses the orange trim section twice. Bottom, S21 traverses the finished cable once.](../images/h_frame/feed-phase-match.png)
+
+**Convert phase difference to excess length.** Rule out whole cycles with a sweep first. At the same frequency, take Δφ as test phase minus reference phase. A negative value means lag. Use the actual phasing cable’s VF in `λg = 299792.458 × VF / f` with f in MHz and λg in millimeters.
+
+| Measurement | Excess length for a lag | Example at 432 MHz, VF = 0.66 |
+|:---|:---|:---|
+| Open S11, round trip | −Δφ × λg / 720° | −8° means about 5.1 mm long |
+| Through S21, one way | −Δφ × λg / 360° | −4° means about 5.1 mm long |
+
+These are two readings of the same error. **Do not add the corrections.** Do not shorten a leading cable. If you must redo a fitted end, allow for the cable consumed by retermination and remeasure. [Keysight on cable phase](https://www.keysight.com/content/dam/keysight/en/doc/gate/application-notes/5992-0604.pdf#page=8) · [Reflection and transmission delays](https://helpfiles.keysight.com/csg/m9485a/tutorials/comparing_the_pna_delay_functions.htm)
+
+5. **Check each complete branch.** If possible, measure from the divider input to the far end of each line with the unused branches terminated in matched 50 Ω loads. If the cables match but the complete paths do not, check the divider and connectors first. Before reconnecting the Yagis, sight towards D12 from the reflectors and check all four center marks are on the left.
+6. **Secure and retest.** Connect and secure all four lines. Move the tripod head slowly, checking slack, tangles and rear boom clearance. Check SWR over the operating band at the divider input. Disconnect the VNA and connect the main feedline.
 
 ### Step 6.4 — Extend the frame to eight Yagis
 
