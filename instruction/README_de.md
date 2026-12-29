@@ -4,7 +4,7 @@
 
 Der teilbare H-Rahmen ist die Standardausführung. Schritte 3 bis 6.3 beschreiben die vier mittleren Yagis einschließlich Speisung. Schritt 6.4 ergänzt die beiden äußeren Spalten für acht Yagis.
 
-[Klappgelenke](#schritt-52-klappgelenke-und-verschlüsse-am-yagi-boom) · [Eine Yagi zusammenlegen](#eine-yagi-zusammenlegen) · [Yagis montieren](#schritt-62-yagis-am-h-rahmen-montieren)
+[Speisebox verdrahten](#speiseboxen-verdrahten) · [Klappgelenke](#schritt-52-klappgelenke-und-verschlüsse-am-yagi-boom) · [Eine Yagi zusammenlegen](#eine-yagi-zusammenlegen) · [Yagis montieren](#schritt-62-yagis-am-h-rahmen-montieren)
 
 [Rahmen montieren](#schritt-61--h-rahmen-für-vier-yagis) · [Viererspeisung](#schritt-63--speisung-der-vier-mittleren-yagis) · [Auf acht erweitern](#schritt-64--erweiterung-auf-acht-yagis) · [Abbau](#schritt-65--abbau-und-transport)
 
@@ -134,21 +134,27 @@ Dieser Abschnitt behandelt die Vorbereitung der Standardkomponenten vor der Endm
 
 ### Schritt 4.1: Koaxiale Speiseleitungen
 
-In jeder Speisebox verbindet eine $3/4\lambda$ lange Koaxialleitung aus SVY-50-3 den Dipol mit der N-Buchse. Diese Leitung dient zugleich als Balun. Fertigen Sie vier Stück an.
+**Es gibt zwei unterschiedliche Leitungslängen.** In jeder Speisebox verbindet ein kurzes Koaxialkabel SVY-50-3 die N-Buchse (Ende A) mit dem Dipol (Ende B). Es ist **drei Viertel einer Wellenlänge im Kabel** lang. Die vier 50-Ω-Phasenleitungen vom Leistungsteiler zu den Boxen werden dagegen nach dem längsten Verlegeweg bemessen und in [Schritt 6.3](#schritt-63--speisung-der-vier-mittleren-yagis) auf gleiche Phase abgeglichen.
 
-1.  **Verkürzungsfaktor (VF) prüfen:** Der VF für SVY-50-3 Koax beträgt ungefähr **0.66**. Für beste Ergebnisse messen Sie den genauen VF Ihres Koaxkabels mit einem VNA.
-2.  **Länge berechnen:** Die Formel lautet: $(\text{Wellenlänge} \times 0.75) \times \text{VF}$.
-    * Beispielrechnung: $(69.4 \text{ cm} \times 0.75) \times 0.66 = \mathbf{34.353 \text{ cm}}$
-3.  **Kabel ablängen.** Gehen Sie vom berechneten Wert aus und lassen Sie an beiden Enden eine Zugabe für die Anschlüsse. Messen Sie mit dem VNA an denselben Bezugspunkten und gleichen Sie die elektrischen Längen der vier Leitungen ab.
-4.  **Ein Ende vorbereiten:** An *einem Ende* jedes der 4 Kabel:
-    * Etwa 1.5 cm Außenmantel abisolieren, um das Schirmgeflecht freizulegen.
-    * Das Geflecht vorsichtig zurückschieben, um das innere Dielektrikum freizulegen.
-    * Etwa 0.5 bis 1 cm Dielektrikum entfernen, um den Innenleiter freizulegen.
-    * Das Geflecht sauber zu einem einzelnen "Pigtail" verdrillen.
-5.  **Kabelschuhe crimpen:**
-    * Einen **RNB-1.25-4** Kupfer-Kabelschuh auf den Innenleiter crimpen.
-    * Einen **RNB-1.25-4** Kupfer-Kabelschuh auf den verdrillten Schirm-Pigtail crimpen.
-    * Danach haben Sie 4 Koaxkabel, jeweils mit einem Ende, das in zwei Kabelschuhen endet.
+Von innen nach außen folgen **ein einzelner Innenleiter, das Dielektrikum, das Schirmgeflecht und der isolierende Außenmantel**. Der obere Anschluss im rechten Bild entsteht durch Verdrillen des Geflechts.
+
+![Kabelquerschnitt, stufenweise abgesetztes Kabel und seitlich verdrilltes Schirmgeflecht](../images/h_frame/feed-coax.png)
+
+#### Die kurze Leitung von Schirmende zu Schirmende messen
+
+1. **Ausgangslänge berechnen.** Die [GTV 70-14m von DG7YBN](https://dg7ybn.de/432MHz/GTV70_14.htm) verwendet drei Viertel der Wellenlänge im Kabel. Setzen Sie den Verkürzungsfaktor VF Ihrer Kabelrolle bei der Betriebsfrequenz ein. Mit f in MHz und L in mm gilt `L = 0,75 × 299792,458 × VF / f`. Bei 432 MHz und VF = 0,66 beträgt eine Wellenlänge im Kabel etwa 458,0 mm. **Drei Viertel entsprechen etwa 343,5 mm** und einer Phasenverzögerung von 270° in einer Richtung.
+2. **Ein Probestück von derselben Rolle abstimmen.** Kalibrieren Sie einen VNA-Port mit Leerlauf, Kurzschluss und Abschlusswiderstand. Legen Sie die Bezugsebene an den nahen Schirmanfang und berücksichtigen Sie die Laufzeit von Adapter und Messaufnahme. Schneiden Sie das ferne Ende gerade ab und lassen Sie es offen. Das Geflecht darf den Innenleiter nicht berühren. Messen Sie beispielsweise von 100 bis 500 MHz. Suchen Sie im Impedanz- oder Smith-Diagramm die Nulldurchgänge des Blindwiderstands bei kleinem Wirkwiderstand. Der erste liegt etwa bei 144 MHz. **Stimmen Sie den zweiten auf 432 MHz ab.** Suchen Sie kein SWR-Minimum.
+3. **Maß auf vier Zuschnitte übertragen.** Liegt der zweite Nulldurchgang unter 432 MHz, ist das Probestück zu lang. Kürzen Sie das offene Ende schrittweise und messen Sie nach. Liegt er höher, nehmen Sie ein längeres Probestück. Zur Abschätzung multiplizieren Sie die Probenlänge mit der gemessenen Frequenz und teilen durch die Zielfrequenz. Bei 350 mm und 424 MHz ergibt das etwa 343,5 mm. Nähern Sie sich diesem Wert in kleinen Schritten.
+
+![Grün markiert die geschirmte Länge. Die orangefarbenen Pfeile zeigen die Zugaben für beide Anschlüsse.](../images/h_frame/feed-length.png)
+
+**Der grüne Pfeil reicht vom Schirmende an der N-Buchse bis zum Abzweig des Geflechts an B.** Setzen Sie ein Reststück passend zur Buchse und zu den Kabelschuhen ab. Messen Sie von den ursprünglichen Schnittflächen bis zu den beiden Bezugspunkten. **Zuschnitt = abgestimmte Schirmlänge + Zugabe A + Zugabe B + Reserve zum Kürzen.** Betragen beide Zugaben zusammen 24 mm, nehmen Sie 367,5 mm plus Reserve. Das Kabel ist verkürzt gezeichnet. Die Abisolierlängen sind in den Zugaben bereits enthalten.
+
+Den VF der Rolle können Sie aus dem zweiten niederohmigen Nulldurchgang abschätzen. Multiplizieren Sie 4 mit der Probenlänge in mm und der gemessenen Frequenz in MHz und teilen Sie durch (3 × 299792,458).
+
+> **Hier nur ablängen und kennzeichnen.** Lassen Sie an allen vier Kabeln beide Enden unversehrt. Beim [Verdrahten der Speiseboxen](#speiseboxen-verdrahten) zuerst die Buchse an A anschließen. Am offenen Ende der Probe fehlt die Zugabe für B. Wenn nur bis zur Anschlussebene der N-Buchse kalibriert werden kann, enthält der Messwert die Verzögerung der Buchse. Dann nur bei unverändertem Aufbau vergleichen.
+
+[Abgleich nach DG7YBN](https://dg7ybn.de/Building/Building.htm) · [Impedanzmessung bei offenem Ende](https://practicalantennas.com/measurements/measuring-feedline/measure-velocity/). Eine 3/4-Wellen-Leitung und eine 1/4-Wellen-Leitung transformieren im Idealfall die Impedanz gleich, unterscheiden sich jedoch in der Übertragungsphase um 180°. Verwenden Sie in allen vier Boxen dieselbe Länge. Im Original sind außerdem eine Masseverbindung an der N-Buchse und ein Ferrit am Speisepunkt vorgesehen. Die Länge allein belegt keine ausreichende Mantelwellensperre im gedruckten Gehäuse.
 
 ---
 
@@ -182,21 +188,110 @@ Die [Dipolskizze von DG7YBN für die GTV 70-14m](https://dg7ybn.de/432MHz/GTV70_
 
 #### Speiseboxen verdrahten
 
-> **Polung beachten.** Zwei Yagis werden aufrecht und zwei um 180° um die Boomachse gedreht montiert. Für die gleichphasige Speisung werden zwei Speiseboxen mit Standardverdrahtung (L) und zwei mit gespiegelter Verdrahtung (R) benötigt. **Nach der Montage sollten die Innenleiter bei allen vier Dipolen auf derselben Seite angeschlossen sein.**
+> **Schließen Sie zuerst die N-Buchse an A an. Isolieren Sie B erst ab, wenn es durch das Gehäuse und die Ferrithülse zurück in den vorderen Deckel geführt ist.** Die Ringkabelschuhe passen weder durch die hintere 5-mm-Bohrung noch durch die obere 5,5-mm-Bohrung.
 
-Richten Sie zum Verdrahten alle vier Boxen mit dem hinteren Deckel zu sich und der Befestigungsschraube nach unten aus. Links und rechts in der Tabelle gelten für den Blick von hinten über den Reflektor in Richtung D12.
+Verwenden Sie pro Speisebox ein Stück Koaxialkabel. **Ende A kommt an die N-Buchse, Ende B an die beiden Dipolhälften.** Der vordere Deckel mit der N-Buchse zeigt zu D12, der hintere zum Reflektor. Schichtdicken, Kabelschlaufe und Kabelschuhe sind schematisch dargestellt.
 
-| Baugruppentyp | Zu bauende Menge | Verdrahtungskonfiguration |
-|:---|:---|:---|
-| **"Standard" (L)** | 2 | **Innenleiter** $\rightarrow$ **linke** DE-Hälfte<br>**Schirm** $\rightarrow$ **rechte** DE-Hälfte |
-| **"Gespiegelt" (R)** | 2 | **Innenleiter** $\rightarrow$ **rechte** DE-Hälfte<br>**Schirm** $\rightarrow$ **linke** DE-Hälfte |
+![Speisebox in Einzelteilen und fertig montiert mit Kabelschlaufe, Ferrithülse und N-Buchse](../images/h_frame/feed-box.png)
 
-1.  **Gewindeeinsätze einbauen.** Jede [Speisebox](../CAD/3d_print/feed_box/README.md#deutsche-german) benötigt zehn Messingeinsätze M3x4x5. Setzen Sie in den T-förmigen Isolator `feed_box_isolator` unten und an beiden Seiten je einen Einsatz ein. In `feed_box_front` kommen drei und in `feed_box_rear` vier Einsätze. Für die vier Boxen benötigen Sie insgesamt **40 Stück**.
-2.  **Befestigungsschraube einsetzen.** Führen Sie die Zylinderkopfschraube M3x40 von oben durch den Isolator. Schrauben Sie sie durch den unteren Gewindeeinsatz und ziehen Sie sie fest. Das unten herausragende Gewinde dient zur Befestigung am Boom.
-3.  **Dipolhälften aufstecken.** Richten Sie den Isolator so aus, dass seine beiden seitlichen Gewindeeinsätze zum vorderen Deckel `feed_box_front` zeigen. Stecken Sie die inneren Rohrenden so auf, dass beide Dipolenden zum hinteren Deckel `feed_box_rear` hin gebogen sind. Richten Sie die Bohrungen aus.
-4.  **Koaxialleitung anschließen.** Ordnen Sie die beiden Kabelschuhe aus Schritt 4.1 nach der Tabelle für L und R zu. Setzen Sie die Kabelschuhe auf der den Einsätzen gegenüberliegenden Seite an. Drehen Sie je eine Linsenkopfschraube M3x8 durch Kabelschuh und Rohrwand in den Einsatz. Führen Sie das freie Kabelende durch die Kabelöffnungen im Gehäuse und schieben Sie die Crimphülse auf. Löten Sie den Innenleiter an den Mittelkontakt der N-Buchse und crimpen Sie das Schirmgeflecht an den Außenleiter.
-5.  **Gehäuse schließen.** Legen Sie die Dipolhälften in die Halbrundnuten von `feed_box_middle` und `feed_box_rear`. Die Schraube ragt nach unten heraus. Setzen Sie den O-Ring ein und richten Sie den Flansch der N-Buchse am vorderen Deckel aus. Halten Sie die Fügeflächen frei von Leitungen. Befestigen Sie Gehäuse und Buchse mit sieben Schrauben M3x24.
-6.  **Prüfen und kennzeichnen.** Prüfen Sie mit dem Multimeter den Durchgang vom Mittelkontakt und vom Buchsengehäuse zur jeweiligen Dipolhälfte. Die beiden Hälften müssen gegeneinander isoliert sein. Beschriften Sie die Box mit **L** oder **R** und markieren Sie die mit dem Innenleiter verbundene Hälfte.
+##### Druckteile und Gewindeeinsätze vorbereiten
+
+1. Prüfen Sie die vier [Druckteile](../CAD/3d_print/feed_box/README.md#deutsche-german). Entfernen Sie Druckreste aus den Durchgangs- und Stufenbohrungen. Prüfen Sie mit einem Kabelrest die obere Bohrung im vorderen Deckel und die Austrittsbohrung im hinteren Deckel. Letztere ist am engsten.
+2. Schmelzen Sie pro Box **zehn Messing-Gewindeeinsätze M3×4×5** ein. In den dunkelblauen vorderen Deckel `feed_box_front` kommen drei, in den orangefarbenen T-Isolator `feed_box_isolator` je einer pro Seite und einer von unten, in den grünen hinteren Deckel `feed_box_rear` vier. Der hellblaue Mittelrahmen `feed_box_middle` erhält keine Einsätze. Nach dem Abkühlen die Gewinde prüfen und überstehenden Kunststoff entfernen.
+
+![Vorderer Deckel mit drei Einsätzen, T-Isolator mit drei Einsätzen und hinterer Deckel mit vier Einsätzen](../images/h_frame/feed-inserts.png)
+
+##### N-Buchse an Ende A anschließen
+
+3. Nehmen Sie das Kabel aus [Schritt 4.1](#schritt-41-koaxiale-speiseleitungen). **Schieben Sie zuerst die Crimphülse der N-Buchse über A** zurück auf den Außenmantel. Isolieren Sie A nach den Maßen für Ihre Buchse ab.
+4. Löten Sie den Innenleiter an den Mittelkontakt. Legen Sie das Geflecht über den Crimpstutzen des Außenleiters, schieben Sie die Hülse vor und verpressen Sie sie. Prüfen Sie, dass keine Litze den Innenleiter berührt. Lassen Sie B unversehrt.
+
+![Erst die Crimphülse aufschieben, dann die N-Buchse anschließen und das Geflecht am Außenleiter verpressen](../images/h_frame/feed-n-socket.png)
+
+##### Ende B durch das Gehäuse und zurück in den vorderen Deckel führen
+
+5. **Vorderer Deckel.** Schieben Sie den O-Ring von B aus bis zum Flansch an A. Führen Sie B von der Flanschseite durch die 12-mm-Bohrung. Die N-Buchse bleibt außen. Schrauben Sie den Flansch noch nicht fest.
+6. **Mittelrahmen.** Richten Sie die großen Bohrungen aufeinander aus. Führen Sie B durch die 12-mm-Bohrung des Rahmens. Die Halbrundnuten zeigen zum hinteren Deckel.
+7. **Hinterer Deckel.** Führen Sie B von der Nutseite in die Stufenbohrung und durch die 5-mm-Öffnung nach hinten hinaus. Alle drei Gehäuseteile müssen auf dem Kabel verschiebbar bleiben.
+
+![Von der N-Buchse rechts durch beide Deckel und den Mittelrahmen. Die Schnitte zeigen den Kabelaufbau und die hintere Austrittsbohrung.](../images/h_frame/feed-through.png)
+
+8. **Ferrithülse.** Legen Sie B außen in einer Schlaufe nach oben. Führen Sie das Kabel mit unversehrtem Mantel einmal durch die [Ferrithülse Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/). Die Hülse bleibt außerhalb der Box. Sie hat einen Nenninnendurchmesser von 6,35 mm, einen Außendurchmesser von 14,3 mm und eine Länge von 28,6 mm.
+9. **Obere Bohrung.** Führen Sie B erneut durch den vorderen Deckel, diesmal von oben durch die 5,5-mm-Bohrung. Ziehen Sie B an der Innenseite aus der rechteckigen Aussparung. Lassen Sie genug Länge zum Abisolieren und Crimpen. In der Detailansicht rechts ist die äußere Schlaufe weggelassen.
+
+![Links der gesamte Kabelweg über die äußere Schlaufe und die Ferrithülse zurück in den vorderen Deckel, rechts die Aussparung für die Anschlüsse](../images/h_frame/feed-return.png)
+
+> **Vor dem Crimpen den Kabelweg prüfen.** N-Buchse → O-Ring → vorderer Deckel → Mittelrahmen → hintere Austrittsbohrung → äußere Schlaufe → Ferrithülse → obere Bohrung → Anschlussraum. Wenn ein Teil fehlt, ziehen Sie B zurück und fädeln Sie es neu ein.
+
+##### Ende B abisolieren und beide Ringkabelschuhe crimpen
+
+10. Entfernen Sie nur etwa **15 mm Außenmantel**. Legen Sie das Geflecht rundum frei und lassen Sie das weiße Dielektrikum darunter unversehrt.
+11. Lösen Sie das Geflecht vom Dielektrikum, führen Sie es seitlich heraus und verdrillen Sie es zu einem Strang. Entfernen Sie dann am Ende des Innenleiters je nach Tiefe der Crimphülse etwa **5 bis 10 mm** Dielektrikum. Lassen Sie die Isolierung an der Verzweigung stehen.
+12. Crimpen Sie je einen **Ringkabelschuh RNB-1.25-4** auf den Innenleiter und das verdrillte Geflecht. Prüfen Sie beide Verbindungen durch leichten Zug und legen Sie abstehende Litzen an.
+
+![Außenmantel entfernen, Geflecht seitlich verdrillen, Spitze des Innenleiters abisolieren und beide Kabelschuhe einzeln crimpen](../images/h_frame/feed-lugs.png)
+
+##### T-Isolator, Dipolhälften und Mittelrahmen montieren
+
+13. Stecken Sie eine Zylinderkopfschraube M3×40 von oben durch die Vertiefung im T-Isolator und ziehen Sie sie im unteren Einsatz fest. Das Gewinde ragt nach unten. **Beide seitlichen Einsätze zeigen zum hinteren Deckel.** Die Detailansicht zeigt nur die geraden inneren Rohrenden.
+
+![Schraube von oben und Dipolhälften von beiden Seiten einsetzen. Die beiden Gewindeeinsätze sind von hinten sichtbar.](../images/h_frame/feed-arms.png)
+
+14. **Beide Spitzen zeigen zum hinteren Deckel und damit zum Reflektor, weg von der N-Buchse.** Stecken Sie die kurzen geraden Enden auf die Sechskantzapfen und richten Sie die Bohrungen aus. Zwischen den inneren Stirnflächen bleiben **8 mm** frei. In der Draufsicht liegt der dunkelblaue vordere Deckel mit Buchse oben, der grüne hintere Deckel unten. Beide Spitzenmitten liegen **16,5 mm** hinter der Achse der geraden Innenstücke. Die Biegerichtung ist bei L und R gleich.
+
+![Schritt 14 in Draufsicht. Grün weist zur N-Buchse und zu D12. Beide orangefarbenen Pfeile zeigen 16,5 mm hinter die gestrichelte Bezugslinie zum Reflektor.](../images/h_frame/feed-sweep.png)
+
+**Vor dem Festschrauben beide Spitzen prüfen.** Die graue Strichlinie verlängert die geraden Innenstücke. Beide Hälften müssen in einer Ebene liegen, beide Spitzen auf der Seite der orangefarbenen Pfeile. Zeigt eine Spitze nach vorne, drehen Sie diese Hälfte um 180° um die Achse des geraden Endes und richten die Löcher neu aus. Bei 8,10 mm über Eck und 8,00 mm Rohrinnendurchmesser beträgt das radiale Übermaß etwa 0,05 mm. Die Rohre nicht mit den Schrauben in Position ziehen.
+
+15. Legen Sie die Dipolhälften in die Halbrundnuten des Mittelrahmens. Zentrieren Sie den Isolator und legen Sie die mittlere Schraube in die untere Halbnut. In jedem Fenster vorne muss eine Rohrbohrung sichtbar sein. **Der hintere Deckel bleibt lose auf dem Kabel.**
+
+![Dipol von hinten in den Rahmen einlegen. Rechts sind die Einsätze und Schraubenenden nach der Befestigung zu sehen.](../images/h_frame/feed-cradle.png)
+
+##### Vor dem Umdrehen die Seite des Innenleiters markieren
+
+16. **Blick von hinten, Befestigungsschraube nach unten.** Legen Sie alle vier Boxen so aus. Fertigen Sie zwei L- und zwei R-Boxen. **Ein orangeroter Streifen kennzeichnet den Innenleiter, zwei blaue Streifen das Schirmgeflecht.** Beim Umdrehen zur Buchsenseite vertauschen sich links und rechts. Halten Sie sich an die Markierungen.
+
+| Box | Von hinten | Buchsenseite | Einbau |
+|:---|:---|:---|:---|
+| L (Standard) | Innenleiter links, Geflecht rechts | Geflecht links, Innenleiter rechts | Obere Reihe, aufrecht |
+| R (gespiegelt) | Geflecht links, Innenleiter rechts | Innenleiter links, Geflecht rechts | Untere Reihe, 180° um die Boomachse gedreht |
+
+![Rückansicht. Die L-Box oben bleibt aufrecht, die R-Box unten dreht sich mit dem Boom um 180°. Rechts liegt der Einzelstreifen jeweils links.](../images/h_frame/feed-polarity.png)
+
+> **Vertauschte Anschlüsse an einem Dipol kehren dessen Phase um 180° um.** Links sehen Sie die Markierungen auf der Werkbank, rechts nach dem Einbau vom Reflektor in Richtung D12. Bei allen vier Yagis muss **der Innenleiter links und das Geflecht rechts** liegen. Wären auch die unteren Boxen wie L verdrahtet, arbeiteten die Reihen nach dem Drehen gegenphasig. Gleich starke Felder würden sich in Hauptstrahlrichtung auslöschen, auch bei gutem SWR. Korrigieren Sie zuerst die Verdrahtung, bevor Sie Phasenleitungen kürzen. [Gleichphasige Speisung](https://dg7ybn.de/Phasing/Phasing.htm)
+
+##### Kabelschuhe durch die vorderen Fenster befestigen
+
+17. Schieben Sie den vorderen Deckel beiseite. Legen Sie den Kabelschuh des Innenleiters von der Buchsenseite an die markierte Dipolhälfte. Führen Sie eine Linsenkopfschraube M3×8 durch den Kabelschuh, die vordere Rohrwand und die kleine Bohrung im Isolator. Schrauben Sie sie in den hinteren Gewindeeinsatz.
+18. Befestigen Sie den Kabelschuh des Geflechts mit der zweiten Schraube M3×8 an der anderen Hälfte. Richten Sie beide Crimphülsen zur Mitte des Anschlussraums aus. Weder die Kabelschuhe noch einzelne Litzen dürfen den gegenüberliegenden Anschluss oder die mittlere Schraube berühren.
+
+![Links Einbaurichtung der Kabelschuhe und Schrauben, rechts die Anschlüsse einer L-Box von der Buchsenseite](../images/h_frame/feed-terminals.png)
+
+**Blick von der N-Buchse, links die L-Box und rechts die R-Box.** Die orangefarbenen Pfeile zeigen den Anschluss des weiß isolierten Innenleiters, die blauen den des verdrillten Geflechts. Prüfen Sie die Markierungen vor dem Schließen mit dem Multimeter.
+
+![Von der Buchsenseite liegt der Innenleiter bei L rechts und bei R links. Das Geflecht liegt jeweils gegenüber.](../images/h_frame/feed-lr.png)
+
+Die Schnittzeichnung zeigt den vorderen Deckel unten und den hinteren oben. Zwischen dem Rohr mit 10 mm Durchmesser und der hinteren Nut mit 10,2 mm Durchmesser bleiben radial nur 0,1 mm. Beide Kabelschuhe und Schraubenköpfe gehören in die vorderen Fenster.
+
+![Schnitt durch die Anschlüsse mit den Schraubenköpfen vorne und den Gewindeeinsätzen hinten](../images/h_frame/feed-section.png)
+
+##### Gehäuse schließen und Anschlüsse prüfen
+
+19. Ziehen Sie überschüssiges Kabel vorsichtig durch die obere Bohrung zurück. Legen Sie die Anschlüsse in die rechteckige Aussparung. Setzen Sie die langen Nuten des hinteren Deckels auf die Rohre. Die mittlere Schraube ragt unten durch die geteilte Bohrung. Drücken Sie die Deckel von Hand zusammen, ohne Leitungen einzuklemmen.
+20. **Drei Schrauben von hinten.** Führen Sie drei Schrauben M3×24 durch den hinteren Deckel und den Mittelrahmen in die vorderen Gewindeeinsätze. Drehen Sie sie zunächst nur so weit ein, dass sich der Flansch noch ausrichten lässt.
+21. **Vier Schrauben durch den Flansch.** Legen Sie den O-Ring vollständig in die Nut des vorderen Deckels. Setzen Sie die N-Buchse an und führen Sie vier Schrauben M3×24 durch Flansch, vorderen Deckel und Mittelrahmen in die hinteren Gewindeeinsätze.
+
+![Drei Schrauben von hinten und vier von vorne durch den Flansch, O-Ring zwischen Flansch und vorderem Deckel](../images/h_frame/feed-closure.png)
+
+22. Ziehen Sie die vier Flanschschrauben schrittweise über Kreuz an, dann die drei hinteren Schrauben. Die Flanschdicke beeinflusst die Einschraubtiefe. Prüfen Sie, dass keine Schraube am Bohrungsgrund ansteht und alle Fugen schließen.
+
+![Schraubenköpfe an beiden Seiten, zur besseren Sicht ohne Kabelschlaufe und Ferrithülse](../images/h_frame/feed-screws.png)
+
+23. Schieben Sie die Ferrithülse außen bis an die obere Bohrung und richten Sie die Kabelschlaufe aus. Trennen Sie die externe Speiseleitung. Prüfen Sie mit dem Multimeter **den Durchgang vom Mittelkontakt zur markierten Dipolhälfte und vom Buchsengehäuse zur anderen Hälfte sowie die Isolation zwischen den Dipolhälften**. Kennzeichnen Sie die Box mit L oder R und lassen Sie die Markierung am Innenleiteranschluss stehen.
+
+![Seiten-, Rück- und Vorderansicht der fertigen Box mit Ferrithülse, Kabelschlaufe und N-Buchse](../images/h_frame/feed-finished.png)
+
+Führen Sie nach der Boom-Montage die Punkte 24 und 25 in [Schritt 5.3](#speisebox-montieren-und-polung-prüfen) aus.
 
 ---
 
@@ -270,9 +365,18 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 
 1.  **Halterung aufsetzen.** Setzen Sie `element_mount` mit der Betriebsnut quer zum Boom auf. Legen Sie das zugehörige Element in die Nut und richten Sie seine mittlere Bohrung auf die Halterung und die Ø3,3mm-Bohrung im Boom aus.
 2.  **Element befestigen.** Stecken Sie die Teilgewindeschraube M3x40 von der Elementseite durch und drehen Sie die Flügelmutter auf der gegenüberliegenden Seite auf. Montieren Sie so alle 52 parasitären Elemente.
-3.  **Speisebox befestigen.** Setzen Sie die Speisebox so auf den Boom, dass die N-Buchse in Richtung D12 zeigt und beide Dipolhälften zum Reflektor hin gebogen sind. Stecken Sie die Befestigungsschraube durch die Bohrung bei **144,5mm** und ziehen Sie die Flügelmutter an. Die Mittelpunkte der äußeren Stirnflächen liegen in Längsrichtung des Booms **128mm** vom hinteren Ende entfernt (144,5 − 16,5).
 
-![N-Buchse nach vorne, Innenleitermarkierung von hinten in beiden Reihen links](../images/h_frame/feed-orientation.png)
+#### Speisebox montieren und Polung prüfen
+
+Die folgenden Punkte schließen an Punkt 23 im Abschnitt [Speiseboxen verdrahten](#speiseboxen-verdrahten) an.
+
+24. Setzen Sie die Speisebox mit der unteren Nut auf den Boom. Die N-Buchse zeigt zu D12, beide Dipolenden sind zum Reflektor gebogen. Führen Sie die mittlere Schraube durch die Bohrung **144,5 mm** vom hinteren Boomende und sichern Sie sie mit einer M3-Flügelmutter. Die Spitzen sind um 16,5 mm nach hinten versetzt. Die Mittelpunkte der Stirnflächen liegen daher **128 mm** vom hinteren Boomende entfernt (144,5 − 16,5).
+
+![Befestigungsschraube durch den Boom und Flügelmutter auf der Gegenseite](../images/h_frame/feed-mount.png)
+
+25. Montieren Sie die L-Boxen oben aufrecht. Drehen Sie die R-Boxen für die untere Reihe um 180° um die Boomachse. Vom Reflektor in Richtung D12 gesehen muss **jede Markierung des Innenleiters links vom jeweiligen Boom** liegen. Links zeigt der grüne Pfeil zu D12, die orangefarbenen Pfeile zeigen zum Reflektor. Rechts kennzeichnet das orangerote Band die Dipolhälfte am Innenleiter und das blaue Band die am Schirmgeflecht.
+
+![Beide Dipolenden sind zum Reflektor gebogen. Von hinten sind die Markierungen in beiden Reihen links.](../images/h_frame/feed-orientation.png)
 
 #### Eine Yagi zusammenlegen
 
@@ -363,14 +467,30 @@ Den Leistungsteiler parallel zu den Booms auf die beiden Auflagen des [Mittelhal
 
 ![Teiler in beide Clips einsetzen und Gehäuse bis zum Anschlag schieben](../images/h_frame/divider-clips.png)
 
-Für einen gleichphasigen Vierfach-Leistungsteiler mit gleicher Leistungsverteilung benötigen Sie vier [Phasenleitungen](https://dg7ybn.de/Phasing/Phasing.htm) gleicher elektrischer Länge. Die kurzen Koaxialleitungen aus Schritt 4.1 gehören zu den Speiseboxen.
+#### Vier Phasenleitungen ablängen und abgleichen
 
-![Rückansicht der vier Phasenkabel mit den vier Ausgängen in X-Anordnung](../images/h_frame/four-way.png)
+**Bei einem gleichphasigen Vierfachteiler mit gleicher Leistungsverteilung und 50-Ω-Ausgängen brauchen Sie vier 50-Ω-Leitungen gleicher elektrischer Länge.** Die gemeinsame Länge richtet sich nach dem längsten Verlegeweg. Weder ein Vielfaches einer halben Wellenlänge noch ein ungerades Vielfaches einer Viertelwellenlänge ist vorgeschrieben. Die 343,5 mm in [Schritt 4.1](#schritt-41-koaxiale-speiseleitungen) gelten nur für das Beispiel in der Box. Dient eine Leitung selbst als Impedanztransformator, gelten die Maße des jeweiligen Netzwerks. [DG7YBN zur Speisung von Arrays](https://dg7ybn.de/Phasing/Phasing.htm)
 
-1.  **Leitungen anfertigen.** Messen Sie den längsten Verlegeweg vom Leistungsteiler zur Speisebox. Lassen Sie Spiel für die Stecker und die Bewegung des Stativkopfs. Verwenden Sie für alle vier Leitungen Kabel von derselben Rolle und die gleichen Steckertypen.
-2.  **Phase vergleichen.** Messen Sie mit einem Zweitor-VNA bei unveränderter Kalibrierung die Phase von S21 bei 432MHz. Nehmen Sie eine Leitung als Referenz. Die Phasendifferenz der übrigen drei zu dieser Leitung sollte jeweils nahe 0° liegen.
-3.  **Kabel anschließen.** Schließen Sie jede Phasenleitung an die N-Buchse der jeweiligen Speisebox an. Führen Sie die Leitung am Boom entlang nach vorn zum H-Rahmen und von dort am Rahmen entlang zu einem eigenen Abgang des Leistungsteilers. Befestigen Sie die Leitungen so, dass Scharniere, Verschlüsse und Druckknöpfe frei bleiben.
-4.  **Aufbau prüfen.** Bewegen Sie den Stativkopf langsam über den vorgesehenen Schwenkbereich. Prüfen Sie die Bewegungsfreiheit der Kabel und die Bodenfreiheit der hinteren Boomenden. Messen Sie am gemeinsamen Anschluss des Leistungsteilers das Stehwellenverhältnis im Betriebsbereich. Trennen Sie den VNA und schließen Sie die Hauptspeiseleitung an.
+![Rückansicht der vier Phasenleitungen und der X-förmig angeordneten Ausgänge](../images/h_frame/four-way.png)
+
+1. **Alle vier Wege messen.** Legen Sie eine Schnur von der Anschlussebene jedes Teilerausgangs entlang der Befestigungspunkte an Traverse, Mast und Boom bis zur Anschlussebene der jeweiligen N-Buchse. Halten Sie Scharniere, Verschlüsse und Druckknöpfe frei. Berücksichtigen Sie Biegeradien, Steckvorgang und Schwenkbewegung. Wählen Sie den längsten Weg. Entlang der Achsen der Zeichnung ergeben sich etwa 707,5 + 753 + (1438,5 − 144,5) = **2754,5 mm** pro Leitung. Das ist nur eine Mengenabschätzung ohne Anschlussversatz, Bögen und Stecker.
+2. **Ein Steckerpaar zur Probe montieren.** Messen Sie den Abstand der beiden Steckerebenen am fertigen Muster und ziehen Sie die ursprüngliche Zuschnittlänge ab. Das ergibt den Längenzuwachs durch beide Stecker. **Zuschnitt = längster Weg − Längenzuwachs + Reserve zum Abgleich.** Bei 2860 mm Weg, 30 mm Zuwachs und 20 mm Reserve schneiden Sie vier Stücke von je **2850 mm** von derselben Rolle ab. Setzen Sie Ihre eigenen Maße ein.
+3. **Je einen Stecker montieren, das andere Ende gerade abschneiden und offen lassen.** Nummerieren Sie die Kabel von 1 bis 4. Kalibrieren Sie den VNA und lassen Sie Adapter, Bezugsebenen und Kabelführung unverändert. Vergleichen Sie beim Frequenzdurchlauf die Steigungen der S11-Phasen oder die Hin- und Rücklaufzeiten. Nehmen Sie die elektrisch kürzeste Leitung, die auch nach Montage des zweiten Steckers für den längsten Weg reicht, als Referenz. Kürzen Sie nur nacheilende Leitungen in kleinen Schritten und messen Sie nach. Zu kurze Leitungen ersetzen.
+4. **Zweite Stecker montieren und prüfen.** Verwenden Sie gleiche Stecker und Abisoliermaße. Kalibrieren Sie beide Ports bis zu den Steckerebenen. Vergleichen Sie die entfalteten S21-Phasen und Laufzeiten über das Arbeitsband. Die Phasendifferenz zur Referenz sollte **bei 432 MHz nahe 0°** liegen, die Einfügedämpfung ähnlich sein. Ein einzelner Messpunkt kann einen Unterschied von einer ganzen Wellenlänge verdecken.
+
+![Oben durchläuft das Signal bei offenem Ende den orangefarbenen Abschnitt bei S11 zweimal. Unten misst S21 die einfache Strecke.](../images/h_frame/feed-phase-match.png)
+
+**Phasendifferenz in Überlänge umrechnen.** Schließen Sie zuerst ganze Perioden durch einen Frequenzdurchlauf aus. Bilden Sie bei gleicher Frequenz Δφ = Phase des Prüflings − Phase der Referenz. Ein negativer Wert bedeutet Nacheilen. Verwenden Sie den VF der Phasenleitung in `λg = 299792,458 × VF / f` mit f in MHz und λg in mm.
+
+| Messung | Überlänge bei Nacheilen | Beispiel bei 432 MHz und VF = 0,66 |
+|:---|:---|:---|
+| S11 bei offenem Ende, Hin- und Rückweg | −Δφ × λg / 720° | −8° ergeben etwa 5,1 mm |
+| S21 im Durchgang, einfacher Weg | −Δφ × λg / 360° | −4° ergeben etwa 5,1 mm |
+
+Beide Zeilen beschreiben denselben Fehler. **Die Korrekturen nicht addieren.** Kürzen Sie keine voreilende Leitung. Beim Ersetzen eines Steckers die dafür verbrauchte Kabellänge berücksichtigen und erneut messen. [Kabelphase bei Keysight](https://www.keysight.com/content/dam/keysight/en/doc/gate/application-notes/5992-0604.pdf#page=8) · [Laufzeit bei Reflexion und Transmission](https://helpfiles.keysight.com/csg/m9485a/tutorials/comparing_the_pna_delay_functions.htm)
+
+5. **Jeden Zweig prüfen.** Messen Sie möglichst vom gemeinsamen Eingang bis zum Ende jeder Phasenleitung. Schließen Sie die übrigen Zweige mit 50 Ω ab. Stimmen die Kabel einzeln überein, die Zweige aber nicht, prüfen Sie zuerst Teiler und Anschlüsse. Blicken Sie vor dem Anschließen der Antennen vom Reflektor zu D12. Alle vier Innenleitermarkierungen müssen links liegen.
+6. **Befestigen und nachmessen.** Schließen Sie alle vier Leitungen an und befestigen Sie sie. Bewegen Sie den Stativkopf langsam und prüfen Sie Kabelführung, Zugfreiheit und Bodenabstand der hinteren Boomenden. Messen Sie das SWR über das Betriebsband am Teilereingang. Trennen Sie den VNA und schließen Sie die Hauptspeiseleitung an.
 
 ### Schritt 6.4 – Erweiterung auf acht Yagis
 

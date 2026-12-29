@@ -178,7 +178,7 @@
 
 除电气设计外，本项目还对原始设计进行了重大的*机械结构*修改，以优化其便携性和快速组装能力。这些优化包括：
 * [主梁两处铰链和双簧搭扣的装配顺序](./instruction/README_zh.md#步骤-52八木主梁装配铰链与锁扣)。
-* 新的馈电盒设计。
+* [馈电盒穿线与压接顺序](./instruction/README_zh.md#馈电盒接线)。先接 N 型座，另一端穿完外壳和磁管再压接。
 * 一套专门的振子安装系统 (见下文)。
 
 #### 振子安装扣 (The `element_mount` 零件)
@@ -213,11 +213,12 @@
 |            | 杯头内六角螺栓 M3x40                   | 4  |
 |            | 滚花铜螺母 M3x4x5                    | 40 |
 |            | 杯头内六角螺栓 M3x24                   | 28 |
-|            | 铜鼻子RNB-1.25-4                   | 16 |
+|            | RNB-1.25-4 铜环形端子（每盒 2 只） · [穿线与压接](./instruction/README_zh.md#馈电盒接线) | 8  |
 |            | Ø8mm 铝管，壁厚 1mm（[反射器和引向器](CAD/aluminum_pipe/README.md#模块-5-反射器和引向器)）        | 52 |
 |            | Ø10mm 铝管，壁厚 1mm（[激励振子半臂](CAD/aluminum_pipe/driven_element_arm.step)）         | 8  |
 |            | SVY-50-3 同轴线（每盒一段）        | 4  |
-|            | N 型法兰座及防水 O 形圈            | 4  |
+|            | N 型法兰座、压接套管及防水 O 形圈（每盒 1 套） | 4  |
+|            | [Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/) 穿心磁管（每盒 1 只） · [采购参考](https://item.taobao.com/item.htm?id=555062849668) | 4  |
 |            |                                 |    |
 | 八木折叠机构     | 双弹簧扣锁 小号无锁孔                     | 8  |
 |            | 锁扣勾 A320B-0-2                   | 8  |

@@ -178,7 +178,7 @@ Eine detaillierte Erklärung zur Boom-Korrektur-Methodik finden Sie auf [DG7YBNs
 
 Zusätzlich zum elektrischen Design führt dieses Projekt signifikante *mechanische* Modifikationen am ursprünglichen Design ein, um es für Tragbarkeit und schnelle Montage zu optimieren. Zu diesen Optimierungen gehören:
 * [Die beiden Klappgelenke und die Spannverschlüsse am Boom montieren](./instruction/README_de.md#schritt-52-klappgelenke-und-verschlüsse-am-yagi-boom).
-* Ein neues Feedbox-Design.
+* [Speisebox verdrahten](./instruction/README_de.md#speiseboxen-verdrahten). Zuerst die N-Buchse anschließen. Das andere Ende durch Gehäuse und Ferrithülse führen, erst dann die Ringkabelschuhe crimpen.
 * Ein spezielles Element-Befestigungssystem (siehe unten).
 
 #### Elementhalterung (Das `element_mount`-Teil)
@@ -213,11 +213,12 @@ Für zwei 5-mm-Spalte beide Passkappen der Tabelle in der Probeausführung `_5mm
 | | Zylinderkopfschraube M3x40 | 4 |
 | | Rändelmutter Messing (Einschmelzmutter) M3x4x5 | 40 |
 | | Zylinderkopfschraube M3x24 | 28 |
-| | Kupfer-Kabelschuh RNB-1.25-4 | 16 |
+| | Kupfer-Ringkabelschuh RNB-1.25-4, zwei je Speisebox · [Verdrahtung](./instruction/README_de.md#speiseboxen-verdrahten) | 8 |
 | | Aluminiumrohr Ø8mm, Wandstärke 1mm ([Reflektoren und Direktoren](CAD/aluminum_pipe/README.md#modul-5--reflektor-und-direktoren)) | 52 |
 | | Aluminiumrohr Ø10mm, Wandstärke 1mm ([Dipolhälften](CAD/aluminum_pipe/driven_element_arm.step)) | 8 |
 | | Koaxialleitung SVY-50-3, ein Stück je Speisebox | 4 |
-| | N-Flanschbuchse mit O-Ring | 4 |
+| | N-Flanschbuchse mit Crimphülse und O-Ring, ein Satz je Speisebox | 4 |
+| | [Fair-Rite 2631540002](https://fair-rite.com/product/round-cable-emi-suppression-cores-2631540002/) Ferrithülse, eine je Speisebox | 4 |
 | | | |
 | Yagi-Boom-Klappmechanismus | Kleiner Doppelfeder-Kippverschluss (ohne Schlossloch) | 8 |
 | | Verschluss-Gegenhaken A320B-0-2 | 8 |
