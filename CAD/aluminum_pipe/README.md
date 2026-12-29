@@ -85,7 +85,7 @@ This part serves as a shim or sleeve to ensure a tight fit between the booms and
 
 | Part File (STEP)   | Material                | Qty (per Array) | Description & Machining Notes                                                                                                                                                                                                                                                                         |
 |:-------------------|:------------------------|:----------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | One file represents one half. Cut four 25 mm blanks and split each along its length. Finish to the U-profile and Ø5.2 mm hole in the model. Two halves per T-connector. Make eight more halves for eight Yagis. |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | One file represents one half. Cut four 25 mm blanks and split each along its length. Finish to the U-profile and Ø5.2 mm hole in the model. Two halves per T-connector. Make eight more halves for eight Yagis. Use two M5×8 blind rivets, one on each side through the plate, half-sleeve and adjacent boom wall. [Drilling and riveting](../../instruction/README.md#step-62-mounting-the-yagis-on-the-h-frame) |
 
 ---
 #### Module 4 — Driven element arms (4 pairs)
@@ -205,7 +205,7 @@ The models share the boom coordinate system. Each tube runs along X, with its ce
 
 | 零件文件 (STEP)        | 材料             | 阵列所需数量 | 描述与加工说明                                                                                                                                                    |
 |:-------------------|:---------------|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | 文件为一片。取四段 25 mm 长的方管，每段纵向剖成两片，按图修成 U 形并加工 Ø5.2 mm 孔。每个 T 形接头用两片。扩至八阵列另做八片。 |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | 文件为一片。取四段 25 mm 长的方管，每段纵向剖成两片，按图修成 U 形并加工 Ø5.2 mm 孔。每个 T 形接头用两片。扩至八阵列另做八片。 两颗 M5×8 抽芯铆钉分装在两侧，各穿过夹板、半衬套及本侧主梁管壁。[配钻和铆接图](../../instruction/README_zh.md#步骤-62将八木天线安装到-h-型框架) |
 
 ---
 #### 模块 4　激励振子半臂（共 4 对）
@@ -325,7 +325,7 @@ Dieses Teil dient als Distanzstück oder Hülse, um einen festen Sitz zwischen d
 
 | Bauteildatei (STEP) | Material                 | Menge (pro Array) | Beschreibung & Bearbeitungshinweise                                                                                                                                                                                                                                                            |
 |:--------------------|:-------------------------|:------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | Die Datei zeigt eine Schale. Vier 25 mm lange Stücke längs teilen. U-Profil und Bohrung Ø5,2 mm nach Modell fertigen. Zwei Schalen je T-Verbinder. Für acht Yagis acht weitere Schalen anfertigen. |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | Die Datei zeigt eine Schale. Vier 25 mm lange Stücke längs teilen. U-Profil und Bohrung Ø5,2 mm nach Modell fertigen. Zwei Schalen je T-Verbinder. Für acht Yagis acht weitere Schalen anfertigen. Von jeder Seite einen Blindniet M5×8 durch Platte, Halbschale und die anliegende Boomwand setzen. [Bohren und Vernieten](../../instruction/README_de.md#schritt-62-yagis-am-h-rahmen-montieren) |
 
 ---
 #### Modul 4 — Dipolhälften (4 Paare)
@@ -445,7 +445,7 @@ Die Modelle verwenden das Koordinatensystem des Booms. Die Rohre verlaufen paral
 
 | パーツファイル (STEP)     | 材質               | アレイあたりの数量 | 説明と加工ノート                                                                                                                                                                   |
 |:-------------------|:-----------------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | 図面は片側1枚分です。長さ25 mmの角パイプ4個を縦に二分し、図面のU形に仕上げØ5.2 mmの穴を開けます。T字継手1個に2枚使います。8基にはさらに8枚追加します。 |
+| [boom_sleeve.step](./boom_sleeve.step) | 25×25×2.5 mm | 8 | 図面は片側1枚分です。長さ25 mmの角パイプ4個を縦に二分し、図面のU形に仕上げØ5.2 mmの穴を開けます。T字継手1個に2枚使います。8基にはさらに8枚追加します。 左右からM5×8ブラインドリベットを各1本、側板、半割スリーブ、同じ側のブームの管壁に通します。[穴あけとリベット留め](../../instruction/README_ja.md#ステップ-62-八木アンテナをhフレームに取り付ける) |
 
 ---
 #### モジュール 4　給電素子のアーム（4組）

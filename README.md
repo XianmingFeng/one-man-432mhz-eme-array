@@ -177,7 +177,7 @@ For a detailed explanation of the Boom Correction methodology, please visit [DG7
 #### Mechanical Optimizations
 
 In addition to the electrical design, this project introduces significant *mechanical* modifications to the original design to optimize it for portability and rapid assembly. These optimizations include:
-* Redesigned boom segments and folding hinges.
+* [Fit the two pairs of boom hinges and the spring latches](./instruction/README.md#step-52-yagi-boom-assembly-hinges--latches).
 * A new feedbox design.
 * A specialized element mounting system (see below).
 
@@ -188,7 +188,7 @@ A key feature of this design is the 3D-printed element mount (`element_mount.ste
 ![Bolt through element, mount and boom, wing nut underneath](./images/h_frame/element-mount.png)
 
 * **Dual-Slot Design:** The part features two slots. One slot holds the element perpendicular to the boom for operation. A second slot, at a near-perpendicular angle, is used to hold the element in its folded (stowed) position.
-* **Interference-Free Storage:** The "storage" slot is intentionally offset by a small angle (the `parking_angle`). This ensures that when folded, the elements do not lie perfectly parallel to the boom, preventing them from interfering with adjacent elements or the mounting bolt heads.
+* **Folding for transport.** The storage groove runs at a slight angle (`parking_angle`) to the boom. When [folding one Yagi](./instruction/README.md#packing-one-yagi), check the reflector, D1 and D2 for contact with adjacent elements, clips and bolt heads.
 * **General-Purpose Parametric Design:** This element mount is a universal, general-purpose design, suitable for many Yagi projects using square booms and round elements. It has been released as its own **parametric OpenSCAD project**.
 
 For full details, parameters (to adapt it for your own boom size, element diameter, storage angle, etc.), and `.scad` files, please see the dedicated project repository:
@@ -197,6 +197,8 @@ For full details, parameters (to adapt it for your own boom size, element diamet
 ## Bill of Materials (BOM)
 
 The first table covers four Yagis and their T-connectors. To extend to eight, make a second set of the same parts. The H-frame table below counts the shared parts separately.
+
+For the two 5 mm boom joints, select the `_5mm` trial versions of both caps listed below. The original pair measures 6.8 mm across the shoulders.
 
 | Category                      | Part                                                 | Qty |
 |:------------------------------|:-----------------------------------------------------|:----|

@@ -4,6 +4,8 @@
 
 The modular H-frame is the default. Steps 3–6.3 build and feed the four inner Yagis. Step 6.4 adds the two outer columns for eight.
 
+[Boom joints](#step-52-yagi-boom-assembly-hinges--latches) · [Folding one Yagi](#packing-one-yagi) · [Mounting the Yagis](#step-62-mounting-the-yagis-on-the-h-frame)
+
 [H-frame assembly](#step-61--the-four-yagi-h-frame) · [Four-way feed](#step-63--feed-the-four-inner-yagis) · [Expand to eight](#step-64--extend-the-frame-to-eight-yagis) · [Packing](#step-65--packing)
 
 [Tube dimensions](../CAD/aluminum_pipe/README.md#modular-h-frame-for-four-or-eight-yagis) · [Jig setup](../CAD/3d_print/drilling_jig/README.md#modular-spreader) · [Assembly models](../CAD/assembly/README.md#english) · [Original 1450 mm frame and jigs](./legacy-h-frame/README.md)
@@ -208,14 +210,49 @@ The reflector is at the rear and D12 at the front. Each boom consists of three s
 | `yagi_boom_middle.step` | 895mm | 13.5mm | 10mm |
 | `yagi_boom_front.step` | 997.5mm | 13.5mm | — |
 
-For the 5 mm gap shown in this assembly, use the optional pair. The parts with the `_5mm` suffix have 2.5 mm shoulders. The original parts have 3.4 mm shoulders, totaling 6.8 mm. Keep the pairs separate and check both joints before riveting.
+**Rivet the hinges, latch and catch first. Insert the printed end caps afterwards.** The pivot axes of the two joints belong on opposite sides of the boom so that all three sections can fold side by side.
 
-![Male and female caps entering the matching tubes and a section through the joint](../images/h_frame/boom-joint.png)
+#### Lay out the boom sections
 
-1.  **Line up the sections.** Lay them end to end with the element holes facing up. The 13.5mm pitch end of the middle section meets the rear section. Its 10mm pitch end meets the front section.
-2.  **Fit the end caps.** Use one pair of [locating caps](../CAD/3d_print/boom_hinge/README.md#english) per joint. Insert the shank of `front` into the tube end facing forward and `rear` into the facing end of the next tube. The part that fits inside the tube is an 18x18mm square shank, 6mm long. The projection seats in the recess when the boom is straight.
-3.  **Trial-fit the hardware.** With the boom straight, measure **5mm between the cut aluminum faces** at each joint and **2900mm** overall. Fit two 20mm gooseneck hinges, one small double-spring latch and one A320B-0-2 catch per joint. Match the hole patterns and hold the hardware temporarily. Check that the sections fold together and line up when fully extended and latched.
-4.  **Rivet the joints.** With the latches closed, measure both gaps with calipers. If a gap is too wide, check how far the shoulders of the two caps project beyond the tube ends. Once both gaps measure 5mm and the holes line up, set the M4x5 dome head blind rivets. Use 12 per joint, 24 per boom and 96 for the array. Cycle each latch and check the closed joint for play.
+Lay the rear (blue), middle (gray) and front (green) tubes in line with the element holes facing up. The end of the middle tube with a 13.5 mm side-hole pitch goes to the rear section. The end with a 10 mm pitch goes to the front section. The orange dots mark the pivots. The curved arrows show the folding directions.
+
+![The rear and front sections swing towards opposite sides of the middle section](../images/h_frame/boom-handing.png)
+
+The assembly model uses two **5 mm** gaps for an overall length of **2900 mm**. Mate one pair of [end caps](../CAD/3d_print/boom_hinge/README.md#english) outside the tubes and measure the combined shoulder thickness. The `_5mm` trial pair has two 2.5 mm shoulders. The original pair has two 3.4 mm shoulders, totaling 6.8 mm. Keep the sizes separate. Check the gaps and hole positions against the actual hardware with the tube ends empty.
+
+#### Align and rivet the hardware
+
+Each joint takes two 20 mm iron gooseneck hinges, one small double-spring toggle latch without a lock hole and an A320B-0-2 catch. The pitches below are center distances between holes on the same tube. The drawings approximate the hardware using the tube holes and the shape of the original fittings. Check the fit with your parts before riveting.
+
+| Mounting face and part | Hole pitch | M4×5 round-head blind rivets per joint |
+|:---|:---|:---|
+| One hinge on the element face and one underneath | 17.5 mm per leaf | 4 on top, 4 underneath |
+| Opposite the pivots, catch at the front end of the rear or middle tube | 10 mm | 2 |
+| On the same face, latch base at the rear end of the middle or front tube | 13.5 mm | 2 |
+
+![Hinges and latch aligned with empty tube ends. At right, rivets on the top, latch side and underside](../images/h_frame/boom-joint-hardware.png)
+
+1. Support both tubes in line and temporarily hold the hardware in place. **At each joint, the upper and lower pins must share one axis on the same side.** Check that the crossbar can engage the catch. Trial-fold both joints to bring the tubes alongside one another. Straighten the boom and recheck both gaps.
+2. Set two rivets in each hinge leaf. Swing the lever and spring bail clear of both mounting holes. Rivet the catch and latch base on the side opposite the pins. Leave the unused side holes on the pin side empty. The middle view on the right hides the lever and springs to show the base holes. Leave the latch assembled.
+3. Allow **12 rivets per joint**, 24 per boom, 96 for four Yagis or 192 for eight. Check that the hinges and latches move freely. Remove any loose mandrels and swarf.
+
+#### Insert the printed caps
+
+With all rivets set, release the latch and fold the tubes side by side to expose both ends. Fit `boom_hinge_cap_front` (blue projection) to the forward-facing end carrying the catch. Fit `boom_hinge_cap_rear` (orange recess) to the rear-facing end carrying the latch. For the 5 mm pair, both filenames end in `_5mm`.
+
+![Fold the riveted tubes together, insert the two caps and seat both shoulders against the ends](../images/h_frame/boom-joint.png)
+
+Push each 18×18 mm square shank 6 mm into the tube until the shoulder sits flush. If it stops short, check for burrs or a protruding rivet tail. Never use the latch to force the caps home. [Section through the caps and rivets](../CAD/3d_print/boom_hinge/README.md#english)
+
+#### Engage the catch and close the latch
+
+![Top row, engage the crossbar. Bottom row, straighten the tubes and press the lever towards the boom](../images/h_frame/boom-toggle.png)
+
+1. **Hook the crossbar.** Keep the tubes slightly angled as in the top row. Raise the lever, pass the crossbar between the springs over the lip and seat it in the catch.
+2. **Close the lever.** Support the tubes as you straighten them. Guide the projection into the recess, then press the lever towards the tube as shown in the bottom row. Check that the bar stays in the catch and both springs pull evenly.
+3. **Check both joints.** The boom should be straight, the shoulders seated and the locked joints free of play. Measure both gaps between the aluminum cut faces with calipers. To release, support the tubes, lift the lever, unhook the bar and fold towards the pins.
+
+![Hinge and latch faces of the closed joint and both caps exposed after folding](../images/h_frame/boom-joint-installed.png)
 
 ### Step 5.3: Fitting the Parasitic Elements and Feed Box
 
@@ -234,9 +271,21 @@ Unfold and latch the boom. Measure all hole centers from the **rear cut face of 
 1.  **Position the clip.** Fit `element_mount` over the boom with the operating groove perpendicular to it. Seat the labeled element in the groove. Align its center hole with the clip and the Ø3.3mm hole in the boom.
 2.  **Secure the element.** Pass the partially threaded M3x40 screw through from the element side and fit the wing nut on the opposite face of the boom. Repeat for all 52 parasitic elements.
 3.  **Fit the feed box.** Position the feed box on the boom with the N-type socket facing D12 and both arms bent towards the reflector. Pass the mounting screw through the **144.5mm** hole and secure it with the remaining wing nut. Measured along the boom, the centers of both tips should be **128mm** from the rear end (144.5 − 16.5).
-4.  **Check the folded position.** Remove the feed box wing nut and lift off the feed box with both driven element arms attached. Loosen the wing nut on each parasitic element just enough to lift it out of its operating groove. Rotate the element into the angled storage groove and retighten by hand. Check the clearance between elements, especially where the reflector, D1 and D2 pass neighboring clips and screw heads. For operation, return the elements to their operating grooves before refitting the feed box.
 
 ![N socket facing forward and center-conductor marks on the left in both rows viewed from the rear](../images/h_frame/feed-orientation.png)
+
+#### Packing one Yagi
+
+1. Disconnect the feed line and support the boom as you remove it from the mast. Leave the T-connector on the middle section. Undo the feed box wing nut and lift off the box with both driven element arms attached.
+2. Leave all 13 parasitic elements on their center bolts. Loosen each wing nut, lift the element out of its operating groove, turn it into the angled storage groove and retighten by hand. Turn all elements the same way.
+
+![Lift the element, turn it around the center bolt and lower it into the angled groove](../images/h_frame/element-parking.png)
+
+Check the reflector, D1 and D2 against adjacent clips, bolt heads and elements. If an element rests on another part, stop and check the fit before tightening. Do not use the nut to force it into the groove.
+
+3. Release both latches and unhook the bars. Fold the rear and front sections to opposite sides of the middle tube. Strap the bundle in two places clear of the joints and clips. For use, straighten and latch the boom, return the elements to their operating grooves, then refit the feed box.
+
+![With the feed box removed, park the 13 elements, fold both ends and secure the bundle with two straps](../images/h_frame/yagi-stow.png)
 
 ---
 
@@ -274,7 +323,11 @@ Use two left and two right 90° folding hinges. Place one above and one below ea
 
 ![Five rivets on the spreader, three on the mast and the hinge release](../images/h_frame/hinge.png)
 
-Set **five M5×6 blind rivets in the spreader and three in the mast** for each hinge, 32 total. Use the three holes on the face touching the moving leaf. Leave the holes in the other wall empty. Keep the release and spring free. Fit a V-spring at the other end of each mast and check the button in the Ø6 mm hole.
+Set **five M5×6 blind rivets in the spreader and three in the mast** for each hinge, 32 total. Use the three holes on the face touching the moving leaf. Leave the holes in the other wall empty. Keep the release and spring free.
+
+**Fit the spring button.** Squeeze the V-spring and insert the bend first into the free end of each mast. Face its single button towards the T-connector hole. Let it snap out through one Ø6 mm hole 13 mm from the end. Press and release it to check that it returns freely.
+
+![Insert the bend first, check how the button sits in one wall and press to test its return](../images/h_frame/spring-button.png)
 
 ![Slide both inner segments into the central couplers and unfold the four masts](../images/h_frame/inner-frame.png)
 
@@ -282,11 +335,21 @@ With both sides supported, insert the inner tubes with their five-hole groups ne
 
 ### Step 6.2: Mounting the Yagis on the H-Frame
 
-![Two half-sleeves, T-connector, spring button and wing fastener](../images/h_frame/boom-socket.png)
+#### Rivet the T-connector to the boom
 
-1.  **Trial-fit the T-connectors.** Use two `boom_sleeve` halves around each 20mm boom to fit a 25x25mm T-connector. With all the elements and feed boxes fitted, check the balance. Mark each connector center at the same distance from the rear end of its boom. The model places each T center 1438.5 mm from the rear cut face. Confirm the balance and the fit of the two M5×8 rivets on the actual sleeve and connector before drilling. These fitting holes are not predrilled in the boom STEP.
-2.  **Mount the booms.** Fit the two Yagis with L boxes upright. Rotate each Yagi with an R box 180° about the boom axis. Support the boom, depress the button at the end of the mast and slide on the T-connector. Check that the button springs out to retain the connector. Tighten the M6x30 wing bolt and M6 wing nut.
-3.  **Check retention.** Keep the boom supported. Loosen the wing bolt slightly, check that the button stops the connector from sliding off, then retighten. To remove the boom, support it, loosen the bolt and depress the button before sliding the connector off.
+With the elements and feed box installed, check the balance and mark the same connector center on all four booms. The assembly model places it **1438.5 mm** from the rear cut face. The boom STEP leaves these holes undrilled.
+
+![T-connector plates and half-sleeves on the boom. Each rivet passes through three layers on its own side](../images/h_frame/t-rivets.png)
+
+Place the two `boom_sleeve` halves around the 20 mm boom and fit both plates of the 25×25 mm T-connector over them. Align the actual parts and match-drill the boom. **Set one M5×8 blind rivet from each side through the outer plate, one half-sleeve and the adjacent boom wall.** Both tails form inside the boom. Leave the mast socket open.
+
+#### Seat and lock the mast
+
+![Depress the mast button, slide on the T-connector and tighten the wing fastener once the button pops out](../images/h_frame/boom-socket.png)
+
+1. **Orient the Yagis.** Mount the two with L boxes upright. Rotate both Yagis with R boxes 180° about the boom axis.
+2. **Seat the connector.** Fit the M6×30 wing bolt through the middle of the plates and loosely thread on the M6 wing nut. Support the boom, press the mast button and slide the connector onto the mast. Wait for the button to spring out through the plate before tightening the wing fastener.
+3. **Check retention.** Support the boom, loosen the bolt slightly and check that the button retains the connector. Retighten the bolt. To remove the Yagi, support it, loosen the bolt, depress the button and slide the boom and connector off the mast together.
 4.  **Check alignment.** The four booms should be parallel with all D12s pointing the same way. Corresponding elements should line up in the same plane across the array.
 5.  **Verify feed polarity.** Before connecting the phasing lines, stand behind the reflectors and look towards D12. Check the center conductor marks from Step 5.1 on each Yagi. **All four marks should be to the left of their respective booms.**
 
@@ -326,6 +389,8 @@ The green parts form the two outer columns. Keep the three inner spreader pieces
 The load capacity of the extended assembly has not been verified. Check the frame, mounting plate, head and support for the complete load, balance and clearance before raising it.
 
 ### Step 6.5 — Packing
+
+[Pack each Yagi separately](#packing-one-yagi) with its T-connector still on the boom.
 
 Support the frame and take off the cables, divider and Yagis. Remove the two outer sections first if fitted. Release the center levers and withdraw both inner tubes. Only then release each hinge and fold the mast toward the center. The center clamp and both couplers stay on the short tube. The two end couplers stay on the outer sections.
 

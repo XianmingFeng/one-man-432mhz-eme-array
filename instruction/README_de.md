@@ -4,6 +4,8 @@
 
 Der teilbare H-Rahmen ist die Standardausführung. Schritte 3 bis 6.3 beschreiben die vier mittleren Yagis einschließlich Speisung. Schritt 6.4 ergänzt die beiden äußeren Spalten für acht Yagis.
 
+[Klappgelenke](#schritt-52-klappgelenke-und-verschlüsse-am-yagi-boom) · [Eine Yagi zusammenlegen](#eine-yagi-zusammenlegen) · [Yagis montieren](#schritt-62-yagis-am-h-rahmen-montieren)
+
 [Rahmen montieren](#schritt-61--h-rahmen-für-vier-yagis) · [Viererspeisung](#schritt-63--speisung-der-vier-mittleren-yagis) · [Auf acht erweitern](#schritt-64--erweiterung-auf-acht-yagis) · [Abbau](#schritt-65--abbau-und-transport)
 
 [Rohrmaße](../CAD/aluminum_pipe/README.md#teilbarer-h-rahmen-für-vier-oder-acht-yagis) · [Bohrlehren](../CAD/3d_print/drilling_jig/README.md#teilbare-traverse) · [Baugruppen](../CAD/assembly/README.md#deutsche-german) · [Ursprünglicher 1450-mm-Rahmen mit Bohrlehren](./legacy-h-frame/README_de.md)
@@ -208,14 +210,49 @@ Der Reflektor sitzt hinten, D12 vorne. Jeder Boom besteht aus drei Abschnitten m
 | `yagi_boom_middle.step` | 895mm | 13,5mm | 10mm |
 | `yagi_boom_front.step` | 997,5mm | 13,5mm | — |
 
-Zum Spalt von 5 mm in der Baugruppe passen die optionalen Kappen mit dem Zusatz `_5mm` und je 2,5 mm Absatz. Die ursprünglichen Kappen haben je 3,4 mm Absatz, zusammen 6,8 mm. Größen paarweise verwenden. Vor dem Vernieten beide Spalte prüfen.
+**Zuerst beide Scharniere, Spannverschluss und Gegenhaken vernieten. Erst danach die gedruckten Passkappen einsetzen.** Die beiden Gelenkachsen liegen auf gegenüberliegenden Seiten des Booms. So lassen sich alle drei Rohre nebeneinanderlegen.
 
-![Passkappen in den Rohrenden und Schnitt durch die Verbindung](../images/h_frame/boom-joint.png)
+#### Die drei Rohre ausrichten
 
-1.  **Abschnitte ausrichten.** Legen Sie die drei Rohre mit den Elementbohrungen nach oben in eine Linie. Das Ende des mittleren Abschnitts mit 13,5mm Lochabstand gehört nach hinten, das mit 10mm nach vorne.
-2.  **Kappen einsetzen.** Verwenden Sie pro Gelenk ein Paar [Zentrierkappen](../CAD/3d_print/boom_hinge/README.md#deutsche-german). Stecken Sie den Schaft von `front` in das nach vorne weisende Rohrende und `rear` in das gegenüberliegende Ende des nächsten Rohrs. Der Teil der Kappe, der im Rohr sitzt, hat einen Querschnitt von 18x18mm und ist 6mm lang. Bei gestrecktem Boom sitzt der Zapfen in der Vertiefung.
-3.  **Beschläge anpassen.** Im gestreckten Zustand beträgt der Abstand zwischen den **Schnittflächen der Aluminiumrohre je 5mm**, die Gesamtlänge **2900mm**. Passen Sie je Gelenk zwei 20mm-Gänsehalsscharniere, einen kleinen Doppelfeder-Kippverschluss und einen Gegenhaken A320B-0-2 an die Lochbilder an. Fixieren Sie die Teile provisorisch. Prüfen Sie, ob sich alle drei Abschnitte zusammenklappen lassen und nach dem Aufklappen und Verriegeln fluchten.
-4.  **Beschläge vernieten.** Messen Sie bei geschlossenen Verschlüssen beide Spalte mit dem Messschieber nach. Ist ein Spalt zu breit, prüfen Sie den Überstand der beiden Kappen an den Rohrenden. Stimmen die Spaltmaße und fluchten die Bohrungen, setzen Sie die Rundkopf-Blindniete M4x5. Sie benötigen 12 pro Gelenk, 24 pro Boom und 96 für das Array. Öffnen und schließen Sie die Verschlüsse und prüfen Sie die Gelenke auf Spiel.
+Hinteres Rohr (blau), Mittelrohr (grau) und vorderes Rohr (grün) in einer Linie auslegen. Die Elementbohrungen zeigen nach oben. Am Mittelrohr gehört das Ende mit 13,5 mm seitlichem Lochabstand nach hinten, das mit 10 mm nach vorn. Die orangefarbenen Punkte markieren die Drehachsen, die gebogenen Pfeile die Klapprichtung.
+
+![Das Vorder- und Hinterrohr klappen auf entgegengesetzte Seiten des Mittelrohrs](../images/h_frame/boom-handing.png)
+
+Das Modell hat zwei Spalte von je **5 mm** bei **2900 mm** Gesamtlänge. Ein Paar [Passkappen](../CAD/3d_print/boom_hinge/README.md#deutsche-german) außerhalb der Rohre zusammenstecken und die gemeinsame Dicke der Absätze messen. Beim Probesatz `_5mm` sind es zweimal 2,5 mm, beim ursprünglichen Paar zweimal 3,4 mm, also 6,8 mm. Größen nicht mischen. Die Rohrenden offen lassen und beide Spalte sowie die Lochbilder mit den Beschlägen prüfen.
+
+#### Beschläge anlegen und vernieten
+
+Pro Gelenk zwei 20-mm-Gänsehalsscharniere aus Eisen, einen kleinen Doppelfeder-Spannverschluss ohne Schlossloch und einen Gegenhaken A320B-0-2 verwenden. Der Lochabstand gilt von Mitte zu Mitte am selben Rohr. Die dargestellten Beschläge sind den Originalteilen und den Bohrbildern nachgebildet. Vor dem Nieten die vorhandenen Teile anprobieren.
+
+| Montagefläche und Beschlag | Lochabstand | Rundkopf-Blindniete M4×5 je Gelenk |
+|:---|:---|:---|
+| Je ein Scharnier auf der Elementseite und auf der Unterseite | 17,5 mm je Blatt | 4 oben, 4 unten |
+| Gegenüber den Drehzapfen, Haken am vorderen Ende des Hinter- oder Mittelrohrs | 10 mm | 2 |
+| Auf derselben Seite, Verschlussgrundplatte am hinteren Ende des Mittel- oder Vorderrohrs | 13,5 mm | 2 |
+
+![Offene Rohrenden mit Scharnieren und Verschluss, rechts die Niete oben, an der Verschlussseite und unten](../images/h_frame/boom-joint-hardware.png)
+
+1. Beide Rohre fluchtend abstützen und die Beschläge provisorisch fixieren. **Die oberen und unteren Drehzapfen eines Gelenks müssen auf derselben Seite in einer Achse liegen.** Prüfen, ob der Querstift in den Haken greift. Beide Gelenke zur Probe zusammenklappen. Liegen die Rohre nebeneinander, den Boom wieder strecken und beide Spalte nachmessen.
+2. Je Scharnierblatt zwei Niete setzen. Hebel und Federbügel so weit wegklappen, dass beide Bohrungen der Grundplatte frei sind. Gegenhaken und Grundplatte auf der den Zapfen gegenüberliegenden Seite vernieten. Die seitlichen Bohrungen auf der Zapfenseite frei lassen. Die mittlere Ansicht rechts blendet Hebel und Federn aus, damit die Bohrungen der Grundplatte sichtbar sind. Den Verschluss montiert lassen.
+3. Pro Gelenk werden **12 Niete** benötigt, pro Boom 24, für vier Yagis 96 und für acht 192. Beweglichkeit prüfen und lose Nietdorne und Späne aus den Rohren entfernen.
+
+#### Passkappen einsetzen
+
+Nach dem Vernieten den Verschluss öffnen und die Rohre nebeneinanderklappen. In das nach vorn weisende Ende mit Gegenhaken kommt `boom_hinge_cap_front` (blauer Vorsprung), in das nach hinten weisende Ende mit Spannverschluss `boom_hinge_cap_rear` (orangefarbene Vertiefung). Beim 5-mm-Paar tragen beide Dateien den Zusatz `_5mm`.
+
+![Rohre nach dem Vernieten zusammenklappen, beide Passkappen einstecken und bis zum Absatz einschieben](../images/h_frame/boom-joint.png)
+
+Die 18×18 mm großen Vierkantzapfen je 6 mm einschieben, bis der Absatz an der Schnittfläche anliegt. Bei Widerstand auf Grate und vorstehende Schließköpfe prüfen. Die Kappen nie mit dem Verschluss einziehen. [Schnitt durch Kappen und Niete](../CAD/3d_print/boom_hinge/README.md#deutsche-german)
+
+#### Einhängen und spannen
+
+![Oben den Querstift einhängen, unten beide Rohre strecken und den Hebel zum Rohr drücken](../images/h_frame/boom-toggle.png)
+
+1. **Querstift einhängen.** Die Rohre wie in der oberen Reihe leicht angewinkelt halten. Den Hebel anheben und den Querstift zwischen den Federn über die Kante in den Haken führen.
+2. **Hebel schließen.** Die Rohre abstützen und langsam strecken. Den Vorsprung in die Vertiefung führen und den Hebel wie unten gezeigt zum Rohr drücken. Der Querstift muss im Haken bleiben, beide Federn müssen gleichmäßig ziehen.
+3. **Beide Gelenke prüfen.** Der Boom muss gerade sein, die Absätze müssen anliegen und die Gelenke spielfrei schließen. Die Abstände der Schnittflächen mit dem Messschieber prüfen. Zum Öffnen die Rohre abstützen, den Hebel anheben, den Querstift aushängen und zur Zapfenseite klappen.
+
+![Geschlossenes Gelenk von der Scharnier- und Verschlussseite sowie beide Rohrenden nach dem Zusammenklappen](../images/h_frame/boom-joint-installed.png)
 
 ### Schritt 5.3: Parasitäre Elemente und Speisebox montieren
 
@@ -234,9 +271,21 @@ Klappen Sie den Boom auf und verriegeln Sie ihn. Messen Sie alle Lochmitten von 
 1.  **Halterung aufsetzen.** Setzen Sie `element_mount` mit der Betriebsnut quer zum Boom auf. Legen Sie das zugehörige Element in die Nut und richten Sie seine mittlere Bohrung auf die Halterung und die Ø3,3mm-Bohrung im Boom aus.
 2.  **Element befestigen.** Stecken Sie die Teilgewindeschraube M3x40 von der Elementseite durch und drehen Sie die Flügelmutter auf der gegenüberliegenden Seite auf. Montieren Sie so alle 52 parasitären Elemente.
 3.  **Speisebox befestigen.** Setzen Sie die Speisebox so auf den Boom, dass die N-Buchse in Richtung D12 zeigt und beide Dipolhälften zum Reflektor hin gebogen sind. Stecken Sie die Befestigungsschraube durch die Bohrung bei **144,5mm** und ziehen Sie die Flügelmutter an. Die Mittelpunkte der äußeren Stirnflächen liegen in Längsrichtung des Booms **128mm** vom hinteren Ende entfernt (144,5 − 16,5).
-4.  **Transportstellung prüfen.** Schrauben Sie die Flügelmutter der Speisebox ab und nehmen Sie die Box zusammen mit beiden Dipolhälften ab. Lösen Sie die Flügelmutter jedes parasitären Elements so weit, dass Sie das Element aus der Betriebsnut heben können. Drehen Sie es in die schräge Transportnut und ziehen Sie die Mutter von Hand an. Prüfen Sie die Abstände zwischen den Elementen. Achten Sie bei Reflektor, D1 und D2 besonders auf den Abstand zu benachbarten Halterungen und Schraubenköpfen. Legen Sie die Elemente zum Betrieb wieder in die Quernuten und montieren Sie dann die Speisebox.
 
 ![N-Buchse nach vorne, Innenleitermarkierung von hinten in beiden Reihen links](../images/h_frame/feed-orientation.png)
+
+#### Eine Yagi zusammenlegen
+
+1. Speiseleitung trennen, den Boom abstützen und vom Mast abziehen. Der T-Verbinder bleibt am Mittelrohr. Die Flügelmutter der Speisebox lösen und die Box mit beiden Armen des gespeisten Elements abnehmen.
+2. Alle 13 parasitären Elemente bleiben auf ihren Mittelschrauben. Jeweils die Flügelmutter lockern, das Element aus der Betriebsnut heben, in die schräge Transportnut drehen und von Hand festziehen. Alle Elemente in dieselbe Richtung drehen.
+
+![Das Element anheben, um die Mittelschraube drehen und in die schräge Nut absenken](../images/h_frame/element-parking.png)
+
+Bei Reflektor, D1 und D2 auf benachbarte Halter, Schraubenköpfe und Elemente achten. Bei Kontakt die Lage prüfen. Das Element keinesfalls mit der Mutter in die Nut zwingen.
+
+3. Beide Verschlüsse öffnen und die Querstifte aushängen. Hinter- und Vorderrohr auf entgegengesetzte Seiten des Mittelrohrs klappen. Das Bündel an zwei Stellen abseits von Gelenken und Haltern mit Gurten sichern. Beim Aufbau erst den Boom strecken und verriegeln, dann die Elemente in die Betriebsnuten drehen und zuletzt die Speisebox montieren.
+
+![Nach Abnehmen der Speisebox die 13 Elemente eindrehen, beide Rohrenden umklappen und das Bündel mit zwei Gurten sichern](../images/h_frame/yagi-stow.png)
 
 ---
 
@@ -274,7 +323,11 @@ Je zwei linke und rechte 90°-Klappscharniere verwenden. An jedem Innenstück ei
 
 ![Fünf Niete an der Traverse, drei am Mast und Entriegelung am Scharnier](../images/h_frame/hinge.png)
 
-Je Scharnier **fünf Blindniete M5×6 an der Traverse und drei am Mast** setzen, insgesamt 32. Am Mast nur die am beweglichen Blatt anliegende Wand vernieten. Die drei Gegenlöcher bleiben frei. Entriegelung und Feder auf Freigang prüfen. In jedes freie Mastende eine V-Feder einsetzen und den Rücklauf des Knopfs in der Ø6-mm-Bohrung prüfen.
+Je Scharnier **fünf Blindniete M5×6 an der Traverse und drei am Mast** setzen, insgesamt 32. Am Mast nur die am beweglichen Blatt anliegende Wand vernieten. Die drei Gegenlöcher bleiben frei. Entriegelung und Feder auf Freigang prüfen.
+
+**Federknopf einsetzen.** Die V-Feder zusammendrücken und mit der Biegung voran ins freie Mastende schieben. Den einzelnen Knopf zur Bohrung im T-Verbinder ausrichten. Er muss durch eine der Ø6-mm-Bohrungen 13 mm vom Rohrende springen. Eindrücken und prüfen, ob er frei zurückfedert.
+
+![V-Feder mit der Biegung voran einführen, Knopf in einer Rohrwand einrasten lassen und Rücklauf prüfen](../images/h_frame/spring-button.png)
 
 ![Innenstücke einstecken und die vier Maststücke ausklappen](../images/h_frame/inner-frame.png)
 
@@ -282,11 +335,21 @@ Beide Seiten abstützen. Die längeren freien Enden der Innenstücke zur Mitte h
 
 ### Schritt 6.2: Yagis am H-Rahmen montieren
 
-![Halbschalen, T-Verbinder, Federknopf und Flügelschraube](../images/h_frame/boom-socket.png)
+#### T-Verbinder am Boom vernieten
 
-1.  **T-Verbinder anpassen.** Legen Sie je zwei Halbschalen `boom_sleeve` um den 20mm-Boom, damit er in den 25x25mm-T-Verbinder passt. Prüfen Sie die Balance mit montierten Elementen und Speiseboxen. Markieren Sie die Mitte der Verbinder an allen vier Booms im gleichen Abstand vom hinteren Ende. In der Baugruppe liegt die Mitte 1438,5 mm vor der hinteren Schnittfläche. Die Montagebohrungen fehlen bewusst am Boom-Modell. Schwerpunkt und Löcher an Schalen und T-Stück prüfen, dann passend bohren und mit zwei Blindnieten M5×8 befestigen.
-2.  **Booms montieren.** Montieren Sie die beiden Yagis mit L-Boxen aufrecht. Drehen Sie die beiden Yagis mit R-Boxen um 180° um die Boomachse. Halten Sie den Boom fest, drücken Sie den Knopf am Mastende ein und schieben Sie den T-Verbinder auf. Prüfen Sie, ob der Knopf wieder herausspringt und den Verbinder sichert. Ziehen Sie die Flügelschraube M6x30 und die Flügelmutter M6 an.
-3.  **Sicherung prüfen.** Halten Sie den Boom fest und lockern Sie die Flügelschraube etwas. Prüfen Sie, ob der Knopf den Verbinder am Abrutschen hindert. Ziehen Sie die Schraube wieder an. Zum Abnehmen den Boom abstützen, die Schraube lösen, den Knopf eindrücken und den Verbinder abziehen.
+Mit montierten Elementen und Speisebox die Balance prüfen. Die Mitte des Verbinders bei allen vier Booms im gleichen Abstand von der hinteren Schnittfläche anzeichnen. Im Modell beträgt der Abstand **1438,5 mm**. Die STEP-Datei des Booms enthält diese Montagebohrungen noch nicht.
+
+![Platten und Halbschalen des T-Verbinders am Boom, im Schnitt die drei Lagen für jeden Niet](../images/h_frame/t-rivets.png)
+
+Zwei Halbschalen `boom_sleeve` um den 20-mm-Boom legen und beide Platten des 25×25-mm-T-Verbinders darüberlegen. Die Teile ausrichten und die Bohrungen auf den Boom übertragen. **Von jeder Seite einen Blindniet M5×8 durch die äußere Platte, eine Halbschale und die anliegende Boomwand setzen.** Beide Schließköpfe bilden sich im Boom. Die Mastaufnahme bleibt frei.
+
+#### Mast einstecken und sichern
+
+![Federknopf eindrücken, T-Verbinder aufschieben und nach dem Einrasten die Flügelschraube festziehen](../images/h_frame/boom-socket.png)
+
+1. **Yagis ausrichten.** Die beiden Yagis mit L-Boxen aufrecht montieren, die beiden mit R-Boxen um 180° um die Boomachse drehen.
+2. **T-Verbinder aufstecken.** Die Flügelschraube M6×30 durch die Mitte der Platten stecken und die Flügelmutter M6 lose aufdrehen. Den Boom abstützen, den Federknopf am Mastende eindrücken und den Verbinder aufschieben. Erst wenn der Knopf aus der Plattenbohrung springt, die Schraube festziehen.
+3. **Sicherung prüfen.** Den Boom abstützen, die Schraube etwas lösen und prüfen, ob der Knopf den Verbinder hält. Die Schraube wieder festziehen. Zum Abnehmen den Boom abstützen, die Schraube lösen, den Knopf eindrücken und den Boom samt Verbinder vom Mast abziehen.
 4.  **Ausrichtung prüfen.** Die vier Booms müssen parallel liegen und mit D12 in dieselbe Richtung zeigen. Die jeweils gleich nummerierten Elemente liegen in einer gemeinsamen Ebene quer zu den Booms.
 5.  **Polung prüfen.** Stellen Sie sich vor dem Anschließen der Phasenleitungen hinter die Reflektoren und blicken Sie in Richtung D12. Prüfen Sie an jeder Yagi die Markierung für den Innenleiter aus Schritt 5.1. **Alle vier Markierungen sollten links vom jeweiligen Boom liegen.**
 
@@ -326,6 +389,8 @@ Grün kennzeichnet die beiden neuen äußeren Spalten. Das Mittelstück, beide I
 Für den erweiterten Aufbau liegt keine Tragfähigkeitsprüfung vor. Vor dem Anheben Last, Balance, Rahmen, Platte, Kopf, Stativ und Bewegungsraum prüfen.
 
 ### Schritt 6.5 – Abbau und Transport
+
+[Jede Yagi einzeln zusammenlegen](#eine-yagi-zusammenlegen). Der T-Verbinder bleibt am Boom.
 
 Rahmen abstützen und Kabel, Teiler und Yagis abnehmen. Bei acht Yagis zuerst die Außenstücke abziehen. Die mittleren Klemmhebel lösen, beide Innenstücke herausziehen und erst dann die Masten entriegeln und zur Mitte einklappen. Halter und beide inneren Verbinder bleiben auf dem Mittelstück. Die äußeren Verbinder bleiben an den Außenstücken.
 

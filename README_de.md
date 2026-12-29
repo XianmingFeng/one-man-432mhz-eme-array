@@ -177,7 +177,7 @@ Eine detaillierte Erklärung zur Boom-Korrektur-Methodik finden Sie auf [DG7YBNs
 #### Mechanische Optimierungen
 
 Zusätzlich zum elektrischen Design führt dieses Projekt signifikante *mechanische* Modifikationen am ursprünglichen Design ein, um es für Tragbarkeit und schnelle Montage zu optimieren. Zu diesen Optimierungen gehören:
-* Neu gestaltete Boom-Segmente und Klappscharniere.
+* [Die beiden Klappgelenke und die Spannverschlüsse am Boom montieren](./instruction/README_de.md#schritt-52-klappgelenke-und-verschlüsse-am-yagi-boom).
 * Ein neues Feedbox-Design.
 * Ein spezielles Element-Befestigungssystem (siehe unten).
 
@@ -188,7 +188,7 @@ Ein Hauptmerkmal dieses Designs ist die 3D-gedruckte Elementhalterung (`element_
 ![Schraube durch Element, Halter und Boom mit Flügelmutter unten](./images/h_frame/element-mount.png)
 
 * **Zwei-Schlitz-Design:** Das Teil verfügt über zwei Schlitze. Ein Schlitz hält das Element im Betrieb senkrecht zum Boom. Ein zweiter Schlitz in einem fast senkrechten Winkel dient dazu, das Element in seiner zusammengeklappten (verstauten) Position zu halten.
-* **Störungsfreie Lagerung:** Der "Lager"-Schlitz ist absichtlich um einen kleinen Winkel (den `parking_angle`) versetzt. Dies stellt sicher, dass die Elemente im zusammengeklappten Zustand nicht perfekt parallel zum Boom liegen, wodurch verhindert wird, dass sie mit benachbarten Elementen oder den Köpfen der Befestigungsschrauben kollidieren.
+* **Transportstellung.** Die zweite Nut steht leicht schräg zur Boomachse (`parking_angle`). Beim [Zusammenlegen der Yagi](./instruction/README_de.md#eine-yagi-zusammenlegen) prüfen, ob Reflektor, D1 und D2 an benachbarten Elementen, Haltern oder Schraubenköpfen anliegen.
 * **Parametrisches Allzweck-Design:** Diese Elementhalterung ist ein universelles Allzweck-Design, das für viele Yagi-Projekte geeignet ist, die Vierkant-Booms und Rund-Elemente verwenden. Es wurde als eigenes **parametrisches OpenSCAD-Projekt** veröffentlicht.
 
 Für vollständige Details, Parameter (zur Anpassung an Ihre eigene Boomgröße, Elementdurchmesser, Lagerwinkel usw.) und `.scad`-Dateien besuchen Sie bitte das dedizierte Projekt-Repository:
@@ -197,6 +197,8 @@ Für vollständige Details, Parameter (zur Anpassung an Ihre eigene Boomgröße,
 ## Stückliste (BOM)
 
 Die erste Liste gilt für vier Yagis mit T-Verbindern. Für acht wird derselbe Satz ein zweites Mal benötigt. Die Rahmentabelle unterscheidet gemeinsame Bauteile und Ergänzungen.
+
+Für zwei 5-mm-Spalte beide Passkappen der Tabelle in der Probeausführung `_5mm` wählen. Beim ursprünglichen Paar sind die Absätze zusammen 6,8 mm dick.
 
 | Kategorie | Teil | Menge |
 | :--- | :--- | :--- |
