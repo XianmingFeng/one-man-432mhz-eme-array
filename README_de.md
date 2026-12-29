@@ -1,10 +1,12 @@
 # Tragbare 432MHz (70cm) EME Yagi-Array
 
-**Ein leichtes, werkzeugloses, von einer Person tragbares 2x2x14-Element-Yagi-Array für 432 MHz EME-Betrieb.**
+**Portables 432-MHz-EME-Array. Zuerst vier Yagis in der Mitte aufbauen, dann den teilbaren H-Rahmen um zwei äußere Spalten erweitern.**
 
 ---
 
 [English](/README.md) | [中文](/README_zh.md) | [日本語](/README_ja.md)
+
+[Montageanleitung](./instruction/README_de.md) · [STEP für vier Yagis](./CAD/assembly/Hstack.step) · [STEP für acht Yagis](./CAD/assembly/Hstack_8.step) · [Bohrlehren](./CAD/3d_print/drilling_jig/README.md#teilbare-traverse) · [Mittelhalter mit unverlierbaren Schrauben](./CAD/3d_print/power_divider_mount/CAPTIVE.md#deutsche-german) · [Ursprünglicher 1450-mm-Rahmen mit Bohrlehren](./instruction/legacy-h-frame/README_de.md)
 
 ## Übersicht
 
@@ -14,20 +16,16 @@ Die Motivation für dieses Design ergibt sich aus einem persönlichen Bedürfnis
 
 Während traditionelle EME-Arrays oft groß und fest installiert sind, konzentriert sich dieses Design darauf, den minimal erforderlichen Gewinn für EME zu erreichen, wobei **Tragbarkeit, geringes Gewicht und schneller Aufbau durch eine Person** im Vordergrund stehen.
 
-<img src="./images/array-deployed.jpg" width="400">
+![Vier 14-Element-Yagis auf den beiden inneren Säulen](./images/h_frame/array-4.png)
 
-## Praxiserprobter Einsatz & Flugreisen
+## Praxiseinsatz der ursprünglichen Vierergruppe
 
-Dieses System ist nicht nur ein Konzept. Seine Benutzerfreundlichkeit wurde während der **VK9QO Christmas Island DXpedition im Jahr 2025** erfolgreich bestätigt.
-
-<img src="./images/array_christmas_island.jpg" width="400">
-
-Das gesamte System erfüllt die Anforderungen für Flugreisen und kann als Gepäck aufgegeben werden. Dies macht es zu einer idealen und bewährten Lösung für "Rovers" und DXpeditionen, die Hochgewinn-Ausrüstung zu entlegenen oder seltenen DXCC-Gebieten transportieren möchten, um EME-Betrieb durchzuführen.
+Das ursprüngliche Array mit vier Yagis kam bei der VK9QO-Expedition 2025 auf der Weihnachtsinsel zum Einsatz. Es wog mit Tasche weniger als 10 kg. Diese Angaben gelten für den damaligen Aufbau. Für den teilbaren Rahmen und den Ausbau auf acht Yagis fehlen Messungen von Gesamtgewicht und Tragfähigkeit.
 
 ## Hauptmerkmale
 
-* **Ein-Personen-Tragbarkeit:** Das Gesamtgewicht des gesamten Array-Systems, einschließlich der Tragetasche, liegt **unter 10 kg**.
-* **Kompakte Lagerung:** Alle Komponenten sind so konzipiert, dass sie in einer einzigen Angelrutentasche verstaut werden können, was den Transport durch eine Person erleichtert.
+* **Transport.** Die Innen- und Außenrohre sind je 1016 mm lang. Die Maststücke klappen an die Rohre. Mittelhalter, Platte und beide mittleren Verbinder bleiben am 188-mm-Rohr.
+
 * **Werkzeuglose Montage:** Für den Aufbau oder Abbau im Feld sind keine Werkzeuge (Schraubendreher, Schraubenschlüssel usw.) erforderlich. Der gesamte Vorgang kann von Hand durchgeführt werden.
 * **Schneller Auf- und Abbau:** Das Design ist auf Geschwindigkeit optimiert. Dies wird erreicht durch:
     * Minimierung der Anzahl loser Teile.
@@ -41,6 +39,7 @@ Ein Hauptziel dieses Projekts ist es, jedem den einfachen Bau dieses Antennensys
 Bastler sollten in der Lage sein, die gesamte Antenne mit nur den grundlegendsten Werkzeugen fertigzustellen:
 * Handbohrmaschine (Pistolenbohrer)
 * Handsäge
+* Sacklochgewindebohrer 1/4″-20 UNC und dünnwandiger Steckschlüssel SW 8 für den Halter
 * Handnietzange
 * Rohrbieger und Rohrabschneider für Aluminiumrohr mit 10mm Außendurchmesser, wahlweise mit [verstellbarem Anschlag und Biegelehre](./CAD/3d_print/tube_bender_stop/README.md#deutsche-german) für die Dipolhälften
 * 3D-Drucker (Alle erforderlichen `.step`-Dateien finden Sie im Verzeichnis [`/CAD/3d_print`](/CAD/3d_print))
@@ -76,6 +75,10 @@ Die Nichtbeachtung dieser teilespezifischen Anweisungen kann dazu führen, dass 
 
 Im Verzeichnis `/CAD/aluminum_pipe` befinden sich die CAD-Dateien der Rohre aus der Aluminiumlegierung 6063 für die klappbaren Yagi-Booms, den H-Rahmen und die Antennenelemente.
 
+![Innenstücke einstecken und die vier Maststücke ausklappen](./images/h_frame/inner-frame.png)
+
+[Rohre und Bohrbilder](./CAD/aluminum_pipe/README.md#teilbarer-h-rahmen-für-vier-oder-acht-yagis) · [spreader_drill_jig_modular.step](./CAD/3d_print/drilling_jig/spreader_drill_jig_modular.step) · [mast_drill_jig_hinge_modular.step](./CAD/3d_print/drilling_jig/mast_drill_jig_hinge_modular.step) · [mast_drill_jig_pin.step](./CAD/3d_print/drilling_jig/mast_drill_jig_pin.step)
+
 ### Fertigungsmethoden
 * **1. Manuelle (DIY) Bearbeitung:** Teile können von Hand zugeschnitten und gebohrt werden. Bei dieser Methode ist es **UNERLÄSSLICH**, die Bohrschablonen aus dem Verzeichnis `/CAD/3d_print/drilling_jig/` in 3D zu drucken und zu verwenden, um sicherzustellen, dass alle Scharnier- und Riegellöcher korrekt ausgerichtet sind.
 * **2. Professionelle (CNC) Bearbeitung:** Die bereitgestellten `.step`-Dateien sind CAM-fähig und können direkt an einen Bearbeitungsservice zum Laserschneiden oder CNC-Fräsen gesendet werden.
@@ -100,9 +103,9 @@ Montieren Sie zunächst eine Yagi zur Probe und prüfen Sie die Gelenke und Elem
 ## Technische Daten
 
 * **Band:** 432 MHz (70cm)
-* **Array-Konfiguration:** 2x2x14-Element-Yagi-Array (Vier 14-Element-Yagis in einem 2x2-Raster gestockt).
+* **Anordnung** 2 Spalten × 2 Reihen mit je 14 Elementen pro Yagi, mechanisch auf 4 × 2 erweiterbar.
 * **Polarisation:** Horizontal.
-* **Stocking-Rahmen:** Benutzerdefinierter H-Rahmen.
+* **Abstände** 1415 mm zwischen benachbarten Spalten und 1506 mm zwischen den Boomreihen. Speiseplan und Array-Simulation gelten für vier Yagis.
 
 ### Theoretische Leistung (Simuliert)
 
@@ -123,30 +126,23 @@ Montieren Sie zunächst eine Yagi zur Probe und prüfen Sie die Gelenke und Elem
 
 ## Montagesystem (Stativ)
 
-Das Array-System ist für die Montage auf einem Standard-Stativ ausgelegt. Die Verbindung erfolgt über das 3D-gedruckte Teil **`spreader_mount`** (Dateien verfügbar in `/CAD/3d_print`).
+[Mittelhalter mit unverlierbaren Schrauben](./CAD/3d_print/power_divider_mount/CAPTIVE.md#deutsche-german) · [divider_mount_captive.step](./CAD/3d_print/power_divider_mount/divider_mount_captive.step) · [captive_fit.step](./CAD/3d_print/power_divider_mount/captive_fit.step)
 
-Diese Halterung verbindet den H-Rahmen des Arrays mit der Schnellwechselplatte (QR-Platte) eines Stativkopfes.
+Den Halter zuerst auf dem 188-mm-Mittelstück montieren, Anschlag zu D12. Erst danach die Verbinder vernieten. Vier unverlierbare M5×50-Rändelschrauben mit Federn verbinden die Backen. Die Schnellwechselplatte mit einer Schraube 1/4″-20 UNC durch das Langloch am Unterteil befestigen. Einschraubtiefe prüfen und die Platte im Stativkopf verriegeln.
 
-**Anforderungen an die Schnellwechselplatte:**
-Das `spreader_mount`-Teil ist vielseitig konzipiert. Es ist kompatibel mit jeder QR-Platte mit Langloch, die diese Kriterien erfüllt:
-* **Länge:** Größer als 80 mm.
-* **Befestigung:** Verwendet einen langen Schlitz für die Schraube (kein einzelnes Loch mit fester Position).
-* **Schraube:** Kompatibel mit einer standardmäßigen 1/4-Zoll (imperial) Stativschraube.
+![Eine Plattenschraube und zwei fest vernietete Verbinder am Mittelstück](./images/h_frame/tripod-plate.png)
 
-*Als Beispiel verwendet der Autor eine 38 mm breite Arca-Swiss-kompatible QR-Platte in Kombination mit einem Fluid-Videokopf.*
-
-**Stativ-Empfehlung:**
-Es wird dringend empfohlen, ein Stativ mit einer **Mindesthöhe von 1,8 Metern** zu verwenden.
-
-* **Grund:** Ein zu kurzes Stativ führt dazu, dass das hintere Ende des Antennen-Arrays bei der Drehung zu hohen Elevationswinkeln (z. B. beim Verfolgen des Mondes) auf den Boden trifft oder schleift.
+Bei waagerechter Platte zeigen die Booms mit 45° nach oben zu D12. In geringer Höhe ausbalancieren und beim Schwenken die Bodenfreiheit der Boomenden prüfen. Vor dem Anheben Rahmen, Platte, Kopf und Stativ für die tatsächliche Last prüfen. Für teilbaren Rahmen und Halter ist die Tragfähigkeit noch nicht erprobt.
 
 ## Designdetails
 
 ### H-Rahmen-Stapelsystem
 
-Der H-Rahmen zum Stapeln von vier Yagi-Antennen wurde speziell für werkzeuglose und schnelle Montage entwickelt. Das Design wurde von der Mechanik der Tischbeine eines Klapptisches inspiriert. Dieses Konzept ermöglicht es, den Rahmen in wenigen Sekunden aufzuklappen und zu verriegeln oder zu entriegeln und zusammenzuklappen.
+Die 2244 mm lange Traverse besteht aus dem Mittelstück und zwei Innenstücken. Jeder Verbinder ist nur an einer Seite vernietet. Zwei Außenstücke von je 1016 mm Länge mit eigenen Verbindern erweitern die Traverse auf 4300 mm. Jedes 90°-Scharnier erhält fünf Niete an der Traverse und drei am Mast. Für acht Yagis sind die Mechanik und die notwendige Phasengleichheit beschrieben.
 
-<img src="./images/h_frame.jpg" width="400">
+![Acht Yagis mit den äußeren Spalten in Grün](./images/h_frame/array-8.png)
+
+[Rahmen montieren](./instruction/README_de.md#schritt-61--h-rahmen-für-vier-yagis) · [Viererspeisung](./instruction/README_de.md#schritt-63--speisung-der-vier-mittleren-yagis) · [Auf acht erweitern](./instruction/README_de.md#schritt-64--erweiterung-auf-acht-yagis) · [Abbau](./instruction/README_de.md#schritt-65--abbau-und-transport)
 
 *Die ursprüngliche Idee für dieses klappbare H-Rahmen-Konzept stammt von **BI1QGX**.*
 
@@ -181,7 +177,7 @@ Eine detaillierte Erklärung zur Boom-Korrektur-Methodik finden Sie auf [DG7YBNs
 #### Mechanische Optimierungen
 
 Zusätzlich zum elektrischen Design führt dieses Projekt signifikante *mechanische* Modifikationen am ursprünglichen Design ein, um es für Tragbarkeit und schnelle Montage zu optimieren. Zu diesen Optimierungen gehören:
-* Neu gestaltete Boom-Segmente und Klappscharniere.
+* [Die beiden Klappgelenke und die Spannverschlüsse am Boom montieren](./instruction/README_de.md#schritt-52-klappgelenke-und-verschlüsse-am-yagi-boom).
 * Ein neues Feedbox-Design.
 * Ein spezielles Element-Befestigungssystem (siehe unten).
 
@@ -189,8 +185,10 @@ Zusätzlich zum elektrischen Design führt dieses Projekt signifikante *mechanis
 
 Ein Hauptmerkmal dieses Designs ist die 3D-gedruckte Elementhalterung (`element_mount.step`), die für alle parasitären Elemente (Reflektoren und Direktoren) verwendet wird.
 
+![Schraube durch Element, Halter und Boom mit Flügelmutter unten](./images/h_frame/element-mount.png)
+
 * **Zwei-Schlitz-Design:** Das Teil verfügt über zwei Schlitze. Ein Schlitz hält das Element im Betrieb senkrecht zum Boom. Ein zweiter Schlitz in einem fast senkrechten Winkel dient dazu, das Element in seiner zusammengeklappten (verstauten) Position zu halten.
-* **Störungsfreie Lagerung:** Der "Lager"-Schlitz ist absichtlich um einen kleinen Winkel (den `parking_angle`) versetzt. Dies stellt sicher, dass die Elemente im zusammengeklappten Zustand nicht perfekt parallel zum Boom liegen, wodurch verhindert wird, dass sie mit benachbarten Elementen oder den Köpfen der Befestigungsschrauben kollidieren.
+* **Transportstellung.** Die zweite Nut steht leicht schräg zur Boomachse (`parking_angle`). Beim [Zusammenlegen der Yagi](./instruction/README_de.md#eine-yagi-zusammenlegen) prüfen, ob Reflektor, D1 und D2 an benachbarten Elementen, Haltern oder Schraubenköpfen anliegen.
 * **Parametrisches Allzweck-Design:** Diese Elementhalterung ist ein universelles Allzweck-Design, das für viele Yagi-Projekte geeignet ist, die Vierkant-Booms und Rund-Elemente verwenden. Es wurde als eigenes **parametrisches OpenSCAD-Projekt** veröffentlicht.
 
 Für vollständige Details, Parameter (zur Anpassung an Ihre eigene Boomgröße, Elementdurchmesser, Lagerwinkel usw.) und `.scad`-Dateien besuchen Sie bitte das dedizierte Projekt-Repository:
@@ -198,7 +196,9 @@ Für vollständige Details, Parameter (zur Anpassung an Ihre eigene Boomgröße,
 
 ## Stückliste (BOM)
 
-Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktualisiert. (Hinweis: Die Teilenamen sind spezifisch und wurden beibehalten.)
+Die erste Liste gilt für vier Yagis mit T-Verbindern. Für acht wird derselbe Satz ein zweites Mal benötigt. Die Rahmentabelle unterscheidet gemeinsame Bauteile und Ergänzungen.
+
+Für zwei 5-mm-Spalte beide Passkappen der Tabelle in der Probeausführung `_5mm` wählen. Beim ursprünglichen Paar sind die Absätze zusammen 6,8 mm dick.
 
 | Kategorie | Teil | Menge |
 | :--- | :--- | :--- |
@@ -223,26 +223,44 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
 | | Verschluss-Gegenhaken A320B-0-2 | 8 |
 | | Eisen-Gänsehalsscharnier 20mm | 16 |
 | | Rundkopf-Blindniete M4x5 | 96 |
-| | `boom_hinge_cap_front` 3D-Druckteil | 8 |
-| | `boom_hinge_cap_rear` 3D-Druckteil | 8 |
+| | [boom_hinge_cap_front](./CAD/3d_print/boom_hinge/README.md#deutsche-german) 3D-Druckteil | 8 |
+| | [boom_hinge_cap_rear](./CAD/3d_print/boom_hinge/README.md#deutsche-german) 3D-Druckteil | 8 |
 | Boom-zu-H-Rahmen Schnellspanner | Vierkantrohr 2-Wege T-Verbinder 25x25 | 4 |
 | | Flügelschraube M6x30 | 4 |
 | | Flügelmutter M6 | 4 |
 | | V-Federclip F5mm Einzelstift (Hohl), L:37mm H:8mm | 4 |
 | | Rundkopf-Blindniete M5x8 | 8 |
 | | `boom_sleeve` Halbschale aus Aluminium | 8 |
-| H-Rahmen Klappmechanismus | 90-Grad Klapptischbein-Scharnier, Mini-Größe, Rechts | 2 |
-| | 90-Grad Klapptischbein-Scharnier, Mini-Größe, Links | 2 |
-| | Rundkopf-Blindniete M5x6 | 24 |
-| Stativhalterung | `spreader_mount_upper` 3D-Druckteil | 1 |
-| | `spreader_mount_lower` 3D-Druckteil | 1 |
+
+### Teilbarer H-Rahmen und Mittelhalter
+
+| Bauteil | Vier Yagis | Zusätzlich | Acht insgesamt |
+|---|---|---|---|
+| [188 mm Mittelstück](./CAD/aluminum_pipe/stacking_horizontal_spreader_center.step) · 30×30×1 mm | 1 | 0 | 1 |
+| [1016 mm Innenstück](./CAD/aluminum_pipe/stacking_horizontal_spreader_inner.step) · 30×30×1 mm | 2 | 0 | 2 |
+| [1016 mm Außenstück](./CAD/aluminum_pipe/stacking_horizontal_spreader_outer.step) · 30×30×1 mm | 0 | 2 | 2 |
+| [650 mm Maststück](./CAD/aluminum_pipe/stacking_vertical_mast_modular.step) · 25×25×1 mm | 4 | 4 | 8 |
+| 90°-Klappscharnier, links / rechts | 2 / 2 | 2 / 2 | 4 / 4 |
+| M5×6-Blindniete, 5 + 3 je Scharnier | 32 | 32 | 64 |
+| Verbinder für 30×30 mm Rohr, je zwei Schalen | 2 | 2 | 4 |
+| Verstellbarer Klemmhebel M8×40 | 2 | 2 | 4 |
+| Blindniete Ø5 mm, zwei je fester Seite | 4 | 4 | 8 |
+| [Halter mit unverlierbaren Schrauben, beide Backen](./CAD/3d_print/power_divider_mount/divider_mount_captive.step) | 1 | 0 | 1 |
+| M5×50-Rändelschrauben mit Vollgewinde | 4 | 0 | 4 |
+| Vierkantmuttern M5, DIN 557 | 4 | 0 | 4 |
+| M5-Sicherungsmuttern, DIN 985 | 4 | 0 | 4 |
+| Druckfedern WL10-20 | 4 | 0 | 4 |
+| Schnellwechselplatte mit Langloch und einer Schraube 1/4″-20 UNC | 1 | 0 | 1 |
+
+Verbinder-Niete nach der tatsächlichen Klemmdicke wählen. Für vier Yagis einen gleichphasigen Vierfachteiler mit gleicher Leistung je Ausgang und vier elektrisch gleich lange Kabel ergänzen. Zur Befestigung zwei gummierte Clips, zwei M3×10-Flanschschrauben und zwei M3-Muttern oder die Gurtvariante verwenden. [Teiler befestigen](./CAD/3d_print/power_divider_mount/README.md#deutsche-german) · [Mittelhalter mit unverlierbaren Schrauben](./CAD/3d_print/power_divider_mount/CAPTIVE.md#deutsche-german)
 
 ## Inhalt des Repositorys
 
 * **`/CAD`**: Enthält alle 3D-Modelldateien.
     * **`/CAD/3d_print`** enthält die `.step`-Dateien und Druckanleitungen für die einzelnen Teile.
     * **`/CAD/aluminum_pipe`**: Enthält `.step`-Dateien für alle Aluminiumrohr-/-Vierkantrohr-Komponenten. Dieses Verzeichnis enthält nun auch eine detaillierte **`README.md`** mit Bearbeitungsanweisungen. Siehe Abschnitt **Bearbeitung der Aluminiumrohre** oben.
-* **`/images`**: Enthält Bilder, die in dieser README verwendet werden.
+    * [/CAD/assembly](./CAD/assembly/README.md#deutsche-german)　Baugruppen für vier und acht Yagis und Bezugsachsen.
+* [/images/h_frame](./images/h_frame)　Montagebilder aus den 3D-Modellen.
 * **`/instruction`**: Enthält die detaillierte Schritt-für-Schritt-Montageanleitung (`README.md` und Übersetzungen).
 * **`LICENSE`**: Die Open-Source-Lizenzdatei des Projekts.
 * **`README.md`**: Diese Datei (Englisch).
@@ -261,7 +279,6 @@ Dies ist eine unvollständige Stückliste und wird im Laufe des Projekts aktuali
     * Eine unvollständige Stückliste (BOM) ist jetzt verfügbar.
 * **Wird hinzugefügt:**
     * Vollständige Stückliste (BOM) (z. B. spezifische Aluminiumrohrgrößen, Schrauben).
-    * Detailfotos und Videos der Montage.
     * Simulationsdateien (z. B. EZNEC/4nec2).
     * Druckfertige `.stl`-Dateien (empfohlen).
 
